@@ -1,6 +1,6 @@
 # Recent Podcast Episodes
 
-Last updated: 2026-11-30 05:19:32
+Last updated: 2026-12-01 00:41:17
 
 ## Freakonomics Radio
 
@@ -21,6 +21,14 @@ Last updated: 2026-11-30 05:19:32
 ---
 
 ## TED Talks Daily
+
+### How to build a reputation that gets you job referrals | Stephen Oommen
+
+**Released:** 2026-11-30 16:00:00
+
+**Listen:** [Direct MP3 Link](https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b0c7233f46394931a2704df/media.mp3)
+
+---
 
 ### Sunday Pick: Does your job title even matter? with Gokul Rajaram | from WorkLife with Molly Graham
 
@@ -51,14 +59,6 @@ Last updated: 2026-11-30 05:19:32
 **Released:** 2026-11-27 09:06:00
 
 **Listen:** [Direct MP3 Link](https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b05d6f557045eccfdcd6ecd/media.mp3)
-
----
-
-### How gratitude rewires your brain | Christina Costa (re-release)
-
-**Released:** 2026-11-27 09:04:00
-
-**Listen:** [Direct MP3 Link](https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b05d60657045eccfdcd6ecb/media.mp3)
 
 ---
 
@@ -124,34 +124,6 @@ Last updated: 2026-11-30 05:19:32
 
 ---
 
-## Hidden Brain
-
-### Music and Your Mind
-
-**Released:** 2026-11-23 15:00:00
-
-**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/df179a36-a022-41e3-bf7c-b7a4efc6f51e/episodes/6ea5177f-15f6-4533-97c4-0ad4388c15bf/audio/128/default.mp3?aid=rss_feed&awCollectionId=df179a36-a022-41e3-bf7c-b7a4efc6f51e&awEpisodeId=6ea5177f-15f6-4533-97c4-0ad4388c15bf&feed=kwWc0lhf)
-
----
-
-## 99% Invisible
-
-### 100 Objects #26: Purity Ring
-
-**Released:** 2026-11-27 08:00:00
-
-**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/3bb687b0-04af-4257-90f1-39eef4e631b6/episodes/ef723187-6eef-4e2c-ab72-351b92a6eb6c/audio/128/default.mp3?aid=rss_feed&awCollectionId=3bb687b0-04af-4257-90f1-39eef4e631b6&awEpisodeId=ef723187-6eef-4e2c-ab72-351b92a6eb6c&feed=BqbsxVfO)
-
----
-
-### The Giant Thanksgiving Balloons
-
-**Released:** 2026-11-24 09:00:00
-
-**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/3bb687b0-04af-4257-90f1-39eef4e631b6/episodes/40052b37-70d9-4c4f-be37-e33d4a7925ef/audio/128/default.mp3?aid=rss_feed&awCollectionId=3bb687b0-04af-4257-90f1-39eef4e631b6&awEpisodeId=40052b37-70d9-4c4f-be37-e33d4a7925ef&feed=BqbsxVfO)
-
----
-
 ## Stuff You Should Know
 
 ### Selects: Star Wars Holiday Spectacular
@@ -186,7 +158,43 @@ Last updated: 2026-11-30 05:19:32
 
 ---
 
+## Hidden Brain
+
+### How Our Possessions Come to Possess Us
+
+**Released:** 2026-11-30 15:00:00
+
+**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/df179a36-a022-41e3-bf7c-b7a4efc6f51e/episodes/34181576-a98f-426f-81d4-7b8565677e48/audio/128/default.mp3?aid=rss_feed&awCollectionId=df179a36-a022-41e3-bf7c-b7a4efc6f51e&awEpisodeId=34181576-a98f-426f-81d4-7b8565677e48&feed=kwWc0lhf)
+
+---
+
+## 99% Invisible
+
+### 100 Objects #26: Purity Ring
+
+**Released:** 2026-11-27 08:00:00
+
+**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/3bb687b0-04af-4257-90f1-39eef4e631b6/episodes/ef723187-6eef-4e2c-ab72-351b92a6eb6c/audio/128/default.mp3?aid=rss_feed&awCollectionId=3bb687b0-04af-4257-90f1-39eef4e631b6&awEpisodeId=ef723187-6eef-4e2c-ab72-351b92a6eb6c&feed=BqbsxVfO)
+
+---
+
+### The Giant Thanksgiving Balloons
+
+**Released:** 2026-11-24 09:00:00
+
+**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/3bb687b0-04af-4257-90f1-39eef4e631b6/episodes/40052b37-70d9-4c4f-be37-e33d4a7925ef/audio/128/default.mp3?aid=rss_feed&awCollectionId=3bb687b0-04af-4257-90f1-39eef4e631b6&awEpisodeId=40052b37-70d9-4c4f-be37-e33d4a7925ef&feed=BqbsxVfO)
+
+---
+
 ## How I Built This
+
+### PopUp Bagels: Adam Goldberg. How a Pandemic Hobby Became a $100M Business
+
+**Released:** 2026-11-30 08:10:00
+
+**Listen:** [Direct MP3 Link](https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6932455514.mp3)
+
+---
 
 ### Wikipedia: Jimmy Wales. The Man Who Trusted Strangers to Build an Encyclopedia (2018)
 
@@ -196,11 +204,13 @@ Last updated: 2026-11-30 05:19:32
 
 ---
 
-### Rothy's: Roth Martin. The Art Dealer Who Built a $1B Shoe Brand from Plastic Bottles
+## The Tim Ferriss Show
 
-**Released:** 2026-11-23 08:10:00
+### #891: Zen Master Henry Shukman on Love and Grief, Jhana 101, Ambition, and Poetry as a Shortcut
 
-**Listen:** [Direct MP3 Link](https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP9564565828.mp3)
+**Released:** 2026-11-25 23:30:00
+
+**Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/998ca052-7244-44c4-8eb7-5bc635667572.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
 
 ---
 
@@ -232,6 +242,16 @@ Last updated: 2026-11-30 05:19:32
 
 ---
 
+## SmartLess 
+
+### "Peter Farrelly"
+
+**Released:** 2026-11-30 08:01:00
+
+**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/559b7461-a7b0-4341-b142-0ae492cb0a65/episodes/6204cf13-c895-4300-84b0-9269a351ce64/audio/128/default.mp3?aid=rss_feed&awCollectionId=559b7461-a7b0-4341-b142-0ae492cb0a65&awEpisodeId=6204cf13-c895-4300-84b0-9269a351ce64&feed=hNaFxXpO)
+
+---
+
 ## The Moth
 
 ### Right Place, Right Time: The Moth Podcast
@@ -250,17 +270,15 @@ Last updated: 2026-11-30 05:19:32
 
 ---
 
-## SmartLess 
+## Armchair Expert
 
-### "Mike Schur"
+### Vince Vaughn Returns
 
-**Released:** 2026-11-23 08:01:00
+**Released:** 2026-11-30 08:30:00
 
-**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/559b7461-a7b0-4341-b142-0ae492cb0a65/episodes/cc7c1f79-60f5-40ca-a2d1-7cf449ab8c2e/audio/128/default.mp3?aid=rss_feed&awCollectionId=559b7461-a7b0-4341-b142-0ae492cb0a65&awEpisodeId=cc7c1f79-60f5-40ca-a2d1-7cf449ab8c2e&feed=hNaFxXpO)
+**Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/1365a320-e14b-4da5-986f-2ccdc6655bd2.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
 
 ---
-
-## Armchair Expert
 
 ### Armchair Anonymous: Medical Mix Up
 
@@ -283,24 +301,6 @@ Last updated: 2026-11-30 05:19:32
 **Released:** 2026-11-24 08:30:00
 
 **Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/33132ef0-88fa-4c57-8f98-b1357919f143.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
-
----
-
-### Zosia Mamet
-
-**Released:** 2026-11-23 08:30:00
-
-**Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/6af79185-1adb-4b5e-9ffa-0ee3f3b17c2c.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
-
----
-
-## The Tim Ferriss Show
-
-### #891: Zen Master Henry Shukman on Love and Grief, Jhana 101, Ambition, and Poetry as a Shortcut
-
-**Released:** 2026-11-25 23:30:00
-
-**Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/998ca052-7244-44c4-8eb7-5bc635667572.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
 
 ---
 
