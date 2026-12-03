@@ -1,6 +1,16 @@
 # Recent Podcast Episodes
 
-Last updated: 2026-12-02 09:49:31
+Last updated: 2026-12-03 14:11:31
+
+## Serial
+
+### METRO - So Long, Aqueduct
+
+**Released:** 2026-12-03 09:00:00
+
+**Listen:** [Direct MP3 Link](https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/nyt.simplecastaudio.com/521189a6-a4f6-404d-85cf-455a989a10a4/episodes/15729e7c-9433-41a4-b1fd-9a55cd09cbd0/audio/128/default.mp3?aid=rss_feed&awCollectionId=521189a6-a4f6-404d-85cf-455a989a10a4&awEpisodeId=15729e7c-9433-41a4-b1fd-9a55cd09cbd0&feed=PpzWFGhg)
+
+---
 
 ## Freakonomics Radio
 
@@ -12,25 +22,15 @@ Last updated: 2026-12-02 09:49:31
 
 ---
 
-### Why Is It So Hard (and Expensive) to Build Anything in America? (Update)
-
-**Released:** 2026-11-25 11:00:00
-
-**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/pdst.fm/e/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/2be48404-a43c-4fa8-a32c-760a3216272e/episodes/87c84c55-8d95-471f-9ef9-ae2733da1461/audio/128/default.mp3?aid=rss_feed&awCollectionId=2be48404-a43c-4fa8-a32c-760a3216272e&awEpisodeId=87c84c55-8d95-471f-9ef9-ae2733da1461&feed=Y8lFbOT4)
-
----
-
-## This American Life
-
-### 479: Little War on the Prairie
-
-**Released:** 2026-11-29 20:00:00
-
-**Listen:** [Direct MP3 Link](https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audio/s/npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/5bc6fe7a-b011-4f83-bcda-0a7140ff115e/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=5bc6fe7a-b011-4f83-bcda-0a7140ff115e&nocache)
-
----
-
 ## TED Talks Daily
+
+### How to build your support network | Raj Panjabi
+
+**Released:** 2026-12-02 16:00:00
+
+**Listen:** [Direct MP3 Link](https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b0eebef6e85744b0974fa0d/media.mp3)
+
+---
 
 ### How to squeeze all the juice out of retirement | Riley Moynes (re-release)
 
@@ -64,11 +64,13 @@ Last updated: 2026-12-02 09:49:31
 
 ---
 
-### Want to be happy? Be grateful | David Steindl-Rast
+## This American Life
 
-**Released:** 2026-11-27 09:08:00
+### 479: Little War on the Prairie
 
-**Listen:** [Direct MP3 Link](https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b05d68657045eccfdcd6ecc/media.mp3)
+**Released:** 2026-11-29 20:00:00
+
+**Listen:** [Direct MP3 Link](https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audio/s/npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/5bc6fe7a-b011-4f83-bcda-0a7140ff115e/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=5bc6fe7a-b011-4f83-bcda-0a7140ff115e&nocache)
 
 ---
 
@@ -90,7 +92,25 @@ Last updated: 2026-12-02 09:49:31
 
 ---
 
+## Hidden Brain
+
+### How Our Possessions Come to Possess Us
+
+**Released:** 2026-11-30 15:00:00
+
+**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/df179a36-a022-41e3-bf7c-b7a4efc6f51e/episodes/34181576-a98f-426f-81d4-7b8565677e48/audio/128/default.mp3?aid=rss_feed&awCollectionId=df179a36-a022-41e3-bf7c-b7a4efc6f51e&awEpisodeId=34181576-a98f-426f-81d4-7b8565677e48&feed=kwWc0lhf)
+
+---
+
 ## The Joe Rogan Experience
+
+### #2590 - Helen Andrews
+
+**Released:** 2026-12-02 18:00:00
+
+**Listen:** [Direct MP3 Link](https://traffic.megaphone.fm/GLT2801915453.mp3)
+
+---
 
 ### #2589 - Bobby Lee
 
@@ -116,24 +136,6 @@ Last updated: 2026-12-02 09:49:31
 
 ---
 
-### #2586 - Jocko Willink
-
-**Released:** 2026-11-25 18:00:00
-
-**Listen:** [Direct MP3 Link](https://traffic.megaphone.fm/GLT3001876879.mp3)
-
----
-
-## Hidden Brain
-
-### How Our Possessions Come to Possess Us
-
-**Released:** 2026-11-30 15:00:00
-
-**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/df179a36-a022-41e3-bf7c-b7a4efc6f51e/episodes/34181576-a98f-426f-81d4-7b8565677e48/audio/128/default.mp3?aid=rss_feed&awCollectionId=df179a36-a022-41e3-bf7c-b7a4efc6f51e&awEpisodeId=34181576-a98f-426f-81d4-7b8565677e48&feed=kwWc0lhf)
-
----
-
 ## 99% Invisible
 
 ### Lawyer Up
@@ -154,6 +156,22 @@ Last updated: 2026-12-02 09:49:31
 
 ## Stuff You Should Know
 
+### The Galapagos Affair
+
+**Released:** 2026-12-03 10:00:00
+
+**Listen:** [Direct MP3 Link](https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/ff365423-c3f2-41cb-b81e-b501015b8afd/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e)
+
+---
+
+### Short Stuff: Fear of Needles
+
+**Released:** 2026-12-02 10:00:00
+
+**Listen:** [Direct MP3 Link](https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/a9c76a96-e84d-4d57-b0ad-b4fd013097d6/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e)
+
+---
+
 ### Can Regenerative Farming Save The Planet? 
 
 **Released:** 2026-12-01 10:00:00
@@ -170,47 +188,21 @@ Last updated: 2026-12-02 09:49:31
 
 ---
 
-### SYSK Live in Akron, Ohio
-
-**Released:** 2026-11-26 10:00:00
-
-**Listen:** [Direct MP3 Link](https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/dcefe2c3-8806-40a1-a029-b50401665ac2/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e)
-
----
-
-### Short Stuff: Great Lego Spill of '97
-
-**Released:** 2026-11-25 10:00:00
-
-**Listen:** [Direct MP3 Link](https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/13a0057e-0d8c-4b6a-af0e-b4fd012ffa22/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e)
-
----
-
 ## How I Built This
+
+### Tate’s Bake Shop: Kathleen King. The Baker Who Made a $500 Million Comeback (2019)
+
+**Released:** 2026-12-03 05:00:00
+
+**Listen:** [Direct MP3 Link](https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8553671103.mp3)
+
+---
 
 ### PopUp Bagels: Adam Goldberg. How a Pandemic Hobby Became a $100M Business
 
 **Released:** 2026-11-30 08:10:00
 
 **Listen:** [Direct MP3 Link](https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6932455514.mp3)
-
----
-
-### Wikipedia: Jimmy Wales. The Man Who Trusted Strangers to Build an Encyclopedia (2018)
-
-**Released:** 2026-11-26 05:00:00
-
-**Listen:** [Direct MP3 Link](https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP5702291377.mp3)
-
----
-
-## Revisionist History
-
-### A Day in the Life of a Puritan | A Thanksgiving Special from American History Hit
-
-**Released:** 2026-11-26 08:00:00
-
-**Listen:** [Direct MP3 Link](https://pdrl.fm/ebe9fc/podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/tracking.swap.fm/track/SxlTEPDY7xDg35RXkASs/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/0e563f45-9d14-4ce8-8ef0-ae32006cd7e7/54f6cfa0-91ad-4224-949d-b4f8014535f9/audio.mp3?utm_source=Podcast&in_playlist=0d4cc74d-fff7-4b89-8818-ae32006cd7f0)
 
 ---
 
@@ -232,7 +224,33 @@ Last updated: 2026-12-02 09:49:31
 
 ---
 
+## Conan O'Brien Needs A Friend
+
+### Breaking Down the James Bond News with the Chill Chums
+
+**Released:** 2026-12-03 05:05:00
+
+**Listen:** [Direct MP3 Link](https://pdrl.fm/f3efd0/dts.podtrac.com/redirect.mp3/arttrk.com/p/ST44R/claritaspod.com/measure/stitcher.simplecastaudio.com/c945bd13-c7f3-4f22-95b5-4bf98e12b21f/episodes/fc60cfff-0649-4641-8fe7-af3a7a463dbf/audio/128/default.mp3?aid=rss_feed&awCollectionId=c945bd13-c7f3-4f22-95b5-4bf98e12b21f&awEpisodeId=fc60cfff-0649-4641-8fe7-af3a7a463dbf&feed=dHoohVNH)
+
+---
+
+### Adam Driver (2026)
+
+**Released:** 2026-11-30 05:05:00
+
+**Listen:** [Direct MP3 Link](https://pdrl.fm/f3efd0/dts.podtrac.com/redirect.mp3/arttrk.com/p/ST44R/claritaspod.com/measure/stitcher.simplecastaudio.com/c945bd13-c7f3-4f22-95b5-4bf98e12b21f/episodes/59ec8195-02bc-46aa-9e7a-ba1b326e33c0/audio/128/default.mp3?aid=rss_feed&awCollectionId=c945bd13-c7f3-4f22-95b5-4bf98e12b21f&awEpisodeId=59ec8195-02bc-46aa-9e7a-ba1b326e33c0&feed=dHoohVNH)
+
+---
+
 ## SmartLess 
+
+### "Pedro Pascal – LIVE at The Hollywood Bowl"
+
+**Released:** 2026-12-03 08:00:00
+
+**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/559b7461-a7b0-4341-b142-0ae492cb0a65/episodes/ca1a1bf9-a679-4c04-a49c-360cfc6f5b24/audio/128/default.mp3?aid=rss_feed&awCollectionId=559b7461-a7b0-4341-b142-0ae492cb0a65&awEpisodeId=ca1a1bf9-a679-4c04-a49c-360cfc6f5b24&feed=hNaFxXpO)
+
+---
 
 ### "Peter Farrelly"
 
@@ -273,34 +291,6 @@ Last updated: 2026-12-02 09:49:31
 **Released:** 2026-11-27 08:30:00
 
 **Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/75ee5893-beb6-45f9-a5e5-f200f477457f.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
-
----
-
-## Conan O'Brien Needs A Friend
-
-### Adam Driver (2026)
-
-**Released:** 2026-11-30 05:05:00
-
-**Listen:** [Direct MP3 Link](https://pdrl.fm/f3efd0/dts.podtrac.com/redirect.mp3/arttrk.com/p/ST44R/claritaspod.com/measure/stitcher.simplecastaudio.com/c945bd13-c7f3-4f22-95b5-4bf98e12b21f/episodes/59ec8195-02bc-46aa-9e7a-ba1b326e33c0/audio/128/default.mp3?aid=rss_feed&awCollectionId=c945bd13-c7f3-4f22-95b5-4bf98e12b21f&awEpisodeId=59ec8195-02bc-46aa-9e7a-ba1b326e33c0&feed=dHoohVNH)
-
----
-
-### Conan and the Quazys
-
-**Released:** 2026-11-26 05:05:00
-
-**Listen:** [Direct MP3 Link](https://pdrl.fm/f3efd0/dts.podtrac.com/redirect.mp3/arttrk.com/p/ST44R/claritaspod.com/measure/stitcher.simplecastaudio.com/c945bd13-c7f3-4f22-95b5-4bf98e12b21f/episodes/5a02edbf-85b1-4135-98d1-8318d500305a/audio/128/default.mp3?aid=rss_feed&awCollectionId=c945bd13-c7f3-4f22-95b5-4bf98e12b21f&awEpisodeId=5a02edbf-85b1-4135-98d1-8318d500305a&feed=dHoohVNH)
-
----
-
-## The Tim Ferriss Show
-
-### #891: Zen Master Henry Shukman on Love and Grief, Jhana 101, Ambition, and Poetry as a Shortcut
-
-**Released:** 2026-11-25 23:30:00
-
-**Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/998ca052-7244-44c4-8eb7-5bc635667572.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
 
 ---
 

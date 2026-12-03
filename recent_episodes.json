@@ -1,5 +1,12 @@
 [
   {
+    "guid": "4f3c9c71-950b-4d03-92a3-1c165626b7d6",
+    "episode_title": "METRO - So Long, Aqueduct",
+    "release_date": "2026-12-03 09:00:00",
+    "mp3_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/nyt.simplecastaudio.com/521189a6-a4f6-404d-85cf-455a989a10a4/episodes/15729e7c-9433-41a4-b1fd-9a55cd09cbd0/audio/128/default.mp3?aid=rss_feed&awCollectionId=521189a6-a4f6-404d-85cf-455a989a10a4&awEpisodeId=15729e7c-9433-41a4-b1fd-9a55cd09cbd0&feed=PpzWFGhg",
+    "podcast_name": "Serial"
+  },
+  {
     "guid": "8e701669-dbba-4181-bbf7-241b08b26faf",
     "episode_title": "697. Whose Game Are You Playing?",
     "release_date": "2026-11-27 11:00:00",
@@ -7,18 +14,11 @@
     "podcast_name": "Freakonomics Radio"
   },
   {
-    "guid": "17f79d45-e41c-478e-b687-b671a058dd7d",
-    "episode_title": "Why Is It So Hard (and Expensive) to Build Anything in America? (Update)",
-    "release_date": "2026-11-25 11:00:00",
-    "mp3_url": "https://mgln.ai/e/2/pdst.fm/e/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/2be48404-a43c-4fa8-a32c-760a3216272e/episodes/87c84c55-8d95-471f-9ef9-ae2733da1461/audio/128/default.mp3?aid=rss_feed&awCollectionId=2be48404-a43c-4fa8-a32c-760a3216272e&awEpisodeId=87c84c55-8d95-471f-9ef9-ae2733da1461&feed=Y8lFbOT4",
-    "podcast_name": "Freakonomics Radio"
-  },
-  {
-    "guid": "37194 at https://www.thisamericanlife.org",
-    "episode_title": "479: Little War on the Prairie",
-    "release_date": "2026-11-29 20:00:00",
-    "mp3_url": "https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audio/s/npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/5bc6fe7a-b011-4f83-bcda-0a7140ff115e/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=5bc6fe7a-b011-4f83-bcda-0a7140ff115e&nocache",
-    "podcast_name": "This American Life"
+    "guid": "6b0eebef6e85744b0974fa0d",
+    "episode_title": "How to build your support network | Raj Panjabi",
+    "release_date": "2026-12-02 16:00:00",
+    "mp3_url": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b0eebef6e85744b0974fa0d/media.mp3",
+    "podcast_name": "TED Talks Daily"
   },
   {
     "guid": "6b0c72e0f46394931a2704e0",
@@ -49,11 +49,11 @@
     "podcast_name": "TED Talks Daily"
   },
   {
-    "guid": "6b05d68657045eccfdcd6ecc",
-    "episode_title": "Want to be happy? Be grateful | David Steindl-Rast",
-    "release_date": "2026-11-27 09:08:00",
-    "mp3_url": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b05d68657045eccfdcd6ecc/media.mp3",
-    "podcast_name": "TED Talks Daily"
+    "guid": "37194 at https://www.thisamericanlife.org",
+    "episode_title": "479: Little War on the Prairie",
+    "release_date": "2026-11-29 20:00:00",
+    "mp3_url": "https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audio/s/npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/5bc6fe7a-b011-4f83-bcda-0a7140ff115e/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=5bc6fe7a-b011-4f83-bcda-0a7140ff115e&nocache",
+    "podcast_name": "This American Life"
   },
   {
     "guid": "e7faeb51-4a8e-4fa7-a421-fb1ddd0a0722",
@@ -68,6 +68,20 @@
     "release_date": "2026-11-27 22:00:00",
     "mp3_url": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/0e664c82-59be-42a0-a5df-6a001ae5216e/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=0e664c82-59be-42a0-a5df-6a001ae5216e&feed=hvWWWzRv&t=podcast&e=nx-s1-6053171&p=510289&d=1451&size=23220602",
     "podcast_name": "Planet Money"
+  },
+  {
+    "guid": "afd31628-3ed1-4d7a-a814-fab8dd7c5514",
+    "episode_title": "How Our Possessions Come to Possess Us",
+    "release_date": "2026-11-30 15:00:00",
+    "mp3_url": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/df179a36-a022-41e3-bf7c-b7a4efc6f51e/episodes/34181576-a98f-426f-81d4-7b8565677e48/audio/128/default.mp3?aid=rss_feed&awCollectionId=df179a36-a022-41e3-bf7c-b7a4efc6f51e&awEpisodeId=34181576-a98f-426f-81d4-7b8565677e48&feed=kwWc0lhf",
+    "podcast_name": "Hidden Brain"
+  },
+  {
+    "guid": "4ffc02ac-ede2-11f1-a0c8-17ecffe13d64",
+    "episode_title": "#2590 - Helen Andrews",
+    "release_date": "2026-12-02 18:00:00",
+    "mp3_url": "https://traffic.megaphone.fm/GLT2801915453.mp3",
+    "podcast_name": "The Joe Rogan Experience"
   },
   {
     "guid": "603b6366-ed0f-11f1-9e67-e7751a0c5a42",
@@ -91,20 +105,6 @@
     "podcast_name": "The Joe Rogan Experience"
   },
   {
-    "guid": "d65cc440-e7f6-11f1-92c7-07f9881e21ab",
-    "episode_title": "#2586 - Jocko Willink",
-    "release_date": "2026-11-25 18:00:00",
-    "mp3_url": "https://traffic.megaphone.fm/GLT3001876879.mp3",
-    "podcast_name": "The Joe Rogan Experience"
-  },
-  {
-    "guid": "afd31628-3ed1-4d7a-a814-fab8dd7c5514",
-    "episode_title": "How Our Possessions Come to Possess Us",
-    "release_date": "2026-11-30 15:00:00",
-    "mp3_url": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/df179a36-a022-41e3-bf7c-b7a4efc6f51e/episodes/34181576-a98f-426f-81d4-7b8565677e48/audio/128/default.mp3?aid=rss_feed&awCollectionId=df179a36-a022-41e3-bf7c-b7a4efc6f51e&awEpisodeId=34181576-a98f-426f-81d4-7b8565677e48&feed=kwWc0lhf",
-    "podcast_name": "Hidden Brain"
-  },
-  {
     "guid": "372c1695-ba15-4586-99f7-64cfccf125a2",
     "episode_title": "Lawyer Up",
     "release_date": "2026-12-01 09:00:00",
@@ -117,6 +117,20 @@
     "release_date": "2026-11-27 08:00:00",
     "mp3_url": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/3bb687b0-04af-4257-90f1-39eef4e631b6/episodes/ef723187-6eef-4e2c-ab72-351b92a6eb6c/audio/128/default.mp3?aid=rss_feed&awCollectionId=3bb687b0-04af-4257-90f1-39eef4e631b6&awEpisodeId=ef723187-6eef-4e2c-ab72-351b92a6eb6c&feed=BqbsxVfO",
     "podcast_name": "99% Invisible"
+  },
+  {
+    "guid": "ff365423-c3f2-41cb-b81e-b501015b8afd",
+    "episode_title": "The Galapagos Affair",
+    "release_date": "2026-12-03 10:00:00",
+    "mp3_url": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/ff365423-c3f2-41cb-b81e-b501015b8afd/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e",
+    "podcast_name": "Stuff You Should Know"
+  },
+  {
+    "guid": "a9c76a96-e84d-4d57-b0ad-b4fd013097d6",
+    "episode_title": "Short Stuff: Fear of Needles",
+    "release_date": "2026-12-02 10:00:00",
+    "mp3_url": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/a9c76a96-e84d-4d57-b0ad-b4fd013097d6/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e",
+    "podcast_name": "Stuff You Should Know"
   },
   {
     "guid": "db5c4ec1-415c-45c4-a8fb-b5010145a3a8",
@@ -133,18 +147,11 @@
     "podcast_name": "Stuff You Should Know"
   },
   {
-    "guid": "dcefe2c3-8806-40a1-a029-b50401665ac2",
-    "episode_title": "SYSK Live in Akron, Ohio",
-    "release_date": "2026-11-26 10:00:00",
-    "mp3_url": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/dcefe2c3-8806-40a1-a029-b50401665ac2/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e",
-    "podcast_name": "Stuff You Should Know"
-  },
-  {
-    "guid": "13a0057e-0d8c-4b6a-af0e-b4fd012ffa22",
-    "episode_title": "Short Stuff: Great Lego Spill of '97",
-    "release_date": "2026-11-25 10:00:00",
-    "mp3_url": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/13a0057e-0d8c-4b6a-af0e-b4fd012ffa22/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e",
-    "podcast_name": "Stuff You Should Know"
+    "guid": "49fdf550-d220-11f1-b770-ffcd719fd214",
+    "episode_title": "Tate\u2019s Bake Shop: Kathleen King. The Baker Who Made a $500 Million Comeback (2019)",
+    "release_date": "2026-12-03 05:00:00",
+    "mp3_url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8553671103.mp3",
+    "podcast_name": "How I Built This"
   },
   {
     "guid": "49dee62e-d220-11f1-b770-7798f7aff7c5",
@@ -152,20 +159,6 @@
     "release_date": "2026-11-30 08:10:00",
     "mp3_url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6932455514.mp3",
     "podcast_name": "How I Built This"
-  },
-  {
-    "guid": "49bd414a-d220-11f1-b770-276687a55362",
-    "episode_title": "Wikipedia: Jimmy Wales. The Man Who Trusted Strangers to Build an Encyclopedia (2018)",
-    "release_date": "2026-11-26 05:00:00",
-    "mp3_url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP5702291377.mp3",
-    "podcast_name": "How I Built This"
-  },
-  {
-    "guid": "54f6cfa0-91ad-4224-949d-b4f8014535f9",
-    "episode_title": "A Day in the Life of a Puritan | A Thanksgiving Special from American History Hit",
-    "release_date": "2026-11-26 08:00:00",
-    "mp3_url": "https://pdrl.fm/ebe9fc/podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/tracking.swap.fm/track/SxlTEPDY7xDg35RXkASs/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/0e563f45-9d14-4ce8-8ef0-ae32006cd7e7/54f6cfa0-91ad-4224-949d-b4f8014535f9/audio.mp3?utm_source=Podcast&in_playlist=0d4cc74d-fff7-4b89-8818-ae32006cd7f0",
-    "podcast_name": "Revisionist History"
   },
   {
     "guid": "784b335e-89d4-11f0-b13f-37f0ddf20d6e",
@@ -180,6 +173,27 @@
     "release_date": "2026-11-27 08:50:00",
     "mp3_url": "https://pdst.fm/e/tracking.swap.fm/track/v9Uiw3bGr54f6BVZKSyc/pscrb.fm/rss/p/serve.castfire.com/audio/8208737/8208737_2026-04-13-031737.192.mp3?rssID=6066",
     "podcast_name": "The Moth"
+  },
+  {
+    "guid": "996659ef-b2ad-403f-80a9-db6bcaa7a9b6",
+    "episode_title": "Breaking Down the James Bond News with the Chill Chums",
+    "release_date": "2026-12-03 05:05:00",
+    "mp3_url": "https://pdrl.fm/f3efd0/dts.podtrac.com/redirect.mp3/arttrk.com/p/ST44R/claritaspod.com/measure/stitcher.simplecastaudio.com/c945bd13-c7f3-4f22-95b5-4bf98e12b21f/episodes/fc60cfff-0649-4641-8fe7-af3a7a463dbf/audio/128/default.mp3?aid=rss_feed&awCollectionId=c945bd13-c7f3-4f22-95b5-4bf98e12b21f&awEpisodeId=fc60cfff-0649-4641-8fe7-af3a7a463dbf&feed=dHoohVNH",
+    "podcast_name": "Conan O'Brien Needs A Friend"
+  },
+  {
+    "guid": "ff8ec99a-b45c-42b6-bdb5-7d2601f94ec4",
+    "episode_title": "Adam Driver (2026)",
+    "release_date": "2026-11-30 05:05:00",
+    "mp3_url": "https://pdrl.fm/f3efd0/dts.podtrac.com/redirect.mp3/arttrk.com/p/ST44R/claritaspod.com/measure/stitcher.simplecastaudio.com/c945bd13-c7f3-4f22-95b5-4bf98e12b21f/episodes/59ec8195-02bc-46aa-9e7a-ba1b326e33c0/audio/128/default.mp3?aid=rss_feed&awCollectionId=c945bd13-c7f3-4f22-95b5-4bf98e12b21f&awEpisodeId=59ec8195-02bc-46aa-9e7a-ba1b326e33c0&feed=dHoohVNH",
+    "podcast_name": "Conan O'Brien Needs A Friend"
+  },
+  {
+    "guid": "99f01603-723d-4857-8fa6-c5ffca5ccee1",
+    "episode_title": "\"Pedro Pascal \u2013 LIVE at The Hollywood Bowl\"",
+    "release_date": "2026-12-03 08:00:00",
+    "mp3_url": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/559b7461-a7b0-4341-b142-0ae492cb0a65/episodes/ca1a1bf9-a679-4c04-a49c-360cfc6f5b24/audio/128/default.mp3?aid=rss_feed&awCollectionId=559b7461-a7b0-4341-b142-0ae492cb0a65&awEpisodeId=ca1a1bf9-a679-4c04-a49c-360cfc6f5b24&feed=hNaFxXpO",
+    "podcast_name": "SmartLess "
   },
   {
     "guid": "3eb3b983-fd9b-497b-b73f-70a66a12a3c5",
@@ -215,26 +229,5 @@
     "release_date": "2026-11-27 08:30:00",
     "mp3_url": "https://rss.art19.com/episodes/75ee5893-beb6-45f9-a5e5-f200f477457f.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca",
     "podcast_name": "Armchair Expert"
-  },
-  {
-    "guid": "ff8ec99a-b45c-42b6-bdb5-7d2601f94ec4",
-    "episode_title": "Adam Driver (2026)",
-    "release_date": "2026-11-30 05:05:00",
-    "mp3_url": "https://pdrl.fm/f3efd0/dts.podtrac.com/redirect.mp3/arttrk.com/p/ST44R/claritaspod.com/measure/stitcher.simplecastaudio.com/c945bd13-c7f3-4f22-95b5-4bf98e12b21f/episodes/59ec8195-02bc-46aa-9e7a-ba1b326e33c0/audio/128/default.mp3?aid=rss_feed&awCollectionId=c945bd13-c7f3-4f22-95b5-4bf98e12b21f&awEpisodeId=59ec8195-02bc-46aa-9e7a-ba1b326e33c0&feed=dHoohVNH",
-    "podcast_name": "Conan O'Brien Needs A Friend"
-  },
-  {
-    "guid": "06f98a6e-daa8-41d2-b2d2-e6c739677655",
-    "episode_title": "Conan and the Quazys",
-    "release_date": "2026-11-26 05:05:00",
-    "mp3_url": "https://pdrl.fm/f3efd0/dts.podtrac.com/redirect.mp3/arttrk.com/p/ST44R/claritaspod.com/measure/stitcher.simplecastaudio.com/c945bd13-c7f3-4f22-95b5-4bf98e12b21f/episodes/5a02edbf-85b1-4135-98d1-8318d500305a/audio/128/default.mp3?aid=rss_feed&awCollectionId=c945bd13-c7f3-4f22-95b5-4bf98e12b21f&awEpisodeId=5a02edbf-85b1-4135-98d1-8318d500305a&feed=dHoohVNH",
-    "podcast_name": "Conan O'Brien Needs A Friend"
-  },
-  {
-    "guid": "gid://art19-episode-locator/V0/vSv5ZftFagD3o6jviBvlAipafMzth0lBe1skgFHDA9I",
-    "episode_title": "#891: Zen Master Henry Shukman on Love and Grief, Jhana 101, Ambition, and Poetry as a Shortcut",
-    "release_date": "2026-11-25 23:30:00",
-    "mp3_url": "https://rss.art19.com/episodes/998ca052-7244-44c4-8eb7-5bc635667572.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca",
-    "podcast_name": "The Tim Ferriss Show"
   }
 ]
