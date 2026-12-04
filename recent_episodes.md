@@ -1,6 +1,16 @@
 # Recent Podcast Episodes
 
-Last updated: 2026-12-03 14:11:31
+Last updated: 2026-12-04 12:11:16
+
+## Freakonomics Radio
+
+### 698. Is Happiness the Wrong Goal?
+
+**Released:** 2026-12-04 11:00:00
+
+**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/pdst.fm/e/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/2be48404-a43c-4fa8-a32c-760a3216272e/episodes/7ebb1ea6-cccc-4d1b-9c46-624e8e60334a/audio/128/default.mp3?aid=rss_feed&awCollectionId=2be48404-a43c-4fa8-a32c-760a3216272e&awEpisodeId=7ebb1ea6-cccc-4d1b-9c46-624e8e60334a&feed=Y8lFbOT4)
+
+---
 
 ## Serial
 
@@ -12,17 +22,15 @@ Last updated: 2026-12-03 14:11:31
 
 ---
 
-## Freakonomics Radio
+## TED Talks Daily
 
-### 697. Whose Game Are You Playing?
+### The clean energy juggernaut you didn’t know about | Barry Smitherman
 
-**Released:** 2026-11-27 11:00:00
+**Released:** 2026-12-03 16:00:00
 
-**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/pdst.fm/e/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/2be48404-a43c-4fa8-a32c-760a3216272e/episodes/9eaecef9-93dd-42c7-b931-4f06bb173eaf/audio/128/default.mp3?aid=rss_feed&awCollectionId=2be48404-a43c-4fa8-a32c-760a3216272e&awEpisodeId=9eaecef9-93dd-42c7-b931-4f06bb173eaf&feed=Y8lFbOT4)
+**Listen:** [Direct MP3 Link](https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b10321d4dc316b976a956d3/media.mp3)
 
 ---
-
-## TED Talks Daily
 
 ### How to build your support network | Raj Panjabi
 
@@ -56,24 +64,6 @@ Last updated: 2026-12-03 14:11:31
 
 ---
 
-### How to weave a cultural legacy through storytelling | Cohen Bradley (re-release)
-
-**Released:** 2026-11-28 09:00:00
-
-**Listen:** [Direct MP3 Link](https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b0714d75f5f2316633ac0c8/media.mp3)
-
----
-
-## This American Life
-
-### 479: Little War on the Prairie
-
-**Released:** 2026-11-29 20:00:00
-
-**Listen:** [Direct MP3 Link](https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audio/s/npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/5bc6fe7a-b011-4f83-bcda-0a7140ff115e/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=5bc6fe7a-b011-4f83-bcda-0a7140ff115e&nocache)
-
----
-
 ## Planet Money
 
 ### Remembering Warren Buffett’s big bet
@@ -92,17 +82,25 @@ Last updated: 2026-12-03 14:11:31
 
 ---
 
-## Hidden Brain
+## This American Life
 
-### How Our Possessions Come to Possess Us
+### 479: Little War on the Prairie
 
-**Released:** 2026-11-30 15:00:00
+**Released:** 2026-11-29 20:00:00
 
-**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/df179a36-a022-41e3-bf7c-b7a4efc6f51e/episodes/34181576-a98f-426f-81d4-7b8565677e48/audio/128/default.mp3?aid=rss_feed&awCollectionId=df179a36-a022-41e3-bf7c-b7a4efc6f51e&awEpisodeId=34181576-a98f-426f-81d4-7b8565677e48&feed=kwWc0lhf)
+**Listen:** [Direct MP3 Link](https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audio/s/npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/5bc6fe7a-b011-4f83-bcda-0a7140ff115e/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=5bc6fe7a-b011-4f83-bcda-0a7140ff115e&nocache)
 
 ---
 
 ## The Joe Rogan Experience
+
+### #2591 - Derek, More Plates More Dates
+
+**Released:** 2026-12-03 18:00:00
+
+**Listen:** [Direct MP3 Link](https://traffic.megaphone.fm/GLT6030254032.mp3)
+
+---
 
 ### #2590 - Helen Andrews
 
@@ -128,29 +126,31 @@ Last updated: 2026-12-03 14:11:31
 
 ---
 
-### #2587 - Anthony Kim
+## Hidden Brain
 
-**Released:** 2026-11-26 18:00:00
+### How Our Possessions Come to Possess Us
 
-**Listen:** [Direct MP3 Link](https://traffic.megaphone.fm/GLT9030692803.mp3)
+**Released:** 2026-11-30 15:00:00
+
+**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/df179a36-a022-41e3-bf7c-b7a4efc6f51e/episodes/34181576-a98f-426f-81d4-7b8565677e48/audio/128/default.mp3?aid=rss_feed&awCollectionId=df179a36-a022-41e3-bf7c-b7a4efc6f51e&awEpisodeId=34181576-a98f-426f-81d4-7b8565677e48&feed=kwWc0lhf)
 
 ---
 
 ## 99% Invisible
+
+### 100 Objects #27: Desert Storm Trading Cards
+
+**Released:** 2026-12-04 08:00:00
+
+**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/3bb687b0-04af-4257-90f1-39eef4e631b6/episodes/5eeb765d-031b-44b6-811a-a75c8cc04b98/audio/128/default.mp3?aid=rss_feed&awCollectionId=3bb687b0-04af-4257-90f1-39eef4e631b6&awEpisodeId=5eeb765d-031b-44b6-811a-a75c8cc04b98&feed=BqbsxVfO)
+
+---
 
 ### Lawyer Up
 
 **Released:** 2026-12-01 09:00:00
 
 **Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/3bb687b0-04af-4257-90f1-39eef4e631b6/episodes/b7a207cb-91f6-45dd-845f-7355bf152a0c/audio/128/default.mp3?aid=rss_feed&awCollectionId=3bb687b0-04af-4257-90f1-39eef4e631b6&awEpisodeId=b7a207cb-91f6-45dd-845f-7355bf152a0c&feed=BqbsxVfO)
-
----
-
-### 100 Objects #26: Purity Ring
-
-**Released:** 2026-11-27 08:00:00
-
-**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/3bb687b0-04af-4257-90f1-39eef4e631b6/episodes/ef723187-6eef-4e2c-ab72-351b92a6eb6c/audio/128/default.mp3?aid=rss_feed&awCollectionId=3bb687b0-04af-4257-90f1-39eef4e631b6&awEpisodeId=ef723187-6eef-4e2c-ab72-351b92a6eb6c&feed=BqbsxVfO)
 
 ---
 
@@ -206,21 +206,13 @@ Last updated: 2026-12-03 14:11:31
 
 ---
 
-## The Moth
+## The Tim Ferriss Show
 
-### Wisdom of the Ages: The Moth Radio Hour
+### #892: Jason Fried — The Case Against Planning, Gliding and Not Grinding, 21 Days Without Complaining, and How to Escape the Connoisseur Trap
 
-**Released:** 2026-12-01 08:25:00
+**Released:** 2026-12-03 19:00:00
 
-**Listen:** [Direct MP3 Link](https://pdst.fm/e/tracking.swap.fm/track/v9Uiw3bGr54f6BVZKSyc/pscrb.fm/rss/p/serve.castfire.com/audio/8208731/8208731_2026-04-13-031331.192.mp3?rssID=6066)
-
----
-
-### Right Place, Right Time: The Moth Podcast
-
-**Released:** 2026-11-27 08:50:00
-
-**Listen:** [Direct MP3 Link](https://pdst.fm/e/tracking.swap.fm/track/v9Uiw3bGr54f6BVZKSyc/pscrb.fm/rss/p/serve.castfire.com/audio/8208737/8208737_2026-04-13-031737.192.mp3?rssID=6066)
+**Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/23b6e76c-33bc-45d6-b351-602d303429a2.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
 
 ---
 
@@ -260,7 +252,33 @@ Last updated: 2026-12-03 14:11:31
 
 ---
 
+## The Moth
+
+### BFFs (Beth Friends Forever): The Moth Podcast
+
+**Released:** 2026-12-04 08:25:00
+
+**Listen:** [Direct MP3 Link](https://pdst.fm/e/tracking.swap.fm/track/v9Uiw3bGr54f6BVZKSyc/pscrb.fm/rss/p/serve.castfire.com/audio/8208720/8208720_2026-04-13-030620.192.mp3?rssID=6066)
+
+---
+
+### Wisdom of the Ages: The Moth Radio Hour
+
+**Released:** 2026-12-01 08:25:00
+
+**Listen:** [Direct MP3 Link](https://pdst.fm/e/tracking.swap.fm/track/v9Uiw3bGr54f6BVZKSyc/pscrb.fm/rss/p/serve.castfire.com/audio/8208731/8208731_2026-04-13-031331.192.mp3?rssID=6066)
+
+---
+
 ## Armchair Expert
+
+### Armchair Anonymous: Tiny Decision
+
+**Released:** 2026-12-04 08:30:00
+
+**Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/d79d9799-6218-448a-9a28-7248f97d99b4.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
+
+---
 
 ### Anna Lembke Returns (on letting go of control)
 
@@ -283,14 +301,6 @@ Last updated: 2026-12-03 14:11:31
 **Released:** 2026-11-30 08:30:00
 
 **Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/1365a320-e14b-4da5-986f-2ccdc6655bd2.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
-
----
-
-### Armchair Anonymous: Medical Mix Up
-
-**Released:** 2026-11-27 08:30:00
-
-**Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/75ee5893-beb6-45f9-a5e5-f200f477457f.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
 
 ---
 
