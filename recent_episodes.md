@@ -1,6 +1,6 @@
 # Recent Podcast Episodes
 
-Last updated: 2026-12-05 05:22:10
+Last updated: 2026-12-05 19:42:01
 
 ## Serial
 
@@ -22,17 +22,15 @@ Last updated: 2026-12-05 05:22:10
 
 ---
 
-## This American Life
+## TED Talks Daily
 
-### 479: Little War on the Prairie
+### AI broke cybersecurity — can it fix it? | Mikko Hypponen
 
-**Released:** 2026-11-29 20:00:00
+**Released:** 2026-12-05 16:00:00
 
-**Listen:** [Direct MP3 Link](https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audio/s/npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/5bc6fe7a-b011-4f83-bcda-0a7140ff115e/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=5bc6fe7a-b011-4f83-bcda-0a7140ff115e&nocache)
+**Listen:** [Direct MP3 Link](https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b1190cc2f8918f6df4f7e94/media.mp3)
 
 ---
-
-## TED Talks Daily
 
 ### A comedian's plan to break out of the algorithm | George Civeris
 
@@ -66,11 +64,47 @@ Last updated: 2026-12-05 05:22:10
 
 ---
 
-### How to build a reputation that gets you job referrals | Stephen Oommen
+## This American Life
 
-**Released:** 2026-11-30 16:00:00
+### 479: Little War on the Prairie
 
-**Listen:** [Direct MP3 Link](https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b0c7233f46394931a2704df/media.mp3)
+**Released:** 2026-11-29 20:00:00
+
+**Listen:** [Direct MP3 Link](https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audio/s/npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/5bc6fe7a-b011-4f83-bcda-0a7140ff115e/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=5bc6fe7a-b011-4f83-bcda-0a7140ff115e&nocache)
+
+---
+
+## The Joe Rogan Experience
+
+### #2592 - Taylor McMahon
+
+**Released:** 2026-12-04 18:00:00
+
+**Listen:** [Direct MP3 Link](https://traffic.megaphone.fm/GLT9754217744.mp3)
+
+---
+
+### #2591 - Derek, More Plates More Dates
+
+**Released:** 2026-12-03 18:00:00
+
+**Listen:** [Direct MP3 Link](https://traffic.megaphone.fm/GLT6030254032.mp3)
+
+---
+
+### #2590 - Helen Andrews
+
+**Released:** 2026-12-02 18:00:00
+
+**Listen:** [Direct MP3 Link](https://traffic.megaphone.fm/GLT2801915453.mp3)
+
+---
+
+### #2589 - Bobby Lee
+
+**Released:** 2026-12-01 18:00:00
+
+**Listen:** [Direct MP3 Link](https://traffic.megaphone.fm/GLT5209042220.mp3)
 
 ---
 
@@ -120,41 +154,15 @@ Last updated: 2026-12-05 05:22:10
 
 ---
 
-## The Joe Rogan Experience
-
-### #2592 - Taylor McMahon
-
-**Released:** 2026-12-04 18:00:00
-
-**Listen:** [Direct MP3 Link](https://traffic.megaphone.fm/GLT9754217744.mp3)
-
----
-
-### #2591 - Derek, More Plates More Dates
-
-**Released:** 2026-12-03 18:00:00
-
-**Listen:** [Direct MP3 Link](https://traffic.megaphone.fm/GLT6030254032.mp3)
-
----
-
-### #2590 - Helen Andrews
-
-**Released:** 2026-12-02 18:00:00
-
-**Listen:** [Direct MP3 Link](https://traffic.megaphone.fm/GLT2801915453.mp3)
-
----
-
-### #2589 - Bobby Lee
-
-**Released:** 2026-12-01 18:00:00
-
-**Listen:** [Direct MP3 Link](https://traffic.megaphone.fm/GLT5209042220.mp3)
-
----
-
 ## Stuff You Should Know
+
+### Selects: La Dame de Fer (Eiffel Tower)
+
+**Released:** 2026-12-05 10:00:00
+
+**Listen:** [Direct MP3 Link](https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/c3ea9047-d7c1-4da9-b5cd-b512015199a9/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e)
+
+---
 
 ### The Galapagos Affair
 
@@ -180,14 +188,6 @@ Last updated: 2026-12-05 05:22:10
 
 ---
 
-### Selects: Star Wars Holiday Spectacular
-
-**Released:** 2026-11-28 10:00:00
-
-**Listen:** [Direct MP3 Link](https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/35db71cb-b3c3-4514-9a30-b50b0156ca23/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e)
-
----
-
 ## How I Built This
 
 ### Tate’s Bake Shop: Kathleen King. The Baker Who Made a $500 Million Comeback (2019)
@@ -206,16 +206,6 @@ Last updated: 2026-12-05 05:22:10
 
 ---
 
-## The Tim Ferriss Show
-
-### #892: Jason Fried — The Case Against Planning, Gliding and Not Grinding, 21 Days Without Complaining, and How to Escape the Connoisseur Trap
-
-**Released:** 2026-12-03 19:00:00
-
-**Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/23b6e76c-33bc-45d6-b351-602d303429a2.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
-
----
-
 ## Conan O'Brien Needs A Friend
 
 ### Breaking Down the James Bond News with the Chill Chums
@@ -231,6 +221,24 @@ Last updated: 2026-12-05 05:22:10
 **Released:** 2026-11-30 05:05:00
 
 **Listen:** [Direct MP3 Link](https://pdrl.fm/f3efd0/dts.podtrac.com/redirect.mp3/arttrk.com/p/ST44R/claritaspod.com/measure/stitcher.simplecastaudio.com/c945bd13-c7f3-4f22-95b5-4bf98e12b21f/episodes/59ec8195-02bc-46aa-9e7a-ba1b326e33c0/audio/128/default.mp3?aid=rss_feed&awCollectionId=c945bd13-c7f3-4f22-95b5-4bf98e12b21f&awEpisodeId=59ec8195-02bc-46aa-9e7a-ba1b326e33c0&feed=dHoohVNH)
+
+---
+
+## The Moth
+
+### BFFs (Beth Friends Forever): The Moth Podcast
+
+**Released:** 2026-12-04 08:25:00
+
+**Listen:** [Direct MP3 Link](https://pdst.fm/e/tracking.swap.fm/track/v9Uiw3bGr54f6BVZKSyc/pscrb.fm/rss/p/serve.castfire.com/audio/8208720/8208720_2026-04-13-030620.192.mp3?rssID=6066)
+
+---
+
+### Wisdom of the Ages: The Moth Radio Hour
+
+**Released:** 2026-12-01 08:25:00
+
+**Listen:** [Direct MP3 Link](https://pdst.fm/e/tracking.swap.fm/track/v9Uiw3bGr54f6BVZKSyc/pscrb.fm/rss/p/serve.castfire.com/audio/8208731/8208731_2026-04-13-031331.192.mp3?rssID=6066)
 
 ---
 
@@ -286,21 +294,13 @@ Last updated: 2026-12-05 05:22:10
 
 ---
 
-## The Moth
+## The Tim Ferriss Show
 
-### BFFs (Beth Friends Forever): The Moth Podcast
+### #892: Jason Fried — The Case Against Planning, Gliding and Not Grinding, 21 Days Without Complaining, and How to Escape the Connoisseur Trap
 
-**Released:** 2026-12-04 08:25:00
+**Released:** 2026-12-03 19:00:00
 
-**Listen:** [Direct MP3 Link](https://pdst.fm/e/tracking.swap.fm/track/v9Uiw3bGr54f6BVZKSyc/pscrb.fm/rss/p/serve.castfire.com/audio/8208720/8208720_2026-04-13-030620.192.mp3?rssID=6066)
-
----
-
-### Wisdom of the Ages: The Moth Radio Hour
-
-**Released:** 2026-12-01 08:25:00
-
-**Listen:** [Direct MP3 Link](https://pdst.fm/e/tracking.swap.fm/track/v9Uiw3bGr54f6BVZKSyc/pscrb.fm/rss/p/serve.castfire.com/audio/8208731/8208731_2026-04-13-031331.192.mp3?rssID=6066)
+**Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/23b6e76c-33bc-45d6-b351-602d303429a2.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
 
 ---
 
