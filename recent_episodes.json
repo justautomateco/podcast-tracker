@@ -1,12 +1,5 @@
 [
   {
-    "guid": "4f3c9c71-950b-4d03-92a3-1c165626b7d6",
-    "episode_title": "METRO - So Long, Aqueduct",
-    "release_date": "2026-12-03 09:00:00",
-    "mp3_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/nyt.simplecastaudio.com/521189a6-a4f6-404d-85cf-455a989a10a4/episodes/15729e7c-9433-41a4-b1fd-9a55cd09cbd0/audio/128/default.mp3?aid=rss_feed&awCollectionId=521189a6-a4f6-404d-85cf-455a989a10a4&awEpisodeId=15729e7c-9433-41a4-b1fd-9a55cd09cbd0&feed=PpzWFGhg",
-    "podcast_name": "Serial"
-  },
-  {
     "guid": "da4696bf-228f-465b-8bcd-ac3bff8f48ed",
     "episode_title": "698. Is Happiness the Wrong Goal?",
     "release_date": "2026-12-04 11:00:00",
@@ -49,39 +42,18 @@
     "podcast_name": "TED Talks Daily"
   },
   {
+    "guid": "4f3c9c71-950b-4d03-92a3-1c165626b7d6",
+    "episode_title": "METRO - So Long, Aqueduct",
+    "release_date": "2026-12-03 09:00:00",
+    "mp3_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/nyt.simplecastaudio.com/521189a6-a4f6-404d-85cf-455a989a10a4/episodes/15729e7c-9433-41a4-b1fd-9a55cd09cbd0/audio/128/default.mp3?aid=rss_feed&awCollectionId=521189a6-a4f6-404d-85cf-455a989a10a4&awEpisodeId=15729e7c-9433-41a4-b1fd-9a55cd09cbd0&feed=PpzWFGhg",
+    "podcast_name": "Serial"
+  },
+  {
     "guid": "37194 at https://www.thisamericanlife.org",
     "episode_title": "479: Little War on the Prairie",
     "release_date": "2026-11-29 20:00:00",
     "mp3_url": "https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audio/s/npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/5bc6fe7a-b011-4f83-bcda-0a7140ff115e/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=5bc6fe7a-b011-4f83-bcda-0a7140ff115e&nocache",
     "podcast_name": "This American Life"
-  },
-  {
-    "guid": "9cfa3dd0-ef86-11f1-9cf3-0bb635701bd0",
-    "episode_title": "#2592 - Taylor McMahon",
-    "release_date": "2026-12-04 18:00:00",
-    "mp3_url": "https://traffic.megaphone.fm/GLT9754217744.mp3",
-    "podcast_name": "The Joe Rogan Experience"
-  },
-  {
-    "guid": "9ec8db8c-eecb-11f1-b33e-5f3e3111b1fc",
-    "episode_title": "#2591 - Derek, More Plates More Dates",
-    "release_date": "2026-12-03 18:00:00",
-    "mp3_url": "https://traffic.megaphone.fm/GLT6030254032.mp3",
-    "podcast_name": "The Joe Rogan Experience"
-  },
-  {
-    "guid": "4ffc02ac-ede2-11f1-a0c8-17ecffe13d64",
-    "episode_title": "#2590 - Helen Andrews",
-    "release_date": "2026-12-02 18:00:00",
-    "mp3_url": "https://traffic.megaphone.fm/GLT2801915453.mp3",
-    "podcast_name": "The Joe Rogan Experience"
-  },
-  {
-    "guid": "603b6366-ed0f-11f1-9e67-e7751a0c5a42",
-    "episode_title": "#2589 - Bobby Lee",
-    "release_date": "2026-12-01 18:00:00",
-    "mp3_url": "https://traffic.megaphone.fm/GLT5209042220.mp3",
-    "podcast_name": "The Joe Rogan Experience"
   },
   {
     "guid": "2ab426e3-9157-494d-b6b7-8718ad0924b6",
@@ -98,13 +70,6 @@
     "podcast_name": "Planet Money"
   },
   {
-    "guid": "afd31628-3ed1-4d7a-a814-fab8dd7c5514",
-    "episode_title": "How Our Possessions Come to Possess Us",
-    "release_date": "2026-11-30 15:00:00",
-    "mp3_url": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/df179a36-a022-41e3-bf7c-b7a4efc6f51e/episodes/34181576-a98f-426f-81d4-7b8565677e48/audio/128/default.mp3?aid=rss_feed&awCollectionId=df179a36-a022-41e3-bf7c-b7a4efc6f51e&awEpisodeId=34181576-a98f-426f-81d4-7b8565677e48&feed=kwWc0lhf",
-    "podcast_name": "Hidden Brain"
-  },
-  {
     "guid": "745141e5-3ac3-4b1d-84b3-33a05fe67cca",
     "episode_title": "100 Objects #27: Desert Storm Trading Cards",
     "release_date": "2026-12-04 08:00:00",
@@ -117,6 +82,13 @@
     "release_date": "2026-12-01 09:00:00",
     "mp3_url": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/3bb687b0-04af-4257-90f1-39eef4e631b6/episodes/b7a207cb-91f6-45dd-845f-7355bf152a0c/audio/128/default.mp3?aid=rss_feed&awCollectionId=3bb687b0-04af-4257-90f1-39eef4e631b6&awEpisodeId=b7a207cb-91f6-45dd-845f-7355bf152a0c&feed=BqbsxVfO",
     "podcast_name": "99% Invisible"
+  },
+  {
+    "guid": "afd31628-3ed1-4d7a-a814-fab8dd7c5514",
+    "episode_title": "How Our Possessions Come to Possess Us",
+    "release_date": "2026-11-30 15:00:00",
+    "mp3_url": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/df179a36-a022-41e3-bf7c-b7a4efc6f51e/episodes/34181576-a98f-426f-81d4-7b8565677e48/audio/128/default.mp3?aid=rss_feed&awCollectionId=df179a36-a022-41e3-bf7c-b7a4efc6f51e&awEpisodeId=34181576-a98f-426f-81d4-7b8565677e48&feed=kwWc0lhf",
+    "podcast_name": "Hidden Brain"
   },
   {
     "guid": "c3ea9047-d7c1-4da9-b5cd-b512015199a9",
@@ -147,6 +119,34 @@
     "podcast_name": "Stuff You Should Know"
   },
   {
+    "guid": "9cfa3dd0-ef86-11f1-9cf3-0bb635701bd0",
+    "episode_title": "#2592 - Taylor McMahon",
+    "release_date": "2026-12-04 18:00:00",
+    "mp3_url": "https://traffic.megaphone.fm/GLT9754217744.mp3",
+    "podcast_name": "The Joe Rogan Experience"
+  },
+  {
+    "guid": "9ec8db8c-eecb-11f1-b33e-5f3e3111b1fc",
+    "episode_title": "#2591 - Derek, More Plates More Dates",
+    "release_date": "2026-12-03 18:00:00",
+    "mp3_url": "https://traffic.megaphone.fm/GLT6030254032.mp3",
+    "podcast_name": "The Joe Rogan Experience"
+  },
+  {
+    "guid": "4ffc02ac-ede2-11f1-a0c8-17ecffe13d64",
+    "episode_title": "#2590 - Helen Andrews",
+    "release_date": "2026-12-02 18:00:00",
+    "mp3_url": "https://traffic.megaphone.fm/GLT2801915453.mp3",
+    "podcast_name": "The Joe Rogan Experience"
+  },
+  {
+    "guid": "603b6366-ed0f-11f1-9e67-e7751a0c5a42",
+    "episode_title": "#2589 - Bobby Lee",
+    "release_date": "2026-12-01 18:00:00",
+    "mp3_url": "https://traffic.megaphone.fm/GLT5209042220.mp3",
+    "podcast_name": "The Joe Rogan Experience"
+  },
+  {
     "guid": "49fdf550-d220-11f1-b770-ffcd719fd214",
     "episode_title": "Tate\u2019s Bake Shop: Kathleen King. The Baker Who Made a $500 Million Comeback (2019)",
     "release_date": "2026-12-03 05:00:00",
@@ -159,34 +159,6 @@
     "release_date": "2026-11-30 08:10:00",
     "mp3_url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6932455514.mp3",
     "podcast_name": "How I Built This"
-  },
-  {
-    "guid": "996659ef-b2ad-403f-80a9-db6bcaa7a9b6",
-    "episode_title": "Breaking Down the James Bond News with the Chill Chums",
-    "release_date": "2026-12-03 05:05:00",
-    "mp3_url": "https://pdrl.fm/f3efd0/dts.podtrac.com/redirect.mp3/arttrk.com/p/ST44R/claritaspod.com/measure/stitcher.simplecastaudio.com/c945bd13-c7f3-4f22-95b5-4bf98e12b21f/episodes/fc60cfff-0649-4641-8fe7-af3a7a463dbf/audio/128/default.mp3?aid=rss_feed&awCollectionId=c945bd13-c7f3-4f22-95b5-4bf98e12b21f&awEpisodeId=fc60cfff-0649-4641-8fe7-af3a7a463dbf&feed=dHoohVNH",
-    "podcast_name": "Conan O'Brien Needs A Friend"
-  },
-  {
-    "guid": "ff8ec99a-b45c-42b6-bdb5-7d2601f94ec4",
-    "episode_title": "Adam Driver (2026)",
-    "release_date": "2026-11-30 05:05:00",
-    "mp3_url": "https://pdrl.fm/f3efd0/dts.podtrac.com/redirect.mp3/arttrk.com/p/ST44R/claritaspod.com/measure/stitcher.simplecastaudio.com/c945bd13-c7f3-4f22-95b5-4bf98e12b21f/episodes/59ec8195-02bc-46aa-9e7a-ba1b326e33c0/audio/128/default.mp3?aid=rss_feed&awCollectionId=c945bd13-c7f3-4f22-95b5-4bf98e12b21f&awEpisodeId=59ec8195-02bc-46aa-9e7a-ba1b326e33c0&feed=dHoohVNH",
-    "podcast_name": "Conan O'Brien Needs A Friend"
-  },
-  {
-    "guid": "7971acc2-89d4-11f0-b13f-7f9b7b3a2072",
-    "episode_title": "BFFs (Beth Friends Forever): The Moth Podcast",
-    "release_date": "2026-12-04 08:25:00",
-    "mp3_url": "https://pdst.fm/e/tracking.swap.fm/track/v9Uiw3bGr54f6BVZKSyc/pscrb.fm/rss/p/serve.castfire.com/audio/8208720/8208720_2026-04-13-030620.192.mp3?rssID=6066",
-    "podcast_name": "The Moth"
-  },
-  {
-    "guid": "784b335e-89d4-11f0-b13f-37f0ddf20d6e",
-    "episode_title": "Wisdom of the Ages: The Moth Radio Hour",
-    "release_date": "2026-12-01 08:25:00",
-    "mp3_url": "https://pdst.fm/e/tracking.swap.fm/track/v9Uiw3bGr54f6BVZKSyc/pscrb.fm/rss/p/serve.castfire.com/audio/8208731/8208731_2026-04-13-031331.192.mp3?rssID=6066",
-    "podcast_name": "The Moth"
   },
   {
     "guid": "gid://art19-episode-locator/V0/DPFhVbtvsY3t9hXDsPJfg_Zx7MrZDChvCLVTjU4KlVQ",
@@ -217,6 +189,41 @@
     "podcast_name": "Armchair Expert"
   },
   {
+    "guid": "996659ef-b2ad-403f-80a9-db6bcaa7a9b6",
+    "episode_title": "Breaking Down the James Bond News with the Chill Chums",
+    "release_date": "2026-12-03 05:05:00",
+    "mp3_url": "https://pdrl.fm/f3efd0/dts.podtrac.com/redirect.mp3/arttrk.com/p/ST44R/claritaspod.com/measure/stitcher.simplecastaudio.com/c945bd13-c7f3-4f22-95b5-4bf98e12b21f/episodes/fc60cfff-0649-4641-8fe7-af3a7a463dbf/audio/128/default.mp3?aid=rss_feed&awCollectionId=c945bd13-c7f3-4f22-95b5-4bf98e12b21f&awEpisodeId=fc60cfff-0649-4641-8fe7-af3a7a463dbf&feed=dHoohVNH",
+    "podcast_name": "Conan O'Brien Needs A Friend"
+  },
+  {
+    "guid": "ff8ec99a-b45c-42b6-bdb5-7d2601f94ec4",
+    "episode_title": "Adam Driver (2026)",
+    "release_date": "2026-11-30 05:05:00",
+    "mp3_url": "https://pdrl.fm/f3efd0/dts.podtrac.com/redirect.mp3/arttrk.com/p/ST44R/claritaspod.com/measure/stitcher.simplecastaudio.com/c945bd13-c7f3-4f22-95b5-4bf98e12b21f/episodes/59ec8195-02bc-46aa-9e7a-ba1b326e33c0/audio/128/default.mp3?aid=rss_feed&awCollectionId=c945bd13-c7f3-4f22-95b5-4bf98e12b21f&awEpisodeId=59ec8195-02bc-46aa-9e7a-ba1b326e33c0&feed=dHoohVNH",
+    "podcast_name": "Conan O'Brien Needs A Friend"
+  },
+  {
+    "guid": "gid://art19-episode-locator/V0/ZVoWRUie3RcEShjqLmupd_B8TwGdAN4PbsOECBCOgeU",
+    "episode_title": "#892: Jason Fried \u2014 The Case Against Planning, Gliding and Not Grinding, 21 Days Without Complaining, and How to Escape the Connoisseur Trap",
+    "release_date": "2026-12-03 19:00:00",
+    "mp3_url": "https://rss.art19.com/episodes/23b6e76c-33bc-45d6-b351-602d303429a2.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca",
+    "podcast_name": "The Tim Ferriss Show"
+  },
+  {
+    "guid": "7971acc2-89d4-11f0-b13f-7f9b7b3a2072",
+    "episode_title": "BFFs (Beth Friends Forever): The Moth Podcast",
+    "release_date": "2026-12-04 08:25:00",
+    "mp3_url": "https://pdst.fm/e/tracking.swap.fm/track/v9Uiw3bGr54f6BVZKSyc/pscrb.fm/rss/p/serve.castfire.com/audio/8208720/8208720_2026-04-13-030620.192.mp3?rssID=6066",
+    "podcast_name": "The Moth"
+  },
+  {
+    "guid": "784b335e-89d4-11f0-b13f-37f0ddf20d6e",
+    "episode_title": "Wisdom of the Ages: The Moth Radio Hour",
+    "release_date": "2026-12-01 08:25:00",
+    "mp3_url": "https://pdst.fm/e/tracking.swap.fm/track/v9Uiw3bGr54f6BVZKSyc/pscrb.fm/rss/p/serve.castfire.com/audio/8208731/8208731_2026-04-13-031331.192.mp3?rssID=6066",
+    "podcast_name": "The Moth"
+  },
+  {
     "guid": "99f01603-723d-4857-8fa6-c5ffca5ccee1",
     "episode_title": "\"Pedro Pascal \u2013 LIVE at The Hollywood Bowl\"",
     "release_date": "2026-12-03 08:00:00",
@@ -229,12 +236,5 @@
     "release_date": "2026-11-30 08:01:00",
     "mp3_url": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/559b7461-a7b0-4341-b142-0ae492cb0a65/episodes/6204cf13-c895-4300-84b0-9269a351ce64/audio/128/default.mp3?aid=rss_feed&awCollectionId=559b7461-a7b0-4341-b142-0ae492cb0a65&awEpisodeId=6204cf13-c895-4300-84b0-9269a351ce64&feed=hNaFxXpO",
     "podcast_name": "SmartLess "
-  },
-  {
-    "guid": "gid://art19-episode-locator/V0/ZVoWRUie3RcEShjqLmupd_B8TwGdAN4PbsOECBCOgeU",
-    "episode_title": "#892: Jason Fried \u2014 The Case Against Planning, Gliding and Not Grinding, 21 Days Without Complaining, and How to Escape the Connoisseur Trap",
-    "release_date": "2026-12-03 19:00:00",
-    "mp3_url": "https://rss.art19.com/episodes/23b6e76c-33bc-45d6-b351-602d303429a2.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca",
-    "podcast_name": "The Tim Ferriss Show"
   }
 ]
