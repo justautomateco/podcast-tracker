@@ -1,6 +1,6 @@
 # Recent Podcast Episodes
 
-Last updated: 2026-12-06 04:58:41
+Last updated: 2026-12-06 19:42:22
 
 ## Freakonomics Radio
 
@@ -12,7 +12,25 @@ Last updated: 2026-12-06 04:58:41
 
 ---
 
+## Serial
+
+### METRO - So Long, Aqueduct
+
+**Released:** 2026-12-03 09:00:00
+
+**Listen:** [Direct MP3 Link](https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/nyt.simplecastaudio.com/521189a6-a4f6-404d-85cf-455a989a10a4/episodes/15729e7c-9433-41a4-b1fd-9a55cd09cbd0/audio/128/default.mp3?aid=rss_feed&awCollectionId=521189a6-a4f6-404d-85cf-455a989a10a4&awEpisodeId=15729e7c-9433-41a4-b1fd-9a55cd09cbd0&feed=PpzWFGhg)
+
+---
+
 ## TED Talks Daily
+
+### Sunday Pick: Laverne Cox | from Design Matters
+
+**Released:** 2026-12-06 07:00:00
+
+**Listen:** [Direct MP3 Link](https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b12e2b6aaf674b16b9e61cf/media.mp3)
+
+---
 
 ### AI broke cybersecurity — can it fix it? | Mikko Hypponen
 
@@ -46,24 +64,6 @@ Last updated: 2026-12-06 04:58:41
 
 ---
 
-### How to squeeze all the juice out of retirement | Riley Moynes (re-release)
-
-**Released:** 2026-12-01 16:00:00
-
-**Listen:** [Direct MP3 Link](https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b0c72e0f46394931a2704e0/media.mp3)
-
----
-
-## Serial
-
-### METRO - So Long, Aqueduct
-
-**Released:** 2026-12-03 09:00:00
-
-**Listen:** [Direct MP3 Link](https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/nyt.simplecastaudio.com/521189a6-a4f6-404d-85cf-455a989a10a4/episodes/15729e7c-9433-41a4-b1fd-9a55cd09cbd0/audio/128/default.mp3?aid=rss_feed&awCollectionId=521189a6-a4f6-404d-85cf-455a989a10a4&awEpisodeId=15729e7c-9433-41a4-b1fd-9a55cd09cbd0&feed=PpzWFGhg)
-
----
-
 ## This American Life
 
 ### 479: Little War on the Prairie
@@ -71,42 +71,6 @@ Last updated: 2026-12-06 04:58:41
 **Released:** 2026-11-29 20:00:00
 
 **Listen:** [Direct MP3 Link](https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audio/s/npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/5bc6fe7a-b011-4f83-bcda-0a7140ff115e/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=5bc6fe7a-b011-4f83-bcda-0a7140ff115e&nocache)
-
----
-
-## Planet Money
-
-### How Warren Buffett actually got rich 
-
-**Released:** 2026-12-04 22:35:02
-
-**Listen:** [Direct MP3 Link](https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/8d760491-6c16-48ff-9f59-e4a0f4359191/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=8d760491-6c16-48ff-9f59-e4a0f4359191&feed=hvWWWzRv&t=podcast&e=nx-s1-6065758&p=510289&d=1218&size=19499116)
-
----
-
-### Remembering Warren Buffett’s big bet
-
-**Released:** 2026-12-02 08:00:00
-
-**Listen:** [Direct MP3 Link](https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/4b9b0914-6963-4cc2-82aa-387784a10e4c/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=4b9b0914-6963-4cc2-82aa-387784a10e4c&feed=hvWWWzRv&t=podcast&e=nx-s1-6060870&p=510289&d=1268&size=20289079)
-
----
-
-## 99% Invisible
-
-### 100 Objects #27: Desert Storm Trading Cards
-
-**Released:** 2026-12-04 08:00:00
-
-**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/3bb687b0-04af-4257-90f1-39eef4e631b6/episodes/5eeb765d-031b-44b6-811a-a75c8cc04b98/audio/128/default.mp3?aid=rss_feed&awCollectionId=3bb687b0-04af-4257-90f1-39eef4e631b6&awEpisodeId=5eeb765d-031b-44b6-811a-a75c8cc04b98&feed=BqbsxVfO)
-
----
-
-### Lawyer Up
-
-**Released:** 2026-12-01 09:00:00
-
-**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/3bb687b0-04af-4257-90f1-39eef4e631b6/episodes/b7a207cb-91f6-45dd-845f-7355bf152a0c/audio/128/default.mp3?aid=rss_feed&awCollectionId=3bb687b0-04af-4257-90f1-39eef4e631b6&awEpisodeId=b7a207cb-91f6-45dd-845f-7355bf152a0c&feed=BqbsxVfO)
 
 ---
 
@@ -188,6 +152,52 @@ Last updated: 2026-12-06 04:58:41
 
 ---
 
+## Planet Money
+
+### How Warren Buffett actually got rich 
+
+**Released:** 2026-12-04 22:35:02
+
+**Listen:** [Direct MP3 Link](https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/8d760491-6c16-48ff-9f59-e4a0f4359191/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=8d760491-6c16-48ff-9f59-e4a0f4359191&feed=hvWWWzRv&t=podcast&e=nx-s1-6065758&p=510289&d=1218&size=19499116)
+
+---
+
+### Remembering Warren Buffett’s big bet
+
+**Released:** 2026-12-02 08:00:00
+
+**Listen:** [Direct MP3 Link](https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/4b9b0914-6963-4cc2-82aa-387784a10e4c/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=4b9b0914-6963-4cc2-82aa-387784a10e4c&feed=hvWWWzRv&t=podcast&e=nx-s1-6060870&p=510289&d=1268&size=20289079)
+
+---
+
+## 99% Invisible
+
+### 100 Objects #27: Desert Storm Trading Cards
+
+**Released:** 2026-12-04 08:00:00
+
+**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/3bb687b0-04af-4257-90f1-39eef4e631b6/episodes/5eeb765d-031b-44b6-811a-a75c8cc04b98/audio/128/default.mp3?aid=rss_feed&awCollectionId=3bb687b0-04af-4257-90f1-39eef4e631b6&awEpisodeId=5eeb765d-031b-44b6-811a-a75c8cc04b98&feed=BqbsxVfO)
+
+---
+
+### Lawyer Up
+
+**Released:** 2026-12-01 09:00:00
+
+**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/3bb687b0-04af-4257-90f1-39eef4e631b6/episodes/b7a207cb-91f6-45dd-845f-7355bf152a0c/audio/128/default.mp3?aid=rss_feed&awCollectionId=3bb687b0-04af-4257-90f1-39eef4e631b6&awEpisodeId=b7a207cb-91f6-45dd-845f-7355bf152a0c&feed=BqbsxVfO)
+
+---
+
+## The Tim Ferriss Show
+
+### #892: Jason Fried — The Case Against Planning, Gliding and Not Grinding, 21 Days Without Complaining, and How to Escape the Connoisseur Trap
+
+**Released:** 2026-12-03 19:00:00
+
+**Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/23b6e76c-33bc-45d6-b351-602d303429a2.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
+
+---
+
 ## How I Built This
 
 ### Tate’s Bake Shop: Kathleen King. The Baker Who Made a $500 Million Comeback (2019)
@@ -206,40 +216,6 @@ Last updated: 2026-12-06 04:58:41
 
 ---
 
-## Armchair Expert
-
-### Armchair Anonymous: Tiny Decision
-
-**Released:** 2026-12-04 08:30:00
-
-**Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/d79d9799-6218-448a-9a28-7248f97d99b4.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
-
----
-
-### Anna Lembke Returns (on letting go of control)
-
-**Released:** 2026-12-02 08:30:00
-
-**Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/6797e16a-2c1b-41d3-9d4a-2b2150ff57b3.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
-
----
-
-### Mom's Car: Justine Lupe & Briana Pozner
-
-**Released:** 2026-12-01 08:30:00
-
-**Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/52c936aa-239d-4ed1-a1b8-5a63c75fd543.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
-
----
-
-### Vince Vaughn Returns
-
-**Released:** 2026-11-30 08:30:00
-
-**Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/1365a320-e14b-4da5-986f-2ccdc6655bd2.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
-
----
-
 ## Conan O'Brien Needs A Friend
 
 ### Breaking Down the James Bond News with the Chill Chums
@@ -255,16 +231,6 @@ Last updated: 2026-12-06 04:58:41
 **Released:** 2026-11-30 05:05:00
 
 **Listen:** [Direct MP3 Link](https://pdrl.fm/f3efd0/dts.podtrac.com/redirect.mp3/arttrk.com/p/ST44R/claritaspod.com/measure/stitcher.simplecastaudio.com/c945bd13-c7f3-4f22-95b5-4bf98e12b21f/episodes/59ec8195-02bc-46aa-9e7a-ba1b326e33c0/audio/128/default.mp3?aid=rss_feed&awCollectionId=c945bd13-c7f3-4f22-95b5-4bf98e12b21f&awEpisodeId=59ec8195-02bc-46aa-9e7a-ba1b326e33c0&feed=dHoohVNH)
-
----
-
-## The Tim Ferriss Show
-
-### #892: Jason Fried — The Case Against Planning, Gliding and Not Grinding, 21 Days Without Complaining, and How to Escape the Connoisseur Trap
-
-**Released:** 2026-12-03 19:00:00
-
-**Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/23b6e76c-33bc-45d6-b351-602d303429a2.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
 
 ---
 
@@ -301,6 +267,40 @@ Last updated: 2026-12-06 04:58:41
 **Released:** 2026-11-30 08:01:00
 
 **Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/559b7461-a7b0-4341-b142-0ae492cb0a65/episodes/6204cf13-c895-4300-84b0-9269a351ce64/audio/128/default.mp3?aid=rss_feed&awCollectionId=559b7461-a7b0-4341-b142-0ae492cb0a65&awEpisodeId=6204cf13-c895-4300-84b0-9269a351ce64&feed=hNaFxXpO)
+
+---
+
+## Armchair Expert
+
+### Armchair Anonymous: Tiny Decision
+
+**Released:** 2026-12-04 08:30:00
+
+**Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/d79d9799-6218-448a-9a28-7248f97d99b4.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
+
+---
+
+### Anna Lembke Returns (on letting go of control)
+
+**Released:** 2026-12-02 08:30:00
+
+**Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/6797e16a-2c1b-41d3-9d4a-2b2150ff57b3.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
+
+---
+
+### Mom's Car: Justine Lupe & Briana Pozner
+
+**Released:** 2026-12-01 08:30:00
+
+**Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/52c936aa-239d-4ed1-a1b8-5a63c75fd543.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
+
+---
+
+### Vince Vaughn Returns
+
+**Released:** 2026-11-30 08:30:00
+
+**Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/1365a320-e14b-4da5-986f-2ccdc6655bd2.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
 
 ---
 

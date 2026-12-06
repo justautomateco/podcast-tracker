@@ -7,6 +7,20 @@
     "podcast_name": "Freakonomics Radio"
   },
   {
+    "guid": "4f3c9c71-950b-4d03-92a3-1c165626b7d6",
+    "episode_title": "METRO - So Long, Aqueduct",
+    "release_date": "2026-12-03 09:00:00",
+    "mp3_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/nyt.simplecastaudio.com/521189a6-a4f6-404d-85cf-455a989a10a4/episodes/15729e7c-9433-41a4-b1fd-9a55cd09cbd0/audio/128/default.mp3?aid=rss_feed&awCollectionId=521189a6-a4f6-404d-85cf-455a989a10a4&awEpisodeId=15729e7c-9433-41a4-b1fd-9a55cd09cbd0&feed=PpzWFGhg",
+    "podcast_name": "Serial"
+  },
+  {
+    "guid": "6b12e2b6aaf674b16b9e61cf",
+    "episode_title": "Sunday Pick: Laverne Cox | from Design Matters",
+    "release_date": "2026-12-06 07:00:00",
+    "mp3_url": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b12e2b6aaf674b16b9e61cf/media.mp3",
+    "podcast_name": "TED Talks Daily"
+  },
+  {
     "guid": "6b1190cc2f8918f6df4f7e94",
     "episode_title": "AI broke cybersecurity \u2014 can it fix it? | Mikko Hypponen",
     "release_date": "2026-12-05 16:00:00",
@@ -35,53 +49,11 @@
     "podcast_name": "TED Talks Daily"
   },
   {
-    "guid": "6b0c72e0f46394931a2704e0",
-    "episode_title": "How to squeeze all the juice out of retirement | Riley Moynes (re-release)",
-    "release_date": "2026-12-01 16:00:00",
-    "mp3_url": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b0c72e0f46394931a2704e0/media.mp3",
-    "podcast_name": "TED Talks Daily"
-  },
-  {
-    "guid": "4f3c9c71-950b-4d03-92a3-1c165626b7d6",
-    "episode_title": "METRO - So Long, Aqueduct",
-    "release_date": "2026-12-03 09:00:00",
-    "mp3_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/nyt.simplecastaudio.com/521189a6-a4f6-404d-85cf-455a989a10a4/episodes/15729e7c-9433-41a4-b1fd-9a55cd09cbd0/audio/128/default.mp3?aid=rss_feed&awCollectionId=521189a6-a4f6-404d-85cf-455a989a10a4&awEpisodeId=15729e7c-9433-41a4-b1fd-9a55cd09cbd0&feed=PpzWFGhg",
-    "podcast_name": "Serial"
-  },
-  {
     "guid": "37194 at https://www.thisamericanlife.org",
     "episode_title": "479: Little War on the Prairie",
     "release_date": "2026-11-29 20:00:00",
     "mp3_url": "https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audio/s/npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/5bc6fe7a-b011-4f83-bcda-0a7140ff115e/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=5bc6fe7a-b011-4f83-bcda-0a7140ff115e&nocache",
     "podcast_name": "This American Life"
-  },
-  {
-    "guid": "2ab426e3-9157-494d-b6b7-8718ad0924b6",
-    "episode_title": "How Warren Buffett actually got rich ",
-    "release_date": "2026-12-04 22:35:02",
-    "mp3_url": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/8d760491-6c16-48ff-9f59-e4a0f4359191/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=8d760491-6c16-48ff-9f59-e4a0f4359191&feed=hvWWWzRv&t=podcast&e=nx-s1-6065758&p=510289&d=1218&size=19499116",
-    "podcast_name": "Planet Money"
-  },
-  {
-    "guid": "e7faeb51-4a8e-4fa7-a421-fb1ddd0a0722",
-    "episode_title": "Remembering Warren Buffett\u2019s big bet",
-    "release_date": "2026-12-02 08:00:00",
-    "mp3_url": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/4b9b0914-6963-4cc2-82aa-387784a10e4c/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=4b9b0914-6963-4cc2-82aa-387784a10e4c&feed=hvWWWzRv&t=podcast&e=nx-s1-6060870&p=510289&d=1268&size=20289079",
-    "podcast_name": "Planet Money"
-  },
-  {
-    "guid": "745141e5-3ac3-4b1d-84b3-33a05fe67cca",
-    "episode_title": "100 Objects #27: Desert Storm Trading Cards",
-    "release_date": "2026-12-04 08:00:00",
-    "mp3_url": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/3bb687b0-04af-4257-90f1-39eef4e631b6/episodes/5eeb765d-031b-44b6-811a-a75c8cc04b98/audio/128/default.mp3?aid=rss_feed&awCollectionId=3bb687b0-04af-4257-90f1-39eef4e631b6&awEpisodeId=5eeb765d-031b-44b6-811a-a75c8cc04b98&feed=BqbsxVfO",
-    "podcast_name": "99% Invisible"
-  },
-  {
-    "guid": "372c1695-ba15-4586-99f7-64cfccf125a2",
-    "episode_title": "Lawyer Up",
-    "release_date": "2026-12-01 09:00:00",
-    "mp3_url": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/3bb687b0-04af-4257-90f1-39eef4e631b6/episodes/b7a207cb-91f6-45dd-845f-7355bf152a0c/audio/128/default.mp3?aid=rss_feed&awCollectionId=3bb687b0-04af-4257-90f1-39eef4e631b6&awEpisodeId=b7a207cb-91f6-45dd-845f-7355bf152a0c&feed=BqbsxVfO",
-    "podcast_name": "99% Invisible"
   },
   {
     "guid": "afd31628-3ed1-4d7a-a814-fab8dd7c5514",
@@ -147,6 +119,41 @@
     "podcast_name": "The Joe Rogan Experience"
   },
   {
+    "guid": "2ab426e3-9157-494d-b6b7-8718ad0924b6",
+    "episode_title": "How Warren Buffett actually got rich ",
+    "release_date": "2026-12-04 22:35:02",
+    "mp3_url": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/8d760491-6c16-48ff-9f59-e4a0f4359191/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=8d760491-6c16-48ff-9f59-e4a0f4359191&feed=hvWWWzRv&t=podcast&e=nx-s1-6065758&p=510289&d=1218&size=19499116",
+    "podcast_name": "Planet Money"
+  },
+  {
+    "guid": "e7faeb51-4a8e-4fa7-a421-fb1ddd0a0722",
+    "episode_title": "Remembering Warren Buffett\u2019s big bet",
+    "release_date": "2026-12-02 08:00:00",
+    "mp3_url": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/4b9b0914-6963-4cc2-82aa-387784a10e4c/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=4b9b0914-6963-4cc2-82aa-387784a10e4c&feed=hvWWWzRv&t=podcast&e=nx-s1-6060870&p=510289&d=1268&size=20289079",
+    "podcast_name": "Planet Money"
+  },
+  {
+    "guid": "745141e5-3ac3-4b1d-84b3-33a05fe67cca",
+    "episode_title": "100 Objects #27: Desert Storm Trading Cards",
+    "release_date": "2026-12-04 08:00:00",
+    "mp3_url": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/3bb687b0-04af-4257-90f1-39eef4e631b6/episodes/5eeb765d-031b-44b6-811a-a75c8cc04b98/audio/128/default.mp3?aid=rss_feed&awCollectionId=3bb687b0-04af-4257-90f1-39eef4e631b6&awEpisodeId=5eeb765d-031b-44b6-811a-a75c8cc04b98&feed=BqbsxVfO",
+    "podcast_name": "99% Invisible"
+  },
+  {
+    "guid": "372c1695-ba15-4586-99f7-64cfccf125a2",
+    "episode_title": "Lawyer Up",
+    "release_date": "2026-12-01 09:00:00",
+    "mp3_url": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/3bb687b0-04af-4257-90f1-39eef4e631b6/episodes/b7a207cb-91f6-45dd-845f-7355bf152a0c/audio/128/default.mp3?aid=rss_feed&awCollectionId=3bb687b0-04af-4257-90f1-39eef4e631b6&awEpisodeId=b7a207cb-91f6-45dd-845f-7355bf152a0c&feed=BqbsxVfO",
+    "podcast_name": "99% Invisible"
+  },
+  {
+    "guid": "gid://art19-episode-locator/V0/ZVoWRUie3RcEShjqLmupd_B8TwGdAN4PbsOECBCOgeU",
+    "episode_title": "#892: Jason Fried \u2014 The Case Against Planning, Gliding and Not Grinding, 21 Days Without Complaining, and How to Escape the Connoisseur Trap",
+    "release_date": "2026-12-03 19:00:00",
+    "mp3_url": "https://rss.art19.com/episodes/23b6e76c-33bc-45d6-b351-602d303429a2.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca",
+    "podcast_name": "The Tim Ferriss Show"
+  },
+  {
     "guid": "49fdf550-d220-11f1-b770-ffcd719fd214",
     "episode_title": "Tate\u2019s Bake Shop: Kathleen King. The Baker Who Made a $500 Million Comeback (2019)",
     "release_date": "2026-12-03 05:00:00",
@@ -161,34 +168,6 @@
     "podcast_name": "How I Built This"
   },
   {
-    "guid": "gid://art19-episode-locator/V0/DPFhVbtvsY3t9hXDsPJfg_Zx7MrZDChvCLVTjU4KlVQ",
-    "episode_title": "Armchair Anonymous: Tiny Decision",
-    "release_date": "2026-12-04 08:30:00",
-    "mp3_url": "https://rss.art19.com/episodes/d79d9799-6218-448a-9a28-7248f97d99b4.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca",
-    "podcast_name": "Armchair Expert"
-  },
-  {
-    "guid": "gid://art19-episode-locator/V0/E9BrTs3RnGSYbpCDoXxMot_NHLT_XG-XK-BenGjDE3g",
-    "episode_title": "Anna Lembke Returns (on letting go of control)",
-    "release_date": "2026-12-02 08:30:00",
-    "mp3_url": "https://rss.art19.com/episodes/6797e16a-2c1b-41d3-9d4a-2b2150ff57b3.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca",
-    "podcast_name": "Armchair Expert"
-  },
-  {
-    "guid": "gid://art19-episode-locator/V0/FQN_JVx7b4gM5-qgg99XAbU-5nr8ZTsYUh3U_prus0A",
-    "episode_title": "Mom's Car: Justine Lupe & Briana Pozner",
-    "release_date": "2026-12-01 08:30:00",
-    "mp3_url": "https://rss.art19.com/episodes/52c936aa-239d-4ed1-a1b8-5a63c75fd543.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca",
-    "podcast_name": "Armchair Expert"
-  },
-  {
-    "guid": "gid://art19-episode-locator/V0/wpXla9g99c-oFbPb74zuf2E_vlFOu-70NYEgtHlrkZk",
-    "episode_title": "Vince Vaughn Returns",
-    "release_date": "2026-11-30 08:30:00",
-    "mp3_url": "https://rss.art19.com/episodes/1365a320-e14b-4da5-986f-2ccdc6655bd2.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca",
-    "podcast_name": "Armchair Expert"
-  },
-  {
     "guid": "996659ef-b2ad-403f-80a9-db6bcaa7a9b6",
     "episode_title": "Breaking Down the James Bond News with the Chill Chums",
     "release_date": "2026-12-03 05:05:00",
@@ -201,13 +180,6 @@
     "release_date": "2026-11-30 05:05:00",
     "mp3_url": "https://pdrl.fm/f3efd0/dts.podtrac.com/redirect.mp3/arttrk.com/p/ST44R/claritaspod.com/measure/stitcher.simplecastaudio.com/c945bd13-c7f3-4f22-95b5-4bf98e12b21f/episodes/59ec8195-02bc-46aa-9e7a-ba1b326e33c0/audio/128/default.mp3?aid=rss_feed&awCollectionId=c945bd13-c7f3-4f22-95b5-4bf98e12b21f&awEpisodeId=59ec8195-02bc-46aa-9e7a-ba1b326e33c0&feed=dHoohVNH",
     "podcast_name": "Conan O'Brien Needs A Friend"
-  },
-  {
-    "guid": "gid://art19-episode-locator/V0/ZVoWRUie3RcEShjqLmupd_B8TwGdAN4PbsOECBCOgeU",
-    "episode_title": "#892: Jason Fried \u2014 The Case Against Planning, Gliding and Not Grinding, 21 Days Without Complaining, and How to Escape the Connoisseur Trap",
-    "release_date": "2026-12-03 19:00:00",
-    "mp3_url": "https://rss.art19.com/episodes/23b6e76c-33bc-45d6-b351-602d303429a2.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca",
-    "podcast_name": "The Tim Ferriss Show"
   },
   {
     "guid": "7971acc2-89d4-11f0-b13f-7f9b7b3a2072",
@@ -236,5 +208,33 @@
     "release_date": "2026-11-30 08:01:00",
     "mp3_url": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/559b7461-a7b0-4341-b142-0ae492cb0a65/episodes/6204cf13-c895-4300-84b0-9269a351ce64/audio/128/default.mp3?aid=rss_feed&awCollectionId=559b7461-a7b0-4341-b142-0ae492cb0a65&awEpisodeId=6204cf13-c895-4300-84b0-9269a351ce64&feed=hNaFxXpO",
     "podcast_name": "SmartLess "
+  },
+  {
+    "guid": "gid://art19-episode-locator/V0/DPFhVbtvsY3t9hXDsPJfg_Zx7MrZDChvCLVTjU4KlVQ",
+    "episode_title": "Armchair Anonymous: Tiny Decision",
+    "release_date": "2026-12-04 08:30:00",
+    "mp3_url": "https://rss.art19.com/episodes/d79d9799-6218-448a-9a28-7248f97d99b4.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca",
+    "podcast_name": "Armchair Expert"
+  },
+  {
+    "guid": "gid://art19-episode-locator/V0/E9BrTs3RnGSYbpCDoXxMot_NHLT_XG-XK-BenGjDE3g",
+    "episode_title": "Anna Lembke Returns (on letting go of control)",
+    "release_date": "2026-12-02 08:30:00",
+    "mp3_url": "https://rss.art19.com/episodes/6797e16a-2c1b-41d3-9d4a-2b2150ff57b3.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca",
+    "podcast_name": "Armchair Expert"
+  },
+  {
+    "guid": "gid://art19-episode-locator/V0/FQN_JVx7b4gM5-qgg99XAbU-5nr8ZTsYUh3U_prus0A",
+    "episode_title": "Mom's Car: Justine Lupe & Briana Pozner",
+    "release_date": "2026-12-01 08:30:00",
+    "mp3_url": "https://rss.art19.com/episodes/52c936aa-239d-4ed1-a1b8-5a63c75fd543.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca",
+    "podcast_name": "Armchair Expert"
+  },
+  {
+    "guid": "gid://art19-episode-locator/V0/wpXla9g99c-oFbPb74zuf2E_vlFOu-70NYEgtHlrkZk",
+    "episode_title": "Vince Vaughn Returns",
+    "release_date": "2026-11-30 08:30:00",
+    "mp3_url": "https://rss.art19.com/episodes/1365a320-e14b-4da5-986f-2ccdc6655bd2.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca",
+    "podcast_name": "Armchair Expert"
   }
 ]
