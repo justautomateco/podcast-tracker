@@ -7,25 +7,11 @@
     "podcast_name": "Serial"
   },
   {
-    "guid": "da4696bf-228f-465b-8bcd-ac3bff8f48ed",
-    "episode_title": "698. Is Happiness the Wrong Goal?",
-    "release_date": "2026-12-04 11:00:00",
-    "mp3_url": "https://mgln.ai/e/2/pdst.fm/e/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/2be48404-a43c-4fa8-a32c-760a3216272e/episodes/7ebb1ea6-cccc-4d1b-9c46-624e8e60334a/audio/128/default.mp3?aid=rss_feed&awCollectionId=2be48404-a43c-4fa8-a32c-760a3216272e&awEpisodeId=7ebb1ea6-cccc-4d1b-9c46-624e8e60334a&feed=Y8lFbOT4",
-    "podcast_name": "Freakonomics Radio"
-  },
-  {
-    "guid": "2ab426e3-9157-494d-b6b7-8718ad0924b6",
-    "episode_title": "How Warren Buffett actually got rich ",
-    "release_date": "2026-12-04 22:35:02",
-    "mp3_url": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/8d760491-6c16-48ff-9f59-e4a0f4359191/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=8d760491-6c16-48ff-9f59-e4a0f4359191&feed=hvWWWzRv&t=podcast&e=nx-s1-6065758&p=510289&d=1218&size=19499116",
-    "podcast_name": "Planet Money"
-  },
-  {
-    "guid": "e7faeb51-4a8e-4fa7-a421-fb1ddd0a0722",
-    "episode_title": "Remembering Warren Buffett\u2019s big bet",
-    "release_date": "2026-12-02 08:00:00",
-    "mp3_url": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/4b9b0914-6963-4cc2-82aa-387784a10e4c/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=4b9b0914-6963-4cc2-82aa-387784a10e4c&feed=hvWWWzRv&t=podcast&e=nx-s1-6060870&p=510289&d=1268&size=20289079",
-    "podcast_name": "Planet Money"
+    "guid": "6b13167c10471f761a80409c",
+    "episode_title": "Ethereum's cofounder on the future of crypto and AI | Vitalik Buterin",
+    "release_date": "2026-12-07 16:00:00",
+    "mp3_url": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b13167c10471f761a80409c/media.mp3",
+    "podcast_name": "TED Talks Daily"
   },
   {
     "guid": "6b12e2b6aaf674b16b9e61cf",
@@ -56,11 +42,25 @@
     "podcast_name": "TED Talks Daily"
   },
   {
-    "guid": "6b0eebef6e85744b0974fa0d",
-    "episode_title": "How to build your support network | Raj Panjabi",
-    "release_date": "2026-12-02 16:00:00",
-    "mp3_url": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b0eebef6e85744b0974fa0d/media.mp3",
-    "podcast_name": "TED Talks Daily"
+    "guid": "da4696bf-228f-465b-8bcd-ac3bff8f48ed",
+    "episode_title": "698. Is Happiness the Wrong Goal?",
+    "release_date": "2026-12-04 11:00:00",
+    "mp3_url": "https://mgln.ai/e/2/pdst.fm/e/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/2be48404-a43c-4fa8-a32c-760a3216272e/episodes/7ebb1ea6-cccc-4d1b-9c46-624e8e60334a/audio/128/default.mp3?aid=rss_feed&awCollectionId=2be48404-a43c-4fa8-a32c-760a3216272e&awEpisodeId=7ebb1ea6-cccc-4d1b-9c46-624e8e60334a&feed=Y8lFbOT4",
+    "podcast_name": "Freakonomics Radio"
+  },
+  {
+    "guid": "2ab426e3-9157-494d-b6b7-8718ad0924b6",
+    "episode_title": "How Warren Buffett actually got rich ",
+    "release_date": "2026-12-04 22:35:02",
+    "mp3_url": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/8d760491-6c16-48ff-9f59-e4a0f4359191/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=8d760491-6c16-48ff-9f59-e4a0f4359191&feed=hvWWWzRv&t=podcast&e=nx-s1-6065758&p=510289&d=1218&size=19499116",
+    "podcast_name": "Planet Money"
+  },
+  {
+    "guid": "e7faeb51-4a8e-4fa7-a421-fb1ddd0a0722",
+    "episode_title": "Remembering Warren Buffett\u2019s big bet",
+    "release_date": "2026-12-02 08:00:00",
+    "mp3_url": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/4b9b0914-6963-4cc2-82aa-387784a10e4c/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=4b9b0914-6963-4cc2-82aa-387784a10e4c&feed=hvWWWzRv&t=podcast&e=nx-s1-6060870&p=510289&d=1268&size=20289079",
+    "podcast_name": "Planet Money"
   },
   {
     "guid": "37484 at https://www.thisamericanlife.org",
@@ -98,10 +98,10 @@
     "podcast_name": "The Joe Rogan Experience"
   },
   {
-    "guid": "afd31628-3ed1-4d7a-a814-fab8dd7c5514",
-    "episode_title": "How Our Possessions Come to Possess Us",
-    "release_date": "2026-11-30 15:00:00",
-    "mp3_url": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/df179a36-a022-41e3-bf7c-b7a4efc6f51e/episodes/34181576-a98f-426f-81d4-7b8565677e48/audio/128/default.mp3?aid=rss_feed&awCollectionId=df179a36-a022-41e3-bf7c-b7a4efc6f51e&awEpisodeId=34181576-a98f-426f-81d4-7b8565677e48&feed=kwWc0lhf",
+    "guid": "f98f8fba-f022-4e2c-94b5-0bdf31268be1",
+    "episode_title": "Learning to Let Things Go",
+    "release_date": "2026-12-07 15:00:00",
+    "mp3_url": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/df179a36-a022-41e3-bf7c-b7a4efc6f51e/episodes/a2751623-9296-4245-8184-e7369a42f8f3/audio/128/default.mp3?aid=rss_feed&awCollectionId=df179a36-a022-41e3-bf7c-b7a4efc6f51e&awEpisodeId=a2751623-9296-4245-8184-e7369a42f8f3&feed=kwWc0lhf",
     "podcast_name": "Hidden Brain"
   },
   {
@@ -154,32 +154,18 @@
     "podcast_name": "The Tim Ferriss Show"
   },
   {
+    "guid": "4a1b936c-d220-11f1-b770-93a0b4991486",
+    "episode_title": "Darn Tough: Ric Cabot. The Wild Promise That Turned a Failing Sock Mill Into a $150M/Year Business",
+    "release_date": "2026-12-07 08:10:00",
+    "mp3_url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP1914313317.mp3",
+    "podcast_name": "How I Built This"
+  },
+  {
     "guid": "49fdf550-d220-11f1-b770-ffcd719fd214",
     "episode_title": "Tate\u2019s Bake Shop: Kathleen King. The Baker Who Made a $500 Million Comeback (2019)",
     "release_date": "2026-12-03 05:00:00",
     "mp3_url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8553671103.mp3",
     "podcast_name": "How I Built This"
-  },
-  {
-    "guid": "49dee62e-d220-11f1-b770-7798f7aff7c5",
-    "episode_title": "PopUp Bagels: Adam Goldberg. How a Pandemic Hobby Became a $100M Business",
-    "release_date": "2026-11-30 08:10:00",
-    "mp3_url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6932455514.mp3",
-    "podcast_name": "How I Built This"
-  },
-  {
-    "guid": "ebf457ab-ca22-45e5-acc8-147ceb4d5914",
-    "episode_title": "Timothy Olyphant Live from the SiriusXM Garage",
-    "release_date": "2026-12-07 05:05:00",
-    "mp3_url": "https://pdrl.fm/f3efd0/dts.podtrac.com/redirect.mp3/arttrk.com/p/ST44R/claritaspod.com/measure/stitcher.simplecastaudio.com/c945bd13-c7f3-4f22-95b5-4bf98e12b21f/episodes/9af1f745-9508-46e1-bbc3-766a880eb443/audio/128/default.mp3?aid=rss_feed&awCollectionId=c945bd13-c7f3-4f22-95b5-4bf98e12b21f&awEpisodeId=9af1f745-9508-46e1-bbc3-766a880eb443&feed=dHoohVNH",
-    "podcast_name": "Conan O'Brien Needs A Friend"
-  },
-  {
-    "guid": "996659ef-b2ad-403f-80a9-db6bcaa7a9b6",
-    "episode_title": "Breaking Down the James Bond News with the Chill Chums",
-    "release_date": "2026-12-03 05:05:00",
-    "mp3_url": "https://pdrl.fm/f3efd0/dts.podtrac.com/redirect.mp3/arttrk.com/p/ST44R/claritaspod.com/measure/stitcher.simplecastaudio.com/c945bd13-c7f3-4f22-95b5-4bf98e12b21f/episodes/fc60cfff-0649-4641-8fe7-af3a7a463dbf/audio/128/default.mp3?aid=rss_feed&awCollectionId=c945bd13-c7f3-4f22-95b5-4bf98e12b21f&awEpisodeId=fc60cfff-0649-4641-8fe7-af3a7a463dbf&feed=dHoohVNH",
-    "podcast_name": "Conan O'Brien Needs A Friend"
   },
   {
     "guid": "7971acc2-89d4-11f0-b13f-7f9b7b3a2072",
@@ -196,18 +182,11 @@
     "podcast_name": "The Moth"
   },
   {
-    "guid": "99f01603-723d-4857-8fa6-c5ffca5ccee1",
-    "episode_title": "\"Pedro Pascal \u2013 LIVE at The Hollywood Bowl\"",
-    "release_date": "2026-12-03 08:00:00",
-    "mp3_url": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/559b7461-a7b0-4341-b142-0ae492cb0a65/episodes/ca1a1bf9-a679-4c04-a49c-360cfc6f5b24/audio/128/default.mp3?aid=rss_feed&awCollectionId=559b7461-a7b0-4341-b142-0ae492cb0a65&awEpisodeId=ca1a1bf9-a679-4c04-a49c-360cfc6f5b24&feed=hNaFxXpO",
-    "podcast_name": "SmartLess "
-  },
-  {
-    "guid": "3eb3b983-fd9b-497b-b73f-70a66a12a3c5",
-    "episode_title": "\"Peter Farrelly\"",
-    "release_date": "2026-11-30 08:01:00",
-    "mp3_url": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/559b7461-a7b0-4341-b142-0ae492cb0a65/episodes/6204cf13-c895-4300-84b0-9269a351ce64/audio/128/default.mp3?aid=rss_feed&awCollectionId=559b7461-a7b0-4341-b142-0ae492cb0a65&awEpisodeId=6204cf13-c895-4300-84b0-9269a351ce64&feed=hNaFxXpO",
-    "podcast_name": "SmartLess "
+    "guid": "gid://art19-episode-locator/V0/pRfUGjt_S3ugq4wzrBRgsf9xo71oQe3R3jRSYZD7ATs",
+    "episode_title": "Ezra Frech",
+    "release_date": "2026-12-07 08:30:00",
+    "mp3_url": "https://rss.art19.com/episodes/5794b018-a526-4ca0-96a7-34c45d5887c6.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca",
+    "podcast_name": "Armchair Expert"
   },
   {
     "guid": "gid://art19-episode-locator/V0/DPFhVbtvsY3t9hXDsPJfg_Zx7MrZDChvCLVTjU4KlVQ",
@@ -231,10 +210,31 @@
     "podcast_name": "Armchair Expert"
   },
   {
-    "guid": "gid://art19-episode-locator/V0/wpXla9g99c-oFbPb74zuf2E_vlFOu-70NYEgtHlrkZk",
-    "episode_title": "Vince Vaughn Returns",
-    "release_date": "2026-11-30 08:30:00",
-    "mp3_url": "https://rss.art19.com/episodes/1365a320-e14b-4da5-986f-2ccdc6655bd2.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca",
-    "podcast_name": "Armchair Expert"
+    "guid": "ebf457ab-ca22-45e5-acc8-147ceb4d5914",
+    "episode_title": "Timothy Olyphant Live from the SiriusXM Garage",
+    "release_date": "2026-12-07 05:05:00",
+    "mp3_url": "https://pdrl.fm/f3efd0/dts.podtrac.com/redirect.mp3/arttrk.com/p/ST44R/claritaspod.com/measure/stitcher.simplecastaudio.com/c945bd13-c7f3-4f22-95b5-4bf98e12b21f/episodes/9af1f745-9508-46e1-bbc3-766a880eb443/audio/128/default.mp3?aid=rss_feed&awCollectionId=c945bd13-c7f3-4f22-95b5-4bf98e12b21f&awEpisodeId=9af1f745-9508-46e1-bbc3-766a880eb443&feed=dHoohVNH",
+    "podcast_name": "Conan O'Brien Needs A Friend"
+  },
+  {
+    "guid": "996659ef-b2ad-403f-80a9-db6bcaa7a9b6",
+    "episode_title": "Breaking Down the James Bond News with the Chill Chums",
+    "release_date": "2026-12-03 05:05:00",
+    "mp3_url": "https://pdrl.fm/f3efd0/dts.podtrac.com/redirect.mp3/arttrk.com/p/ST44R/claritaspod.com/measure/stitcher.simplecastaudio.com/c945bd13-c7f3-4f22-95b5-4bf98e12b21f/episodes/fc60cfff-0649-4641-8fe7-af3a7a463dbf/audio/128/default.mp3?aid=rss_feed&awCollectionId=c945bd13-c7f3-4f22-95b5-4bf98e12b21f&awEpisodeId=fc60cfff-0649-4641-8fe7-af3a7a463dbf&feed=dHoohVNH",
+    "podcast_name": "Conan O'Brien Needs A Friend"
+  },
+  {
+    "guid": "19fe864b-0a92-474c-b951-5b8acee1ee23",
+    "episode_title": "\"Quentin Tarantino\"",
+    "release_date": "2026-12-07 08:01:00",
+    "mp3_url": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/559b7461-a7b0-4341-b142-0ae492cb0a65/episodes/74852a14-b16c-469b-aeb3-b1536b6cd9dc/audio/128/default.mp3?aid=rss_feed&awCollectionId=559b7461-a7b0-4341-b142-0ae492cb0a65&awEpisodeId=74852a14-b16c-469b-aeb3-b1536b6cd9dc&feed=hNaFxXpO",
+    "podcast_name": "SmartLess "
+  },
+  {
+    "guid": "99f01603-723d-4857-8fa6-c5ffca5ccee1",
+    "episode_title": "\"Pedro Pascal \u2013 LIVE at The Hollywood Bowl\"",
+    "release_date": "2026-12-03 08:00:00",
+    "mp3_url": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/559b7461-a7b0-4341-b142-0ae492cb0a65/episodes/ca1a1bf9-a679-4c04-a49c-360cfc6f5b24/audio/128/default.mp3?aid=rss_feed&awCollectionId=559b7461-a7b0-4341-b142-0ae492cb0a65&awEpisodeId=ca1a1bf9-a679-4c04-a49c-360cfc6f5b24&feed=hNaFxXpO",
+    "podcast_name": "SmartLess "
   }
 ]
