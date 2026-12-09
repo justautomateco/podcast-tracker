@@ -1,14 +1,24 @@
 # Recent Podcast Episodes
 
-Last updated: 2026-12-08 22:51:11
+Last updated: 2026-12-09 08:43:06
 
-## Serial
+## Freakonomics Radio
 
-### METRO - So Long, Aqueduct
+### 698. Is Happiness the Wrong Goal?
 
-**Released:** 2026-12-03 09:00:00
+**Released:** 2026-12-04 11:00:00
 
-**Listen:** [Direct MP3 Link](https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/nyt.simplecastaudio.com/521189a6-a4f6-404d-85cf-455a989a10a4/episodes/15729e7c-9433-41a4-b1fd-9a55cd09cbd0/audio/128/default.mp3?aid=rss_feed&awCollectionId=521189a6-a4f6-404d-85cf-455a989a10a4&awEpisodeId=15729e7c-9433-41a4-b1fd-9a55cd09cbd0&feed=PpzWFGhg)
+**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/pdst.fm/e/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/2be48404-a43c-4fa8-a32c-760a3216272e/episodes/7ebb1ea6-cccc-4d1b-9c46-624e8e60334a/audio/128/default.mp3?aid=rss_feed&awCollectionId=2be48404-a43c-4fa8-a32c-760a3216272e&awEpisodeId=7ebb1ea6-cccc-4d1b-9c46-624e8e60334a&feed=Y8lFbOT4)
+
+---
+
+## This American Life
+
+### 189: Hitler’s Yacht
+
+**Released:** 2026-12-06 20:00:00
+
+**Listen:** [Direct MP3 Link](https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audio/s/npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/90a73264-f87f-4924-b878-a0619f04cfad/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=90a73264-f87f-4924-b878-a0619f04cfad&nocache)
 
 ---
 
@@ -54,31 +64,13 @@ Last updated: 2026-12-08 22:51:11
 
 ---
 
-## Planet Money
+## Serial
 
-### How Warren Buffett actually got rich 
+### METRO - So Long, Aqueduct
 
-**Released:** 2026-12-04 22:35:02
+**Released:** 2026-12-03 09:00:00
 
-**Listen:** [Direct MP3 Link](https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/8d760491-6c16-48ff-9f59-e4a0f4359191/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=8d760491-6c16-48ff-9f59-e4a0f4359191&feed=hvWWWzRv&t=podcast&e=nx-s1-6065758&p=510289&d=1218&size=19499116)
-
----
-
-### Remembering Warren Buffett’s big bet
-
-**Released:** 2026-12-02 08:00:00
-
-**Listen:** [Direct MP3 Link](https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/4b9b0914-6963-4cc2-82aa-387784a10e4c/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=4b9b0914-6963-4cc2-82aa-387784a10e4c&feed=hvWWWzRv&t=podcast&e=nx-s1-6060870&p=510289&d=1268&size=20289079)
-
----
-
-## Freakonomics Radio
-
-### 698. Is Happiness the Wrong Goal?
-
-**Released:** 2026-12-04 11:00:00
-
-**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/pdst.fm/e/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/2be48404-a43c-4fa8-a32c-760a3216272e/episodes/7ebb1ea6-cccc-4d1b-9c46-624e8e60334a/audio/128/default.mp3?aid=rss_feed&awCollectionId=2be48404-a43c-4fa8-a32c-760a3216272e&awEpisodeId=7ebb1ea6-cccc-4d1b-9c46-624e8e60334a&feed=Y8lFbOT4)
+**Listen:** [Direct MP3 Link](https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/nyt.simplecastaudio.com/521189a6-a4f6-404d-85cf-455a989a10a4/episodes/15729e7c-9433-41a4-b1fd-9a55cd09cbd0/audio/128/default.mp3?aid=rss_feed&awCollectionId=521189a6-a4f6-404d-85cf-455a989a10a4&awEpisodeId=15729e7c-9433-41a4-b1fd-9a55cd09cbd0&feed=PpzWFGhg)
 
 ---
 
@@ -92,37 +84,21 @@ Last updated: 2026-12-08 22:51:11
 
 ---
 
-## The Joe Rogan Experience
+## Planet Money
 
-### #2593 - Dave Stewart
+### The most important number in the economy is acting weird right now
 
-**Released:** 2026-12-08 18:00:00
+**Released:** 2026-12-09 08:00:00
 
-**Listen:** [Direct MP3 Link](https://traffic.megaphone.fm/GLT7834883458.mp3)
-
----
-
-### #2592 - Taylor McMahon
-
-**Released:** 2026-12-04 18:00:00
-
-**Listen:** [Direct MP3 Link](https://traffic.megaphone.fm/GLT9754217744.mp3)
+**Listen:** [Direct MP3 Link](https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/a72c922e-c027-44a2-8109-11a0ae7e5ad9/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=a72c922e-c027-44a2-8109-11a0ae7e5ad9&feed=hvWWWzRv&t=podcast&e=nx-s1-6069798&p=510289&d=1297&size=20758427)
 
 ---
 
-### #2591 - Derek, More Plates More Dates
+### How Warren Buffett actually got rich 
 
-**Released:** 2026-12-03 18:00:00
+**Released:** 2026-12-04 22:35:02
 
-**Listen:** [Direct MP3 Link](https://traffic.megaphone.fm/GLT6030254032.mp3)
-
----
-
-### #2590 - Helen Andrews
-
-**Released:** 2026-12-02 18:00:00
-
-**Listen:** [Direct MP3 Link](https://traffic.megaphone.fm/GLT2801915453.mp3)
+**Listen:** [Direct MP3 Link](https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/8d760491-6c16-48ff-9f59-e4a0f4359191/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=8d760491-6c16-48ff-9f59-e4a0f4359191&feed=hvWWWzRv&t=podcast&e=nx-s1-6065758&p=510289&d=1218&size=19499116)
 
 ---
 
@@ -178,6 +154,40 @@ Last updated: 2026-12-08 22:51:11
 
 ---
 
+## The Joe Rogan Experience
+
+### #2593 - Dave Stewart
+
+**Released:** 2026-12-08 18:00:00
+
+**Listen:** [Direct MP3 Link](https://traffic.megaphone.fm/GLT7834883458.mp3)
+
+---
+
+### #2592 - Taylor McMahon
+
+**Released:** 2026-12-04 18:00:00
+
+**Listen:** [Direct MP3 Link](https://traffic.megaphone.fm/GLT9754217744.mp3)
+
+---
+
+### #2591 - Derek, More Plates More Dates
+
+**Released:** 2026-12-03 18:00:00
+
+**Listen:** [Direct MP3 Link](https://traffic.megaphone.fm/GLT6030254032.mp3)
+
+---
+
+### #2590 - Helen Andrews
+
+**Released:** 2026-12-02 18:00:00
+
+**Listen:** [Direct MP3 Link](https://traffic.megaphone.fm/GLT2801915453.mp3)
+
+---
+
 ## How I Built This
 
 ### Darn Tough: Ric Cabot. The Wild Promise That Turned a Failing Sock Mill Into a $150M/Year Business
@@ -203,50 +213,6 @@ Last updated: 2026-12-08 22:51:11
 **Released:** 2026-12-03 19:00:00
 
 **Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/23b6e76c-33bc-45d6-b351-602d303429a2.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
-
----
-
-## This American Life
-
-### 189: Hitler’s Yacht
-
-**Released:** 2026-12-06 20:00:00
-
-**Listen:** [Direct MP3 Link](https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audio/s/npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/90a73264-f87f-4924-b878-a0619f04cfad/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=90a73264-f87f-4924-b878-a0619f04cfad&nocache)
-
----
-
-## Armchair Expert
-
-### Mom's Car: Nathan Fillion
-
-**Released:** 2026-12-08 08:30:00
-
-**Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/a0e0122a-ef82-4309-b3a8-2820da7d9831.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
-
----
-
-### Ezra Frech
-
-**Released:** 2026-12-07 08:30:00
-
-**Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/5794b018-a526-4ca0-96a7-34c45d5887c6.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
-
----
-
-### Armchair Anonymous: Tiny Decision
-
-**Released:** 2026-12-04 08:30:00
-
-**Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/d79d9799-6218-448a-9a28-7248f97d99b4.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
-
----
-
-### Anna Lembke Returns (on letting go of control)
-
-**Released:** 2026-12-02 08:30:00
-
-**Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/6797e16a-2c1b-41d3-9d4a-2b2150ff57b3.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
 
 ---
 
@@ -301,6 +267,40 @@ Last updated: 2026-12-08 22:51:11
 **Released:** 2026-12-03 08:00:00
 
 **Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/559b7461-a7b0-4341-b142-0ae492cb0a65/episodes/ca1a1bf9-a679-4c04-a49c-360cfc6f5b24/audio/128/default.mp3?aid=rss_feed&awCollectionId=559b7461-a7b0-4341-b142-0ae492cb0a65&awEpisodeId=ca1a1bf9-a679-4c04-a49c-360cfc6f5b24&feed=hNaFxXpO)
+
+---
+
+## Armchair Expert
+
+### Ava DuVernay
+
+**Released:** 2026-12-09 08:30:00
+
+**Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/2425dc1c-340c-437c-9240-a0937bab9480.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
+
+---
+
+### Mom's Car: Nathan Fillion
+
+**Released:** 2026-12-08 08:30:00
+
+**Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/a0e0122a-ef82-4309-b3a8-2820da7d9831.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
+
+---
+
+### Ezra Frech
+
+**Released:** 2026-12-07 08:30:00
+
+**Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/5794b018-a526-4ca0-96a7-34c45d5887c6.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
+
+---
+
+### Armchair Anonymous: Tiny Decision
+
+**Released:** 2026-12-04 08:30:00
+
+**Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/d79d9799-6218-448a-9a28-7248f97d99b4.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
 
 ---
 

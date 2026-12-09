@@ -1,10 +1,17 @@
 [
   {
-    "guid": "4f3c9c71-950b-4d03-92a3-1c165626b7d6",
-    "episode_title": "METRO - So Long, Aqueduct",
-    "release_date": "2026-12-03 09:00:00",
-    "mp3_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/nyt.simplecastaudio.com/521189a6-a4f6-404d-85cf-455a989a10a4/episodes/15729e7c-9433-41a4-b1fd-9a55cd09cbd0/audio/128/default.mp3?aid=rss_feed&awCollectionId=521189a6-a4f6-404d-85cf-455a989a10a4&awEpisodeId=15729e7c-9433-41a4-b1fd-9a55cd09cbd0&feed=PpzWFGhg",
-    "podcast_name": "Serial"
+    "guid": "da4696bf-228f-465b-8bcd-ac3bff8f48ed",
+    "episode_title": "698. Is Happiness the Wrong Goal?",
+    "release_date": "2026-12-04 11:00:00",
+    "mp3_url": "https://mgln.ai/e/2/pdst.fm/e/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/2be48404-a43c-4fa8-a32c-760a3216272e/episodes/7ebb1ea6-cccc-4d1b-9c46-624e8e60334a/audio/128/default.mp3?aid=rss_feed&awCollectionId=2be48404-a43c-4fa8-a32c-760a3216272e&awEpisodeId=7ebb1ea6-cccc-4d1b-9c46-624e8e60334a&feed=Y8lFbOT4",
+    "podcast_name": "Freakonomics Radio"
+  },
+  {
+    "guid": "37484 at https://www.thisamericanlife.org",
+    "episode_title": "189: Hitler\u2019s Yacht",
+    "release_date": "2026-12-06 20:00:00",
+    "mp3_url": "https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audio/s/npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/90a73264-f87f-4924-b878-a0619f04cfad/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=90a73264-f87f-4924-b878-a0619f04cfad&nocache",
+    "podcast_name": "This American Life"
   },
   {
     "guid": "6b133dd0f39cbdd3228d5d22",
@@ -42,25 +49,11 @@
     "podcast_name": "TED Talks Daily"
   },
   {
-    "guid": "2ab426e3-9157-494d-b6b7-8718ad0924b6",
-    "episode_title": "How Warren Buffett actually got rich ",
-    "release_date": "2026-12-04 22:35:02",
-    "mp3_url": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/8d760491-6c16-48ff-9f59-e4a0f4359191/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=8d760491-6c16-48ff-9f59-e4a0f4359191&feed=hvWWWzRv&t=podcast&e=nx-s1-6065758&p=510289&d=1218&size=19499116",
-    "podcast_name": "Planet Money"
-  },
-  {
-    "guid": "e7faeb51-4a8e-4fa7-a421-fb1ddd0a0722",
-    "episode_title": "Remembering Warren Buffett\u2019s big bet",
-    "release_date": "2026-12-02 08:00:00",
-    "mp3_url": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/4b9b0914-6963-4cc2-82aa-387784a10e4c/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=4b9b0914-6963-4cc2-82aa-387784a10e4c&feed=hvWWWzRv&t=podcast&e=nx-s1-6060870&p=510289&d=1268&size=20289079",
-    "podcast_name": "Planet Money"
-  },
-  {
-    "guid": "da4696bf-228f-465b-8bcd-ac3bff8f48ed",
-    "episode_title": "698. Is Happiness the Wrong Goal?",
-    "release_date": "2026-12-04 11:00:00",
-    "mp3_url": "https://mgln.ai/e/2/pdst.fm/e/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/2be48404-a43c-4fa8-a32c-760a3216272e/episodes/7ebb1ea6-cccc-4d1b-9c46-624e8e60334a/audio/128/default.mp3?aid=rss_feed&awCollectionId=2be48404-a43c-4fa8-a32c-760a3216272e&awEpisodeId=7ebb1ea6-cccc-4d1b-9c46-624e8e60334a&feed=Y8lFbOT4",
-    "podcast_name": "Freakonomics Radio"
+    "guid": "4f3c9c71-950b-4d03-92a3-1c165626b7d6",
+    "episode_title": "METRO - So Long, Aqueduct",
+    "release_date": "2026-12-03 09:00:00",
+    "mp3_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/nyt.simplecastaudio.com/521189a6-a4f6-404d-85cf-455a989a10a4/episodes/15729e7c-9433-41a4-b1fd-9a55cd09cbd0/audio/128/default.mp3?aid=rss_feed&awCollectionId=521189a6-a4f6-404d-85cf-455a989a10a4&awEpisodeId=15729e7c-9433-41a4-b1fd-9a55cd09cbd0&feed=PpzWFGhg",
+    "podcast_name": "Serial"
   },
   {
     "guid": "f98f8fba-f022-4e2c-94b5-0bdf31268be1",
@@ -70,32 +63,18 @@
     "podcast_name": "Hidden Brain"
   },
   {
-    "guid": "a63fabe0-f2a2-11f1-ba9f-1b2f3f32dee1",
-    "episode_title": "#2593 - Dave Stewart",
-    "release_date": "2026-12-08 18:00:00",
-    "mp3_url": "https://traffic.megaphone.fm/GLT7834883458.mp3",
-    "podcast_name": "The Joe Rogan Experience"
+    "guid": "c970b3bf-e1a9-4882-b9aa-ee689421c7ae",
+    "episode_title": "The most important number in the economy is acting weird right now",
+    "release_date": "2026-12-09 08:00:00",
+    "mp3_url": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/a72c922e-c027-44a2-8109-11a0ae7e5ad9/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=a72c922e-c027-44a2-8109-11a0ae7e5ad9&feed=hvWWWzRv&t=podcast&e=nx-s1-6069798&p=510289&d=1297&size=20758427",
+    "podcast_name": "Planet Money"
   },
   {
-    "guid": "9cfa3dd0-ef86-11f1-9cf3-0bb635701bd0",
-    "episode_title": "#2592 - Taylor McMahon",
-    "release_date": "2026-12-04 18:00:00",
-    "mp3_url": "https://traffic.megaphone.fm/GLT9754217744.mp3",
-    "podcast_name": "The Joe Rogan Experience"
-  },
-  {
-    "guid": "9ec8db8c-eecb-11f1-b33e-5f3e3111b1fc",
-    "episode_title": "#2591 - Derek, More Plates More Dates",
-    "release_date": "2026-12-03 18:00:00",
-    "mp3_url": "https://traffic.megaphone.fm/GLT6030254032.mp3",
-    "podcast_name": "The Joe Rogan Experience"
-  },
-  {
-    "guid": "4ffc02ac-ede2-11f1-a0c8-17ecffe13d64",
-    "episode_title": "#2590 - Helen Andrews",
-    "release_date": "2026-12-02 18:00:00",
-    "mp3_url": "https://traffic.megaphone.fm/GLT2801915453.mp3",
-    "podcast_name": "The Joe Rogan Experience"
+    "guid": "2ab426e3-9157-494d-b6b7-8718ad0924b6",
+    "episode_title": "How Warren Buffett actually got rich ",
+    "release_date": "2026-12-04 22:35:02",
+    "mp3_url": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/8d760491-6c16-48ff-9f59-e4a0f4359191/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=8d760491-6c16-48ff-9f59-e4a0f4359191&feed=hvWWWzRv&t=podcast&e=nx-s1-6065758&p=510289&d=1218&size=19499116",
+    "podcast_name": "Planet Money"
   },
   {
     "guid": "5d44ce29-f1d4-48a3-a971-b504016a5acc",
@@ -140,6 +119,34 @@
     "podcast_name": "99% Invisible"
   },
   {
+    "guid": "a63fabe0-f2a2-11f1-ba9f-1b2f3f32dee1",
+    "episode_title": "#2593 - Dave Stewart",
+    "release_date": "2026-12-08 18:00:00",
+    "mp3_url": "https://traffic.megaphone.fm/GLT7834883458.mp3",
+    "podcast_name": "The Joe Rogan Experience"
+  },
+  {
+    "guid": "9cfa3dd0-ef86-11f1-9cf3-0bb635701bd0",
+    "episode_title": "#2592 - Taylor McMahon",
+    "release_date": "2026-12-04 18:00:00",
+    "mp3_url": "https://traffic.megaphone.fm/GLT9754217744.mp3",
+    "podcast_name": "The Joe Rogan Experience"
+  },
+  {
+    "guid": "9ec8db8c-eecb-11f1-b33e-5f3e3111b1fc",
+    "episode_title": "#2591 - Derek, More Plates More Dates",
+    "release_date": "2026-12-03 18:00:00",
+    "mp3_url": "https://traffic.megaphone.fm/GLT6030254032.mp3",
+    "podcast_name": "The Joe Rogan Experience"
+  },
+  {
+    "guid": "4ffc02ac-ede2-11f1-a0c8-17ecffe13d64",
+    "episode_title": "#2590 - Helen Andrews",
+    "release_date": "2026-12-02 18:00:00",
+    "mp3_url": "https://traffic.megaphone.fm/GLT2801915453.mp3",
+    "podcast_name": "The Joe Rogan Experience"
+  },
+  {
     "guid": "4a1b936c-d220-11f1-b770-93a0b4991486",
     "episode_title": "Darn Tough: Ric Cabot. The Wild Promise That Turned a Failing Sock Mill Into a $150M/Year Business",
     "release_date": "2026-12-07 08:10:00",
@@ -159,41 +166,6 @@
     "release_date": "2026-12-03 19:00:00",
     "mp3_url": "https://rss.art19.com/episodes/23b6e76c-33bc-45d6-b351-602d303429a2.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca",
     "podcast_name": "The Tim Ferriss Show"
-  },
-  {
-    "guid": "37484 at https://www.thisamericanlife.org",
-    "episode_title": "189: Hitler\u2019s Yacht",
-    "release_date": "2026-12-06 20:00:00",
-    "mp3_url": "https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audio/s/npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/90a73264-f87f-4924-b878-a0619f04cfad/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=90a73264-f87f-4924-b878-a0619f04cfad&nocache",
-    "podcast_name": "This American Life"
-  },
-  {
-    "guid": "gid://art19-episode-locator/V0/9EclokojJNZCK_NUtOWnIHCbcKYJxQTYKzUd1k2xYCA",
-    "episode_title": "Mom's Car: Nathan Fillion",
-    "release_date": "2026-12-08 08:30:00",
-    "mp3_url": "https://rss.art19.com/episodes/a0e0122a-ef82-4309-b3a8-2820da7d9831.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca",
-    "podcast_name": "Armchair Expert"
-  },
-  {
-    "guid": "gid://art19-episode-locator/V0/pRfUGjt_S3ugq4wzrBRgsf9xo71oQe3R3jRSYZD7ATs",
-    "episode_title": "Ezra Frech",
-    "release_date": "2026-12-07 08:30:00",
-    "mp3_url": "https://rss.art19.com/episodes/5794b018-a526-4ca0-96a7-34c45d5887c6.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca",
-    "podcast_name": "Armchair Expert"
-  },
-  {
-    "guid": "gid://art19-episode-locator/V0/DPFhVbtvsY3t9hXDsPJfg_Zx7MrZDChvCLVTjU4KlVQ",
-    "episode_title": "Armchair Anonymous: Tiny Decision",
-    "release_date": "2026-12-04 08:30:00",
-    "mp3_url": "https://rss.art19.com/episodes/d79d9799-6218-448a-9a28-7248f97d99b4.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca",
-    "podcast_name": "Armchair Expert"
-  },
-  {
-    "guid": "gid://art19-episode-locator/V0/E9BrTs3RnGSYbpCDoXxMot_NHLT_XG-XK-BenGjDE3g",
-    "episode_title": "Anna Lembke Returns (on letting go of control)",
-    "release_date": "2026-12-02 08:30:00",
-    "mp3_url": "https://rss.art19.com/episodes/6797e16a-2c1b-41d3-9d4a-2b2150ff57b3.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca",
-    "podcast_name": "Armchair Expert"
   },
   {
     "guid": "787017aa-89d4-11f0-b13f-3f939c00d6f4",
@@ -236,5 +208,33 @@
     "release_date": "2026-12-03 08:00:00",
     "mp3_url": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/559b7461-a7b0-4341-b142-0ae492cb0a65/episodes/ca1a1bf9-a679-4c04-a49c-360cfc6f5b24/audio/128/default.mp3?aid=rss_feed&awCollectionId=559b7461-a7b0-4341-b142-0ae492cb0a65&awEpisodeId=ca1a1bf9-a679-4c04-a49c-360cfc6f5b24&feed=hNaFxXpO",
     "podcast_name": "SmartLess "
+  },
+  {
+    "guid": "gid://art19-episode-locator/V0/Is9X149rHfSylhrNZdlXd3jh7BC6Pw3STt9NScsmULU",
+    "episode_title": "Ava DuVernay",
+    "release_date": "2026-12-09 08:30:00",
+    "mp3_url": "https://rss.art19.com/episodes/2425dc1c-340c-437c-9240-a0937bab9480.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca",
+    "podcast_name": "Armchair Expert"
+  },
+  {
+    "guid": "gid://art19-episode-locator/V0/9EclokojJNZCK_NUtOWnIHCbcKYJxQTYKzUd1k2xYCA",
+    "episode_title": "Mom's Car: Nathan Fillion",
+    "release_date": "2026-12-08 08:30:00",
+    "mp3_url": "https://rss.art19.com/episodes/a0e0122a-ef82-4309-b3a8-2820da7d9831.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca",
+    "podcast_name": "Armchair Expert"
+  },
+  {
+    "guid": "gid://art19-episode-locator/V0/pRfUGjt_S3ugq4wzrBRgsf9xo71oQe3R3jRSYZD7ATs",
+    "episode_title": "Ezra Frech",
+    "release_date": "2026-12-07 08:30:00",
+    "mp3_url": "https://rss.art19.com/episodes/5794b018-a526-4ca0-96a7-34c45d5887c6.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca",
+    "podcast_name": "Armchair Expert"
+  },
+  {
+    "guid": "gid://art19-episode-locator/V0/DPFhVbtvsY3t9hXDsPJfg_Zx7MrZDChvCLVTjU4KlVQ",
+    "episode_title": "Armchair Anonymous: Tiny Decision",
+    "release_date": "2026-12-04 08:30:00",
+    "mp3_url": "https://rss.art19.com/episodes/d79d9799-6218-448a-9a28-7248f97d99b4.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca",
+    "podcast_name": "Armchair Expert"
   }
 ]
