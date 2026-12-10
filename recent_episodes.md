@@ -1,6 +1,16 @@
 # Recent Podcast Episodes
 
-Last updated: 2026-12-09 08:43:06
+Last updated: 2026-12-10 01:59:36
+
+## Serial
+
+### METRO - So Long, Aqueduct
+
+**Released:** 2026-12-03 09:00:00
+
+**Listen:** [Direct MP3 Link](https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/nyt.simplecastaudio.com/521189a6-a4f6-404d-85cf-455a989a10a4/episodes/15729e7c-9433-41a4-b1fd-9a55cd09cbd0/audio/128/default.mp3?aid=rss_feed&awCollectionId=521189a6-a4f6-404d-85cf-455a989a10a4&awEpisodeId=15729e7c-9433-41a4-b1fd-9a55cd09cbd0&feed=PpzWFGhg)
+
+---
 
 ## Freakonomics Radio
 
@@ -12,17 +22,15 @@ Last updated: 2026-12-09 08:43:06
 
 ---
 
-## This American Life
+## TED Talks Daily
 
-### 189: Hitler’s Yacht
+### How AI agents could change online shopping | Tom Gruber
 
-**Released:** 2026-12-06 20:00:00
+**Released:** 2026-12-09 16:00:00
 
-**Listen:** [Direct MP3 Link](https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audio/s/npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/90a73264-f87f-4924-b878-a0619f04cfad/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=90a73264-f87f-4924-b878-a0619f04cfad&nocache)
+**Listen:** [Direct MP3 Link](https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b16e7bd427ef08c9a51d6f4/media.mp3)
 
 ---
-
-## TED Talks Daily
 
 ### The 1-minute secret to forming a new habit | Christine Carter (re-release)
 
@@ -56,34 +64,6 @@ Last updated: 2026-12-09 08:43:06
 
 ---
 
-### A comedian's plan to break out of the algorithm | George Civeris
-
-**Released:** 2026-12-04 16:00:00
-
-**Listen:** [Direct MP3 Link](https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b1091f57b71704ba0f0eb9e/media.mp3)
-
----
-
-## Serial
-
-### METRO - So Long, Aqueduct
-
-**Released:** 2026-12-03 09:00:00
-
-**Listen:** [Direct MP3 Link](https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/nyt.simplecastaudio.com/521189a6-a4f6-404d-85cf-455a989a10a4/episodes/15729e7c-9433-41a4-b1fd-9a55cd09cbd0/audio/128/default.mp3?aid=rss_feed&awCollectionId=521189a6-a4f6-404d-85cf-455a989a10a4&awEpisodeId=15729e7c-9433-41a4-b1fd-9a55cd09cbd0&feed=PpzWFGhg)
-
----
-
-## Hidden Brain
-
-### Learning to Let Things Go
-
-**Released:** 2026-12-07 15:00:00
-
-**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/df179a36-a022-41e3-bf7c-b7a4efc6f51e/episodes/a2751623-9296-4245-8184-e7369a42f8f3/audio/128/default.mp3?aid=rss_feed&awCollectionId=df179a36-a022-41e3-bf7c-b7a4efc6f51e&awEpisodeId=a2751623-9296-4245-8184-e7369a42f8f3&feed=kwWc0lhf)
-
----
-
 ## Planet Money
 
 ### The most important number in the economy is acting weird right now
@@ -102,59 +82,25 @@ Last updated: 2026-12-09 08:43:06
 
 ---
 
-## Stuff You Should Know
+## This American Life
 
-### Hermits: Quiet, Solitary Living
+### 189: Hitler’s Yacht
 
-**Released:** 2026-12-08 10:00:00
+**Released:** 2026-12-06 20:00:00
 
-**Listen:** [Direct MP3 Link](https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/5d44ce29-f1d4-48a3-a971-b504016a5acc/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e)
-
----
-
-### Selects: La Dame de Fer (Eiffel Tower)
-
-**Released:** 2026-12-05 10:00:00
-
-**Listen:** [Direct MP3 Link](https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/c3ea9047-d7c1-4da9-b5cd-b512015199a9/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e)
-
----
-
-### The Galapagos Affair
-
-**Released:** 2026-12-03 10:00:00
-
-**Listen:** [Direct MP3 Link](https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/ff365423-c3f2-41cb-b81e-b501015b8afd/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e)
-
----
-
-### Short Stuff: Fear of Needles
-
-**Released:** 2026-12-02 10:00:00
-
-**Listen:** [Direct MP3 Link](https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/a9c76a96-e84d-4d57-b0ad-b4fd013097d6/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e)
-
----
-
-## 99% Invisible
-
-### Are They Dead Yet?
-
-**Released:** 2026-12-08 09:00:00
-
-**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/3bb687b0-04af-4257-90f1-39eef4e631b6/episodes/c627e39e-a5c6-4f40-920f-59a01e9492bd/audio/128/default.mp3?aid=rss_feed&awCollectionId=3bb687b0-04af-4257-90f1-39eef4e631b6&awEpisodeId=c627e39e-a5c6-4f40-920f-59a01e9492bd&feed=BqbsxVfO)
-
----
-
-### 100 Objects #27: Desert Storm Trading Cards
-
-**Released:** 2026-12-04 08:00:00
-
-**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/3bb687b0-04af-4257-90f1-39eef4e631b6/episodes/5eeb765d-031b-44b6-811a-a75c8cc04b98/audio/128/default.mp3?aid=rss_feed&awCollectionId=3bb687b0-04af-4257-90f1-39eef4e631b6&awEpisodeId=5eeb765d-031b-44b6-811a-a75c8cc04b98&feed=BqbsxVfO)
+**Listen:** [Direct MP3 Link](https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audio/s/npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/90a73264-f87f-4924-b878-a0619f04cfad/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=90a73264-f87f-4924-b878-a0619f04cfad&nocache)
 
 ---
 
 ## The Joe Rogan Experience
+
+### #2594 - Luke Reagan
+
+**Released:** 2026-12-09 18:00:00
+
+**Listen:** [Direct MP3 Link](https://traffic.megaphone.fm/GLT6385747512.mp3)
+
+---
 
 ### #2593 - Dave Stewart
 
@@ -180,11 +126,65 @@ Last updated: 2026-12-09 08:43:06
 
 ---
 
-### #2590 - Helen Andrews
+## 99% Invisible
 
-**Released:** 2026-12-02 18:00:00
+### Are They Dead Yet?
 
-**Listen:** [Direct MP3 Link](https://traffic.megaphone.fm/GLT2801915453.mp3)
+**Released:** 2026-12-08 09:00:00
+
+**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/3bb687b0-04af-4257-90f1-39eef4e631b6/episodes/c627e39e-a5c6-4f40-920f-59a01e9492bd/audio/128/default.mp3?aid=rss_feed&awCollectionId=3bb687b0-04af-4257-90f1-39eef4e631b6&awEpisodeId=c627e39e-a5c6-4f40-920f-59a01e9492bd&feed=BqbsxVfO)
+
+---
+
+### 100 Objects #27: Desert Storm Trading Cards
+
+**Released:** 2026-12-04 08:00:00
+
+**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/3bb687b0-04af-4257-90f1-39eef4e631b6/episodes/5eeb765d-031b-44b6-811a-a75c8cc04b98/audio/128/default.mp3?aid=rss_feed&awCollectionId=3bb687b0-04af-4257-90f1-39eef4e631b6&awEpisodeId=5eeb765d-031b-44b6-811a-a75c8cc04b98&feed=BqbsxVfO)
+
+---
+
+## Hidden Brain
+
+### Learning to Let Things Go
+
+**Released:** 2026-12-07 15:00:00
+
+**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/df179a36-a022-41e3-bf7c-b7a4efc6f51e/episodes/a2751623-9296-4245-8184-e7369a42f8f3/audio/128/default.mp3?aid=rss_feed&awCollectionId=df179a36-a022-41e3-bf7c-b7a4efc6f51e&awEpisodeId=a2751623-9296-4245-8184-e7369a42f8f3&feed=kwWc0lhf)
+
+---
+
+## Stuff You Should Know
+
+### Short Stuff: Blue-Ringed Octopus
+
+**Released:** 2026-12-09 10:00:00
+
+**Listen:** [Direct MP3 Link](https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/df4c0fb3-ae88-4f4b-a41a-b51300eef61f/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e)
+
+---
+
+### Hermits: Quiet, Solitary Living
+
+**Released:** 2026-12-08 10:00:00
+
+**Listen:** [Direct MP3 Link](https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/5d44ce29-f1d4-48a3-a971-b504016a5acc/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e)
+
+---
+
+### Selects: La Dame de Fer (Eiffel Tower)
+
+**Released:** 2026-12-05 10:00:00
+
+**Listen:** [Direct MP3 Link](https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/c3ea9047-d7c1-4da9-b5cd-b512015199a9/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e)
+
+---
+
+### The Galapagos Affair
+
+**Released:** 2026-12-03 10:00:00
+
+**Listen:** [Direct MP3 Link](https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/ff365423-c3f2-41cb-b81e-b501015b8afd/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e)
 
 ---
 
@@ -206,34 +206,6 @@ Last updated: 2026-12-09 08:43:06
 
 ---
 
-## The Tim Ferriss Show
-
-### #892: Jason Fried — The Case Against Planning, Gliding and Not Grinding, 21 Days Without Complaining, and How to Escape the Connoisseur Trap
-
-**Released:** 2026-12-03 19:00:00
-
-**Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/23b6e76c-33bc-45d6-b351-602d303429a2.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
-
----
-
-## The Moth
-
-### Guiding Lights: The Moth Radio Hour
-
-**Released:** 2026-12-08 08:25:00
-
-**Listen:** [Direct MP3 Link](https://pdst.fm/e/tracking.swap.fm/track/v9Uiw3bGr54f6BVZKSyc/pscrb.fm/rss/p/serve.castfire.com/audio/8208729/8208729_2026-04-13-031329.192.mp3?rssID=6066)
-
----
-
-### BFFs (Beth Friends Forever): The Moth Podcast
-
-**Released:** 2026-12-04 08:25:00
-
-**Listen:** [Direct MP3 Link](https://pdst.fm/e/tracking.swap.fm/track/v9Uiw3bGr54f6BVZKSyc/pscrb.fm/rss/p/serve.castfire.com/audio/8208720/8208720_2026-04-13-030620.192.mp3?rssID=6066)
-
----
-
 ## Conan O'Brien Needs A Friend
 
 ### Timothy Olyphant Live from the SiriusXM Garage
@@ -252,21 +224,21 @@ Last updated: 2026-12-09 08:43:06
 
 ---
 
-## SmartLess 
+## The Moth
 
-### "Quentin Tarantino"
+### Guiding Lights: The Moth Radio Hour
 
-**Released:** 2026-12-07 08:01:00
+**Released:** 2026-12-08 08:25:00
 
-**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/559b7461-a7b0-4341-b142-0ae492cb0a65/episodes/74852a14-b16c-469b-aeb3-b1536b6cd9dc/audio/128/default.mp3?aid=rss_feed&awCollectionId=559b7461-a7b0-4341-b142-0ae492cb0a65&awEpisodeId=74852a14-b16c-469b-aeb3-b1536b6cd9dc&feed=hNaFxXpO)
+**Listen:** [Direct MP3 Link](https://pdst.fm/e/tracking.swap.fm/track/v9Uiw3bGr54f6BVZKSyc/pscrb.fm/rss/p/serve.castfire.com/audio/8208729/8208729_2026-04-13-031329.192.mp3?rssID=6066)
 
 ---
 
-### "Pedro Pascal – LIVE at The Hollywood Bowl"
+### BFFs (Beth Friends Forever): The Moth Podcast
 
-**Released:** 2026-12-03 08:00:00
+**Released:** 2026-12-04 08:25:00
 
-**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/559b7461-a7b0-4341-b142-0ae492cb0a65/episodes/ca1a1bf9-a679-4c04-a49c-360cfc6f5b24/audio/128/default.mp3?aid=rss_feed&awCollectionId=559b7461-a7b0-4341-b142-0ae492cb0a65&awEpisodeId=ca1a1bf9-a679-4c04-a49c-360cfc6f5b24&feed=hNaFxXpO)
+**Listen:** [Direct MP3 Link](https://pdst.fm/e/tracking.swap.fm/track/v9Uiw3bGr54f6BVZKSyc/pscrb.fm/rss/p/serve.castfire.com/audio/8208720/8208720_2026-04-13-030620.192.mp3?rssID=6066)
 
 ---
 
@@ -301,6 +273,34 @@ Last updated: 2026-12-09 08:43:06
 **Released:** 2026-12-04 08:30:00
 
 **Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/d79d9799-6218-448a-9a28-7248f97d99b4.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
+
+---
+
+## SmartLess 
+
+### "Quentin Tarantino"
+
+**Released:** 2026-12-07 08:01:00
+
+**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/559b7461-a7b0-4341-b142-0ae492cb0a65/episodes/74852a14-b16c-469b-aeb3-b1536b6cd9dc/audio/128/default.mp3?aid=rss_feed&awCollectionId=559b7461-a7b0-4341-b142-0ae492cb0a65&awEpisodeId=74852a14-b16c-469b-aeb3-b1536b6cd9dc&feed=hNaFxXpO)
+
+---
+
+### "Pedro Pascal – LIVE at The Hollywood Bowl"
+
+**Released:** 2026-12-03 08:00:00
+
+**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/559b7461-a7b0-4341-b142-0ae492cb0a65/episodes/ca1a1bf9-a679-4c04-a49c-360cfc6f5b24/audio/128/default.mp3?aid=rss_feed&awCollectionId=559b7461-a7b0-4341-b142-0ae492cb0a65&awEpisodeId=ca1a1bf9-a679-4c04-a49c-360cfc6f5b24&feed=hNaFxXpO)
+
+---
+
+## The Tim Ferriss Show
+
+### #892: Jason Fried — The Case Against Planning, Gliding and Not Grinding, 21 Days Without Complaining, and How to Escape the Connoisseur Trap
+
+**Released:** 2026-12-03 19:00:00
+
+**Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/23b6e76c-33bc-45d6-b351-602d303429a2.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
 
 ---
 
