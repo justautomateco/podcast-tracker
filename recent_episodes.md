@@ -1,18 +1,16 @@
 # Recent Podcast Episodes
 
-Last updated: 2026-12-11 05:00:31
-
-## Freakonomics Radio
-
-### 698. Is Happiness the Wrong Goal?
-
-**Released:** 2026-12-04 11:00:00
-
-**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/pdst.fm/e/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/2be48404-a43c-4fa8-a32c-760a3216272e/episodes/7ebb1ea6-cccc-4d1b-9c46-624e8e60334a/audio/128/default.mp3?aid=rss_feed&awCollectionId=2be48404-a43c-4fa8-a32c-760a3216272e&awEpisodeId=7ebb1ea6-cccc-4d1b-9c46-624e8e60334a&feed=Y8lFbOT4)
-
----
+Last updated: 2026-12-12 04:50:49
 
 ## TED Talks Daily
+
+### Want someone to change? Ask this question | Philip Jameson
+
+**Released:** 2026-12-11 16:00:00
+
+**Listen:** [Direct MP3 Link](https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b19add2948562f8b2937323/media.mp3)
+
+---
 
 ### Clean energy got 99% cheaper. Why aren’t we using it more? | Tom Steyer, Amy Harder
 
@@ -46,14 +44,6 @@ Last updated: 2026-12-11 05:00:31
 
 ---
 
-### Sunday Pick: Laverne Cox | from Design Matters
-
-**Released:** 2026-12-06 07:00:00
-
-**Listen:** [Direct MP3 Link](https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b12e2b6aaf674b16b9e61cf/media.mp3)
-
----
-
 ## This American Life
 
 ### 189: Hitler’s Yacht
@@ -66,63 +56,19 @@ Last updated: 2026-12-11 05:00:31
 
 ## Planet Money
 
+### Beach houses are falling into the ocean. And you’re paying for it
+
+**Released:** 2026-12-12 01:00:00
+
+**Listen:** [Direct MP3 Link](https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/c6216096-981f-435e-b58a-2a2cb2596c3b/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=c6216096-981f-435e-b58a-2a2cb2596c3b&feed=hvWWWzRv&t=podcast&e=nx-s1-6076356&p=510289&d=1584&size=25347619)
+
+---
+
 ### The most important number in the economy is acting weird right now
 
 **Released:** 2026-12-09 08:00:00
 
 **Listen:** [Direct MP3 Link](https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/a72c922e-c027-44a2-8109-11a0ae7e5ad9/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=a72c922e-c027-44a2-8109-11a0ae7e5ad9&feed=hvWWWzRv&t=podcast&e=nx-s1-6069798&p=510289&d=1297&size=20758427)
-
----
-
-### How Warren Buffett actually got rich 
-
-**Released:** 2026-12-04 22:35:02
-
-**Listen:** [Direct MP3 Link](https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/8d760491-6c16-48ff-9f59-e4a0f4359191/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=8d760491-6c16-48ff-9f59-e4a0f4359191&feed=hvWWWzRv&t=podcast&e=nx-s1-6065758&p=510289&d=1218&size=19499116)
-
----
-
-## The Joe Rogan Experience
-
-### #2595 - Jessica Jackson & Josh Dubin
-
-**Released:** 2026-12-10 18:00:00
-
-**Listen:** [Direct MP3 Link](https://traffic.megaphone.fm/GLT3909965789.mp3)
-
----
-
-### #2594 - Luke Reagan
-
-**Released:** 2026-12-09 18:00:00
-
-**Listen:** [Direct MP3 Link](https://traffic.megaphone.fm/GLT6385747512.mp3)
-
----
-
-### #2593 - Dave Stewart
-
-**Released:** 2026-12-08 18:00:00
-
-**Listen:** [Direct MP3 Link](https://traffic.megaphone.fm/GLT7834883458.mp3)
-
----
-
-### #2592 - Taylor McMahon
-
-**Released:** 2026-12-04 18:00:00
-
-**Listen:** [Direct MP3 Link](https://traffic.megaphone.fm/GLT9754217744.mp3)
-
----
-
-## Hidden Brain
-
-### Learning to Let Things Go
-
-**Released:** 2026-12-07 15:00:00
-
-**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/df179a36-a022-41e3-bf7c-b7a4efc6f51e/episodes/a2751623-9296-4245-8184-e7369a42f8f3/audio/128/default.mp3?aid=rss_feed&awCollectionId=df179a36-a022-41e3-bf7c-b7a4efc6f51e&awEpisodeId=a2751623-9296-4245-8184-e7369a42f8f3&feed=kwWc0lhf)
 
 ---
 
@@ -160,7 +106,25 @@ Last updated: 2026-12-11 05:00:31
 
 ---
 
+## Freakonomics Radio
+
+### 699. Is a Chatbot as Good as a Therapist?
+
+**Released:** 2026-12-11 11:00:00
+
+**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/pdst.fm/e/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/2be48404-a43c-4fa8-a32c-760a3216272e/episodes/53804f3b-439b-42d0-b0d7-8806c4b942db/audio/128/default.mp3?aid=rss_feed&awCollectionId=2be48404-a43c-4fa8-a32c-760a3216272e&awEpisodeId=53804f3b-439b-42d0-b0d7-8806c4b942db&feed=Y8lFbOT4)
+
+---
+
 ## 99% Invisible
+
+### 100 Objects #28: Original Johnny Appleseed Tree
+
+**Released:** 2026-12-11 08:00:00
+
+**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/3bb687b0-04af-4257-90f1-39eef4e631b6/episodes/d94a45d2-8d3a-4628-ab75-842c80f44023/audio/128/default.mp3?aid=rss_feed&awCollectionId=3bb687b0-04af-4257-90f1-39eef4e631b6&awEpisodeId=d94a45d2-8d3a-4628-ab75-842c80f44023&feed=BqbsxVfO)
+
+---
 
 ### Are They Dead Yet?
 
@@ -170,11 +134,65 @@ Last updated: 2026-12-11 05:00:31
 
 ---
 
-### 100 Objects #27: Desert Storm Trading Cards
+## Hidden Brain
 
-**Released:** 2026-12-04 08:00:00
+### Learning to Let Things Go
 
-**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/3bb687b0-04af-4257-90f1-39eef4e631b6/episodes/5eeb765d-031b-44b6-811a-a75c8cc04b98/audio/128/default.mp3?aid=rss_feed&awCollectionId=3bb687b0-04af-4257-90f1-39eef4e631b6&awEpisodeId=5eeb765d-031b-44b6-811a-a75c8cc04b98&feed=BqbsxVfO)
+**Released:** 2026-12-07 15:00:00
+
+**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/df179a36-a022-41e3-bf7c-b7a4efc6f51e/episodes/a2751623-9296-4245-8184-e7369a42f8f3/audio/128/default.mp3?aid=rss_feed&awCollectionId=df179a36-a022-41e3-bf7c-b7a4efc6f51e&awEpisodeId=a2751623-9296-4245-8184-e7369a42f8f3&feed=kwWc0lhf)
+
+---
+
+## The Joe Rogan Experience
+
+### JRE MMA Show #190 with Arman Tsarukyan
+
+**Released:** 2026-12-11 18:00:00
+
+**Listen:** [Direct MP3 Link](https://traffic.megaphone.fm/GLT9590839885.mp3)
+
+---
+
+### #2595 - Jessica Jackson & Josh Dubin
+
+**Released:** 2026-12-10 18:00:00
+
+**Listen:** [Direct MP3 Link](https://traffic.megaphone.fm/GLT3909965789.mp3)
+
+---
+
+### #2594 - Luke Reagan
+
+**Released:** 2026-12-09 18:00:00
+
+**Listen:** [Direct MP3 Link](https://traffic.megaphone.fm/GLT6385747512.mp3)
+
+---
+
+### #2593 - Dave Stewart
+
+**Released:** 2026-12-08 18:00:00
+
+**Listen:** [Direct MP3 Link](https://traffic.megaphone.fm/GLT7834883458.mp3)
+
+---
+
+## How I Built This
+
+### Darn Tough: Ric Cabot. The Wild Promise That Turned a Failing Sock Mill Into a $150M/Year Business
+
+**Released:** 2026-12-10 14:57:00
+
+**Listen:** [Direct MP3 Link](https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP1914313317.mp3)
+
+---
+
+### Lady Gaga & Atom Factory: Troy Carter. How a Down-and-Out Manager Built a Global Superstar (2017) 
+
+**Released:** 2026-12-10 05:00:00
+
+**Listen:** [Direct MP3 Link](https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP5177502671.mp3)
 
 ---
 
@@ -195,24 +213,6 @@ Last updated: 2026-12-11 05:00:31
 **Released:** 2026-12-10 08:00:00
 
 **Listen:** [Direct MP3 Link](https://pdrl.fm/ebe9fc/podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/tracking.swap.fm/track/SxlTEPDY7xDg35RXkASs/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/0e563f45-9d14-4ce8-8ef0-ae32006cd7e7/85fae779-036a-4624-8400-b51c002d0a4d/audio.mp3?utm_source=Podcast&in_playlist=0d4cc74d-fff7-4b89-8818-ae32006cd7f0)
-
----
-
-## How I Built This
-
-### Darn Tough: Ric Cabot. The Wild Promise That Turned a Failing Sock Mill Into a $150M/Year Business
-
-**Released:** 2026-12-10 14:57:00
-
-**Listen:** [Direct MP3 Link](https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP1914313317.mp3)
-
----
-
-### Lady Gaga & Atom Factory: Troy Carter. How a Down-and-Out Manager Built a Global Superstar (2017) 
-
-**Released:** 2026-12-10 05:00:00
-
-**Listen:** [Direct MP3 Link](https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP5177502671.mp3)
 
 ---
 
@@ -252,7 +252,33 @@ Last updated: 2026-12-11 05:00:31
 
 ---
 
+## The Moth
+
+### Think Fast: The Moth Podcast
+
+**Released:** 2026-12-11 08:25:00
+
+**Listen:** [Direct MP3 Link](https://pdst.fm/e/tracking.swap.fm/track/v9Uiw3bGr54f6BVZKSyc/pscrb.fm/rss/p/serve.castfire.com/audio/8208721/8208721_2026-04-13-030821.192.mp3?rssID=6066)
+
+---
+
+### Guiding Lights: The Moth Radio Hour
+
+**Released:** 2026-12-08 08:25:00
+
+**Listen:** [Direct MP3 Link](https://pdst.fm/e/tracking.swap.fm/track/v9Uiw3bGr54f6BVZKSyc/pscrb.fm/rss/p/serve.castfire.com/audio/8208729/8208729_2026-04-13-031329.192.mp3?rssID=6066)
+
+---
+
 ## Armchair Expert
+
+### Armchair Anonymous: Wild Card XV
+
+**Released:** 2026-12-11 08:30:00
+
+**Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/648e54be-fbb4-4ee3-becf-ad8b088155c1.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
+
+---
 
 ### Ava DuVernay
 
@@ -275,32 +301,6 @@ Last updated: 2026-12-11 05:00:31
 **Released:** 2026-12-07 08:30:00
 
 **Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/5794b018-a526-4ca0-96a7-34c45d5887c6.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
-
----
-
-### Armchair Anonymous: Tiny Decision
-
-**Released:** 2026-12-04 08:30:00
-
-**Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/d79d9799-6218-448a-9a28-7248f97d99b4.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
-
----
-
-## The Moth
-
-### Guiding Lights: The Moth Radio Hour
-
-**Released:** 2026-12-08 08:25:00
-
-**Listen:** [Direct MP3 Link](https://pdst.fm/e/tracking.swap.fm/track/v9Uiw3bGr54f6BVZKSyc/pscrb.fm/rss/p/serve.castfire.com/audio/8208729/8208729_2026-04-13-031329.192.mp3?rssID=6066)
-
----
-
-### BFFs (Beth Friends Forever): The Moth Podcast
-
-**Released:** 2026-12-04 08:25:00
-
-**Listen:** [Direct MP3 Link](https://pdst.fm/e/tracking.swap.fm/track/v9Uiw3bGr54f6BVZKSyc/pscrb.fm/rss/p/serve.castfire.com/audio/8208720/8208720_2026-04-13-030620.192.mp3?rssID=6066)
 
 ---
 
