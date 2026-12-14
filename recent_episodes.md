@@ -1,28 +1,16 @@
 # Recent Podcast Episodes
 
-Last updated: 2026-12-13 03:35:54
-
-## Freakonomics Radio
-
-### 699. Is a Chatbot as Good as a Therapist?
-
-**Released:** 2026-12-11 11:00:00
-
-**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/pdst.fm/e/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/2be48404-a43c-4fa8-a32c-760a3216272e/episodes/53804f3b-439b-42d0-b0d7-8806c4b942db/audio/128/default.mp3?aid=rss_feed&awCollectionId=2be48404-a43c-4fa8-a32c-760a3216272e&awEpisodeId=53804f3b-439b-42d0-b0d7-8806c4b942db&feed=Y8lFbOT4)
-
----
-
-## This American Life
-
-### 189: Hitler’s Yacht
-
-**Released:** 2026-12-06 20:00:00
-
-**Listen:** [Direct MP3 Link](https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audio/s/npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/90a73264-f87f-4924-b878-a0619f04cfad/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=90a73264-f87f-4924-b878-a0619f04cfad&nocache)
-
----
+Last updated: 2026-12-14 02:58:20
 
 ## TED Talks Daily
+
+### Sunday Pick: How to host a great dinner party (w/ Phoebe Lapine) | from How to Be a Better Human
+
+**Released:** 2026-12-13 07:00:00
+
+**Listen:** [Direct MP3 Link](https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b187ed833a25be5382e3484/media.mp3)
+
+---
 
 ### Embryo screening is advancing fast. Where's the line? | Noor Siddiqui
 
@@ -56,11 +44,13 @@ Last updated: 2026-12-13 03:35:54
 
 ---
 
-### The 1-minute secret to forming a new habit | Christine Carter (re-release)
+## Freakonomics Radio
 
-**Released:** 2026-12-08 16:00:00
+### 699. Is a Chatbot as Good as a Therapist?
 
-**Listen:** [Direct MP3 Link](https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b133dd0f39cbdd3228d5d22/media.mp3)
+**Released:** 2026-12-11 11:00:00
+
+**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/pdst.fm/e/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/2be48404-a43c-4fa8-a32c-760a3216272e/episodes/53804f3b-439b-42d0-b0d7-8806c4b942db/audio/128/default.mp3?aid=rss_feed&awCollectionId=2be48404-a43c-4fa8-a32c-760a3216272e&awEpisodeId=53804f3b-439b-42d0-b0d7-8806c4b942db&feed=Y8lFbOT4)
 
 ---
 
@@ -79,6 +69,26 @@ Last updated: 2026-12-13 03:35:54
 **Released:** 2026-12-09 08:00:00
 
 **Listen:** [Direct MP3 Link](https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/a72c922e-c027-44a2-8109-11a0ae7e5ad9/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=a72c922e-c027-44a2-8109-11a0ae7e5ad9&feed=hvWWWzRv&t=podcast&e=nx-s1-6069798&p=510289&d=1297&size=20758427)
+
+---
+
+## This American Life
+
+### 903: The Big Blob of Compute
+
+**Released:** 2026-12-13 20:00:00
+
+**Listen:** [Direct MP3 Link](https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audio/s/npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/2e7356fc-b807-444b-bcb6-8375facf85c5/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=2e7356fc-b807-444b-bcb6-8375facf85c5&nocache)
+
+---
+
+## Hidden Brain
+
+### Learning to Let Things Go
+
+**Released:** 2026-12-07 15:00:00
+
+**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/df179a36-a022-41e3-bf7c-b7a4efc6f51e/episodes/a2751623-9296-4245-8184-e7369a42f8f3/audio/128/default.mp3?aid=rss_feed&awCollectionId=df179a36-a022-41e3-bf7c-b7a4efc6f51e&awEpisodeId=a2751623-9296-4245-8184-e7369a42f8f3&feed=kwWc0lhf)
 
 ---
 
@@ -116,34 +126,6 @@ Last updated: 2026-12-13 03:35:54
 
 ---
 
-## Hidden Brain
-
-### Learning to Let Things Go
-
-**Released:** 2026-12-07 15:00:00
-
-**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/df179a36-a022-41e3-bf7c-b7a4efc6f51e/episodes/a2751623-9296-4245-8184-e7369a42f8f3/audio/128/default.mp3?aid=rss_feed&awCollectionId=df179a36-a022-41e3-bf7c-b7a4efc6f51e&awEpisodeId=a2751623-9296-4245-8184-e7369a42f8f3&feed=kwWc0lhf)
-
----
-
-## 99% Invisible
-
-### 100 Objects #28: Original Johnny Appleseed Tree
-
-**Released:** 2026-12-11 08:00:00
-
-**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/3bb687b0-04af-4257-90f1-39eef4e631b6/episodes/d94a45d2-8d3a-4628-ab75-842c80f44023/audio/128/default.mp3?aid=rss_feed&awCollectionId=3bb687b0-04af-4257-90f1-39eef4e631b6&awEpisodeId=d94a45d2-8d3a-4628-ab75-842c80f44023&feed=BqbsxVfO)
-
----
-
-### Are They Dead Yet?
-
-**Released:** 2026-12-08 09:00:00
-
-**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/3bb687b0-04af-4257-90f1-39eef4e631b6/episodes/c627e39e-a5c6-4f40-920f-59a01e9492bd/audio/128/default.mp3?aid=rss_feed&awCollectionId=3bb687b0-04af-4257-90f1-39eef4e631b6&awEpisodeId=c627e39e-a5c6-4f40-920f-59a01e9492bd&feed=BqbsxVfO)
-
----
-
 ## Stuff You Should Know
 
 ### Selects: How the Voyager Golden Records Work
@@ -178,6 +160,34 @@ Last updated: 2026-12-13 03:35:54
 
 ---
 
+## 99% Invisible
+
+### 100 Objects #28: Original Johnny Appleseed Tree
+
+**Released:** 2026-12-11 08:00:00
+
+**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/3bb687b0-04af-4257-90f1-39eef4e631b6/episodes/d94a45d2-8d3a-4628-ab75-842c80f44023/audio/128/default.mp3?aid=rss_feed&awCollectionId=3bb687b0-04af-4257-90f1-39eef4e631b6&awEpisodeId=d94a45d2-8d3a-4628-ab75-842c80f44023&feed=BqbsxVfO)
+
+---
+
+### Are They Dead Yet?
+
+**Released:** 2026-12-08 09:00:00
+
+**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/3bb687b0-04af-4257-90f1-39eef4e631b6/episodes/c627e39e-a5c6-4f40-920f-59a01e9492bd/audio/128/default.mp3?aid=rss_feed&awCollectionId=3bb687b0-04af-4257-90f1-39eef4e631b6&awEpisodeId=c627e39e-a5c6-4f40-920f-59a01e9492bd&feed=BqbsxVfO)
+
+---
+
+## Revisionist History
+
+### Father Christmas
+
+**Released:** 2026-12-10 08:00:00
+
+**Listen:** [Direct MP3 Link](https://pdrl.fm/ebe9fc/podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/tracking.swap.fm/track/SxlTEPDY7xDg35RXkASs/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/0e563f45-9d14-4ce8-8ef0-ae32006cd7e7/85fae779-036a-4624-8400-b51c002d0a4d/audio.mp3?utm_source=Podcast&in_playlist=0d4cc74d-fff7-4b89-8818-ae32006cd7f0)
+
+---
+
 ## The Tim Ferriss Show
 
 ### #893: A Single-Day Treatment That Eliminated My Anxiety for ~4 Months — Dr. Jonathan Downar on The Future of Treating (and Possibly Preventing) Depression, Anxiety, and More
@@ -206,31 +216,21 @@ Last updated: 2026-12-13 03:35:54
 
 ---
 
-## Revisionist History
+## SmartLess 
 
-### Father Christmas
+### "RE-RELEASE: Ben Stiller"
 
 **Released:** 2026-12-10 08:00:00
 
-**Listen:** [Direct MP3 Link](https://pdrl.fm/ebe9fc/podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/tracking.swap.fm/track/SxlTEPDY7xDg35RXkASs/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/0e563f45-9d14-4ce8-8ef0-ae32006cd7e7/85fae779-036a-4624-8400-b51c002d0a4d/audio.mp3?utm_source=Podcast&in_playlist=0d4cc74d-fff7-4b89-8818-ae32006cd7f0)
+**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/559b7461-a7b0-4341-b142-0ae492cb0a65/episodes/68c8d093-f65f-4e9d-8421-2c0bbb82323d/audio/128/default.mp3?aid=rss_feed&awCollectionId=559b7461-a7b0-4341-b142-0ae492cb0a65&awEpisodeId=68c8d093-f65f-4e9d-8421-2c0bbb82323d&feed=hNaFxXpO)
 
 ---
 
-## The Moth
+### "Quentin Tarantino"
 
-### Think Fast: The Moth Podcast
+**Released:** 2026-12-07 08:01:00
 
-**Released:** 2026-12-11 08:25:00
-
-**Listen:** [Direct MP3 Link](https://pdst.fm/e/tracking.swap.fm/track/v9Uiw3bGr54f6BVZKSyc/pscrb.fm/rss/p/serve.castfire.com/audio/8208721/8208721_2026-04-13-030821.192.mp3?rssID=6066)
-
----
-
-### Guiding Lights: The Moth Radio Hour
-
-**Released:** 2026-12-08 08:25:00
-
-**Listen:** [Direct MP3 Link](https://pdst.fm/e/tracking.swap.fm/track/v9Uiw3bGr54f6BVZKSyc/pscrb.fm/rss/p/serve.castfire.com/audio/8208729/8208729_2026-04-13-031329.192.mp3?rssID=6066)
+**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/559b7461-a7b0-4341-b142-0ae492cb0a65/episodes/74852a14-b16c-469b-aeb3-b1536b6cd9dc/audio/128/default.mp3?aid=rss_feed&awCollectionId=559b7461-a7b0-4341-b142-0ae492cb0a65&awEpisodeId=74852a14-b16c-469b-aeb3-b1536b6cd9dc&feed=hNaFxXpO)
 
 ---
 
@@ -249,24 +249,6 @@ Last updated: 2026-12-13 03:35:54
 **Released:** 2026-12-07 05:05:00
 
 **Listen:** [Direct MP3 Link](https://mgln.ai/e/2/pdrl.fm/f3efd0/dts.podtrac.com/redirect.mp3/arttrk.com/p/ST44R/claritaspod.com/measure/stitcher.simplecastaudio.com/c945bd13-c7f3-4f22-95b5-4bf98e12b21f/episodes/9af1f745-9508-46e1-bbc3-766a880eb443/audio/128/default.mp3?aid=rss_feed&awCollectionId=c945bd13-c7f3-4f22-95b5-4bf98e12b21f&awEpisodeId=9af1f745-9508-46e1-bbc3-766a880eb443&feed=dHoohVNH)
-
----
-
-## SmartLess 
-
-### "RE-RELEASE: Ben Stiller"
-
-**Released:** 2026-12-10 08:00:00
-
-**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/559b7461-a7b0-4341-b142-0ae492cb0a65/episodes/68c8d093-f65f-4e9d-8421-2c0bbb82323d/audio/128/default.mp3?aid=rss_feed&awCollectionId=559b7461-a7b0-4341-b142-0ae492cb0a65&awEpisodeId=68c8d093-f65f-4e9d-8421-2c0bbb82323d&feed=hNaFxXpO)
-
----
-
-### "Quentin Tarantino"
-
-**Released:** 2026-12-07 08:01:00
-
-**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/559b7461-a7b0-4341-b142-0ae492cb0a65/episodes/74852a14-b16c-469b-aeb3-b1536b6cd9dc/audio/128/default.mp3?aid=rss_feed&awCollectionId=559b7461-a7b0-4341-b142-0ae492cb0a65&awEpisodeId=74852a14-b16c-469b-aeb3-b1536b6cd9dc&feed=hNaFxXpO)
 
 ---
 
@@ -301,6 +283,24 @@ Last updated: 2026-12-13 03:35:54
 **Released:** 2026-12-07 08:30:00
 
 **Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/5794b018-a526-4ca0-96a7-34c45d5887c6.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
+
+---
+
+## The Moth
+
+### Think Fast: The Moth Podcast
+
+**Released:** 2026-12-11 08:25:00
+
+**Listen:** [Direct MP3 Link](https://pdst.fm/e/tracking.swap.fm/track/v9Uiw3bGr54f6BVZKSyc/pscrb.fm/rss/p/serve.castfire.com/audio/8208721/8208721_2026-04-13-030821.192.mp3?rssID=6066)
+
+---
+
+### Guiding Lights: The Moth Radio Hour
+
+**Released:** 2026-12-08 08:25:00
+
+**Listen:** [Direct MP3 Link](https://pdst.fm/e/tracking.swap.fm/track/v9Uiw3bGr54f6BVZKSyc/pscrb.fm/rss/p/serve.castfire.com/audio/8208729/8208729_2026-04-13-031329.192.mp3?rssID=6066)
 
 ---
 
