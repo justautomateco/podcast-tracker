@@ -1,8 +1,36 @@
 # Recent Podcast Episodes
 
-Last updated: 2026-12-14 02:58:20
+Last updated: 2026-12-15 09:11:15
+
+## Freakonomics Radio
+
+### 699. Is a Chatbot as Good as a Therapist?
+
+**Released:** 2026-12-11 11:00:00
+
+**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/pdst.fm/e/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/2be48404-a43c-4fa8-a32c-760a3216272e/episodes/53804f3b-439b-42d0-b0d7-8806c4b942db/audio/128/default.mp3?aid=rss_feed&awCollectionId=2be48404-a43c-4fa8-a32c-760a3216272e&awEpisodeId=53804f3b-439b-42d0-b0d7-8806c4b942db&feed=Y8lFbOT4)
+
+---
+
+## This American Life
+
+### 903: The Big Blob of Compute
+
+**Released:** 2026-12-13 20:00:00
+
+**Listen:** [Direct MP3 Link](https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audio/s/npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/2e7356fc-b807-444b-bcb6-8375facf85c5/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=2e7356fc-b807-444b-bcb6-8375facf85c5&nocache)
+
+---
 
 ## TED Talks Daily
+
+### What we can learn from parents with disabilities | Marjorie Aunos
+
+**Released:** 2026-12-14 16:00:00
+
+**Listen:** [Direct MP3 Link](https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b1c2318cfc38d60f4abd0ee/media.mp3)
+
+---
 
 ### Sunday Pick: How to host a great dinner party (w/ Phoebe Lapine) | from How to Be a Better Human
 
@@ -36,24 +64,6 @@ Last updated: 2026-12-14 02:58:20
 
 ---
 
-### How AI agents could change online shopping | Tom Gruber
-
-**Released:** 2026-12-09 16:00:00
-
-**Listen:** [Direct MP3 Link](https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b16e7bd427ef08c9a51d6f4/media.mp3)
-
----
-
-## Freakonomics Radio
-
-### 699. Is a Chatbot as Good as a Therapist?
-
-**Released:** 2026-12-11 11:00:00
-
-**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/pdst.fm/e/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/2be48404-a43c-4fa8-a32c-760a3216272e/episodes/53804f3b-439b-42d0-b0d7-8806c4b942db/audio/128/default.mp3?aid=rss_feed&awCollectionId=2be48404-a43c-4fa8-a32c-760a3216272e&awEpisodeId=53804f3b-439b-42d0-b0d7-8806c4b942db&feed=Y8lFbOT4)
-
----
-
 ## Planet Money
 
 ### Beach houses are falling into the ocean. And you’re paying for it
@@ -69,26 +79,6 @@ Last updated: 2026-12-14 02:58:20
 **Released:** 2026-12-09 08:00:00
 
 **Listen:** [Direct MP3 Link](https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/a72c922e-c027-44a2-8109-11a0ae7e5ad9/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=a72c922e-c027-44a2-8109-11a0ae7e5ad9&feed=hvWWWzRv&t=podcast&e=nx-s1-6069798&p=510289&d=1297&size=20758427)
-
----
-
-## This American Life
-
-### 903: The Big Blob of Compute
-
-**Released:** 2026-12-13 20:00:00
-
-**Listen:** [Direct MP3 Link](https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audio/s/npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/2e7356fc-b807-444b-bcb6-8375facf85c5/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=2e7356fc-b807-444b-bcb6-8375facf85c5&nocache)
-
----
-
-## Hidden Brain
-
-### Learning to Let Things Go
-
-**Released:** 2026-12-07 15:00:00
-
-**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/df179a36-a022-41e3-bf7c-b7a4efc6f51e/episodes/a2751623-9296-4245-8184-e7369a42f8f3/audio/128/default.mp3?aid=rss_feed&awCollectionId=df179a36-a022-41e3-bf7c-b7a4efc6f51e&awEpisodeId=a2751623-9296-4245-8184-e7369a42f8f3&feed=kwWc0lhf)
 
 ---
 
@@ -126,6 +116,34 @@ Last updated: 2026-12-14 02:58:20
 
 ---
 
+## Hidden Brain
+
+### The Cure for Self-Importance
+
+**Released:** 2026-12-14 19:04:57
+
+**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/df179a36-a022-41e3-bf7c-b7a4efc6f51e/episodes/e4196e08-ec2a-40a6-a08b-678837d1ea41/audio/128/default.mp3?aid=rss_feed&awCollectionId=df179a36-a022-41e3-bf7c-b7a4efc6f51e&awEpisodeId=e4196e08-ec2a-40a6-a08b-678837d1ea41&feed=kwWc0lhf)
+
+---
+
+## 99% Invisible
+
+### Ferry Tales
+
+**Released:** 2026-12-15 09:00:00
+
+**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/3bb687b0-04af-4257-90f1-39eef4e631b6/episodes/3a28e81d-d494-4888-a384-5f87b4963073/audio/128/default.mp3?aid=rss_feed&awCollectionId=3bb687b0-04af-4257-90f1-39eef4e631b6&awEpisodeId=3a28e81d-d494-4888-a384-5f87b4963073&feed=BqbsxVfO)
+
+---
+
+### 100 Objects #28: Original Johnny Appleseed Tree
+
+**Released:** 2026-12-11 08:00:00
+
+**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/3bb687b0-04af-4257-90f1-39eef4e631b6/episodes/d94a45d2-8d3a-4628-ab75-842c80f44023/audio/128/default.mp3?aid=rss_feed&awCollectionId=3bb687b0-04af-4257-90f1-39eef4e631b6&awEpisodeId=d94a45d2-8d3a-4628-ab75-842c80f44023&feed=BqbsxVfO)
+
+---
+
 ## Stuff You Should Know
 
 ### Selects: How the Voyager Golden Records Work
@@ -160,21 +178,21 @@ Last updated: 2026-12-14 02:58:20
 
 ---
 
-## 99% Invisible
+## How I Built This
 
-### 100 Objects #28: Original Johnny Appleseed Tree
+### Zynga: Mark Pincus. How FarmVille took over Facebook
 
-**Released:** 2026-12-11 08:00:00
+**Released:** 2026-12-14 08:10:00
 
-**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/3bb687b0-04af-4257-90f1-39eef4e631b6/episodes/d94a45d2-8d3a-4628-ab75-842c80f44023/audio/128/default.mp3?aid=rss_feed&awCollectionId=3bb687b0-04af-4257-90f1-39eef4e631b6&awEpisodeId=d94a45d2-8d3a-4628-ab75-842c80f44023&feed=BqbsxVfO)
+**Listen:** [Direct MP3 Link](https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP9745332538.mp3)
 
 ---
 
-### Are They Dead Yet?
+### Lady Gaga & Atom Factory: Troy Carter. How a Down-and-Out Manager Built a Global Superstar (2017) 
 
-**Released:** 2026-12-08 09:00:00
+**Released:** 2026-12-10 05:00:00
 
-**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/3bb687b0-04af-4257-90f1-39eef4e631b6/episodes/c627e39e-a5c6-4f40-920f-59a01e9492bd/audio/128/default.mp3?aid=rss_feed&awCollectionId=3bb687b0-04af-4257-90f1-39eef4e631b6&awEpisodeId=c627e39e-a5c6-4f40-920f-59a01e9492bd&feed=BqbsxVfO)
+**Listen:** [Direct MP3 Link](https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP5177502671.mp3)
 
 ---
 
@@ -188,53 +206,33 @@ Last updated: 2026-12-14 02:58:20
 
 ---
 
-## The Tim Ferriss Show
+## The Moth
 
-### #893: A Single-Day Treatment That Eliminated My Anxiety for ~4 Months — Dr. Jonathan Downar on The Future of Treating (and Possibly Preventing) Depression, Anxiety, and More
+### To Help or Not to Help: The Moth Radio Hour
 
-**Released:** 2026-12-10 22:00:00
+**Released:** 2026-12-15 08:25:00
 
-**Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/7b38c822-8f3c-43d6-be72-088b5406d4a5.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
-
----
-
-## How I Built This
-
-### Lady Gaga & Atom Factory: Troy Carter. How a Down-and-Out Manager Built a Global Superstar (2017) 
-
-**Released:** 2026-12-10 05:00:00
-
-**Listen:** [Direct MP3 Link](https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP5177502671.mp3)
+**Listen:** [Direct MP3 Link](https://pdst.fm/e/tracking.swap.fm/track/v9Uiw3bGr54f6BVZKSyc/pscrb.fm/rss/p/serve.castfire.com/audio/8208728/8208728_2026-04-13-031228.192.mp3?rssID=6066)
 
 ---
 
-### Darn Tough: Ric Cabot. The Wild Promise That Turned a Failing Sock Mill Into a $150M/Year Business
+### Think Fast: The Moth Podcast
 
-**Released:** 2026-12-07 08:10:00
+**Released:** 2026-12-11 08:25:00
 
-**Listen:** [Direct MP3 Link](https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP1914313317.mp3)
-
----
-
-## SmartLess 
-
-### "RE-RELEASE: Ben Stiller"
-
-**Released:** 2026-12-10 08:00:00
-
-**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/559b7461-a7b0-4341-b142-0ae492cb0a65/episodes/68c8d093-f65f-4e9d-8421-2c0bbb82323d/audio/128/default.mp3?aid=rss_feed&awCollectionId=559b7461-a7b0-4341-b142-0ae492cb0a65&awEpisodeId=68c8d093-f65f-4e9d-8421-2c0bbb82323d&feed=hNaFxXpO)
-
----
-
-### "Quentin Tarantino"
-
-**Released:** 2026-12-07 08:01:00
-
-**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/559b7461-a7b0-4341-b142-0ae492cb0a65/episodes/74852a14-b16c-469b-aeb3-b1536b6cd9dc/audio/128/default.mp3?aid=rss_feed&awCollectionId=559b7461-a7b0-4341-b142-0ae492cb0a65&awEpisodeId=74852a14-b16c-469b-aeb3-b1536b6cd9dc&feed=hNaFxXpO)
+**Listen:** [Direct MP3 Link](https://pdst.fm/e/tracking.swap.fm/track/v9Uiw3bGr54f6BVZKSyc/pscrb.fm/rss/p/serve.castfire.com/audio/8208721/8208721_2026-04-13-030821.192.mp3?rssID=6066)
 
 ---
 
 ## Conan O'Brien Needs A Friend
+
+### Andy Richter (2026)
+
+**Released:** 2026-12-14 05:05:00
+
+**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/pdrl.fm/f3efd0/dts.podtrac.com/redirect.mp3/arttrk.com/p/ST44R/claritaspod.com/measure/stitcher.simplecastaudio.com/c945bd13-c7f3-4f22-95b5-4bf98e12b21f/episodes/bf7b18ae-e4b7-4383-8fa9-da36efe79dce/audio/128/default.mp3?aid=rss_feed&awCollectionId=c945bd13-c7f3-4f22-95b5-4bf98e12b21f&awEpisodeId=bf7b18ae-e4b7-4383-8fa9-da36efe79dce&feed=dHoohVNH)
+
+---
 
 ### A Very Merry White Elephant with Conan and the Chill Chums
 
@@ -244,15 +242,41 @@ Last updated: 2026-12-14 02:58:20
 
 ---
 
-### Timothy Olyphant Live from the SiriusXM Garage
+## SmartLess 
 
-**Released:** 2026-12-07 05:05:00
+### "Justin Timberlake"
 
-**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/pdrl.fm/f3efd0/dts.podtrac.com/redirect.mp3/arttrk.com/p/ST44R/claritaspod.com/measure/stitcher.simplecastaudio.com/c945bd13-c7f3-4f22-95b5-4bf98e12b21f/episodes/9af1f745-9508-46e1-bbc3-766a880eb443/audio/128/default.mp3?aid=rss_feed&awCollectionId=c945bd13-c7f3-4f22-95b5-4bf98e12b21f&awEpisodeId=9af1f745-9508-46e1-bbc3-766a880eb443&feed=dHoohVNH)
+**Released:** 2026-12-14 08:01:00
+
+**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/559b7461-a7b0-4341-b142-0ae492cb0a65/episodes/b7ab2db4-41e2-4967-97c2-b6e59c6a2422/audio/128/default.mp3?aid=rss_feed&awCollectionId=559b7461-a7b0-4341-b142-0ae492cb0a65&awEpisodeId=b7ab2db4-41e2-4967-97c2-b6e59c6a2422&feed=hNaFxXpO)
+
+---
+
+### "RE-RELEASE: Ben Stiller"
+
+**Released:** 2026-12-10 08:00:00
+
+**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/559b7461-a7b0-4341-b142-0ae492cb0a65/episodes/68c8d093-f65f-4e9d-8421-2c0bbb82323d/audio/128/default.mp3?aid=rss_feed&awCollectionId=559b7461-a7b0-4341-b142-0ae492cb0a65&awEpisodeId=68c8d093-f65f-4e9d-8421-2c0bbb82323d&feed=hNaFxXpO)
 
 ---
 
 ## Armchair Expert
+
+### Mom's Car: Aaron Tyrell
+
+**Released:** 2026-12-15 08:30:00
+
+**Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/e17997eb-7a38-4cc0-84f6-a0f0f5a96e2f.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
+
+---
+
+### Freida Pinto
+
+**Released:** 2026-12-14 08:30:00
+
+**Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/467deb0e-4711-4c34-aa95-8d9f60d0131e.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
+
+---
 
 ### Armchair Anonymous: Wild Card XV
 
@@ -270,37 +294,13 @@ Last updated: 2026-12-14 02:58:20
 
 ---
 
-### Mom's Car: Nathan Fillion
+## The Tim Ferriss Show
 
-**Released:** 2026-12-08 08:30:00
+### #893: A Single-Day Treatment That Eliminated My Anxiety for ~4 Months — Dr. Jonathan Downar on The Future of Treating (and Possibly Preventing) Depression, Anxiety, and More
 
-**Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/a0e0122a-ef82-4309-b3a8-2820da7d9831.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
+**Released:** 2026-12-10 22:00:00
 
----
-
-### Ezra Frech
-
-**Released:** 2026-12-07 08:30:00
-
-**Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/5794b018-a526-4ca0-96a7-34c45d5887c6.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
-
----
-
-## The Moth
-
-### Think Fast: The Moth Podcast
-
-**Released:** 2026-12-11 08:25:00
-
-**Listen:** [Direct MP3 Link](https://pdst.fm/e/tracking.swap.fm/track/v9Uiw3bGr54f6BVZKSyc/pscrb.fm/rss/p/serve.castfire.com/audio/8208721/8208721_2026-04-13-030821.192.mp3?rssID=6066)
-
----
-
-### Guiding Lights: The Moth Radio Hour
-
-**Released:** 2026-12-08 08:25:00
-
-**Listen:** [Direct MP3 Link](https://pdst.fm/e/tracking.swap.fm/track/v9Uiw3bGr54f6BVZKSyc/pscrb.fm/rss/p/serve.castfire.com/audio/8208729/8208729_2026-04-13-031329.192.mp3?rssID=6066)
+**Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/7b38c822-8f3c-43d6-be72-088b5406d4a5.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
 
 ---
 
