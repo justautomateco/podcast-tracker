@@ -1,28 +1,16 @@
 # Recent Podcast Episodes
 
-Last updated: 2026-12-15 09:11:15
-
-## Freakonomics Radio
-
-### 699. Is a Chatbot as Good as a Therapist?
-
-**Released:** 2026-12-11 11:00:00
-
-**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/pdst.fm/e/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/2be48404-a43c-4fa8-a32c-760a3216272e/episodes/53804f3b-439b-42d0-b0d7-8806c4b942db/audio/128/default.mp3?aid=rss_feed&awCollectionId=2be48404-a43c-4fa8-a32c-760a3216272e&awEpisodeId=53804f3b-439b-42d0-b0d7-8806c4b942db&feed=Y8lFbOT4)
-
----
-
-## This American Life
-
-### 903: The Big Blob of Compute
-
-**Released:** 2026-12-13 20:00:00
-
-**Listen:** [Direct MP3 Link](https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audio/s/npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/2e7356fc-b807-444b-bcb6-8375facf85c5/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=2e7356fc-b807-444b-bcb6-8375facf85c5&nocache)
-
----
+Last updated: 2026-12-16 05:25:08
 
 ## TED Talks Daily
+
+### The 4-billion-year history of sound on Earth | David George Haskell and Matthew Mikkelsen
+
+**Released:** 2026-12-15 16:00:00
+
+**Listen:** [Direct MP3 Link](https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b1c2595cfc38d60f4abd0ef/media.mp3)
+
+---
 
 ### What we can learn from parents with disabilities | Marjorie Aunos
 
@@ -56,11 +44,21 @@ Last updated: 2026-12-15 09:11:15
 
 ---
 
-### Clean energy got 99% cheaper. Why aren’t we using it more? | Tom Steyer, Amy Harder
+## Freakonomics Radio
 
-**Released:** 2026-12-10 16:00:00
+### Is Screen Time as Poisonous as We Think? (Update)
 
-**Listen:** [Direct MP3 Link](https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b19ad42771376896dab2baf/media.mp3)
+**Released:** 2026-12-16 01:00:00
+
+**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/pdst.fm/e/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/2be48404-a43c-4fa8-a32c-760a3216272e/episodes/d1079f65-c26e-4f78-a178-a369b5e9787b/audio/128/default.mp3?aid=rss_feed&awCollectionId=2be48404-a43c-4fa8-a32c-760a3216272e&awEpisodeId=d1079f65-c26e-4f78-a178-a369b5e9787b&feed=Y8lFbOT4)
+
+---
+
+### 699. Is a Chatbot as Good as a Therapist?
+
+**Released:** 2026-12-11 11:00:00
+
+**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/pdst.fm/e/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/2be48404-a43c-4fa8-a32c-760a3216272e/episodes/53804f3b-439b-42d0-b0d7-8806c4b942db/audio/128/default.mp3?aid=rss_feed&awCollectionId=2be48404-a43c-4fa8-a32c-760a3216272e&awEpisodeId=53804f3b-439b-42d0-b0d7-8806c4b942db&feed=Y8lFbOT4)
 
 ---
 
@@ -82,7 +80,35 @@ Last updated: 2026-12-15 09:11:15
 
 ---
 
+## This American Life
+
+### 903: The Big Blob of Compute
+
+**Released:** 2026-12-13 20:00:00
+
+**Listen:** [Direct MP3 Link](https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audio/s/npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/2e7356fc-b807-444b-bcb6-8375facf85c5/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=2e7356fc-b807-444b-bcb6-8375facf85c5&nocache)
+
+---
+
+## Hidden Brain
+
+### The Cure for Self-Importance
+
+**Released:** 2026-12-14 19:04:57
+
+**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/df179a36-a022-41e3-bf7c-b7a4efc6f51e/episodes/e4196e08-ec2a-40a6-a08b-678837d1ea41/audio/128/default.mp3?aid=rss_feed&awCollectionId=df179a36-a022-41e3-bf7c-b7a4efc6f51e&awEpisodeId=e4196e08-ec2a-40a6-a08b-678837d1ea41&feed=kwWc0lhf)
+
+---
+
 ## The Joe Rogan Experience
+
+### #2596 - William Shatner
+
+**Released:** 2026-12-15 18:00:00
+
+**Listen:** [Direct MP3 Link](https://traffic.megaphone.fm/GLT7379383758.mp3)
+
+---
 
 ### JRE MMA Show #190 with Arman Tsarukyan
 
@@ -108,24 +134,6 @@ Last updated: 2026-12-15 09:11:15
 
 ---
 
-### #2593 - Dave Stewart
-
-**Released:** 2026-12-08 18:00:00
-
-**Listen:** [Direct MP3 Link](https://traffic.megaphone.fm/GLT7834883458.mp3)
-
----
-
-## Hidden Brain
-
-### The Cure for Self-Importance
-
-**Released:** 2026-12-14 19:04:57
-
-**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/df179a36-a022-41e3-bf7c-b7a4efc6f51e/episodes/e4196e08-ec2a-40a6-a08b-678837d1ea41/audio/128/default.mp3?aid=rss_feed&awCollectionId=df179a36-a022-41e3-bf7c-b7a4efc6f51e&awEpisodeId=e4196e08-ec2a-40a6-a08b-678837d1ea41&feed=kwWc0lhf)
-
----
-
 ## 99% Invisible
 
 ### Ferry Tales
@@ -145,6 +153,14 @@ Last updated: 2026-12-15 09:11:15
 ---
 
 ## Stuff You Should Know
+
+### The Story of Insulin: Canada FTW!
+
+**Released:** 2026-12-15 10:00:00
+
+**Listen:** [Direct MP3 Link](https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/3440db75-66c0-4903-88b8-b50401709ff3/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e)
+
+---
 
 ### Selects: How the Voyager Golden Records Work
 
@@ -167,14 +183,6 @@ Last updated: 2026-12-15 09:11:15
 **Released:** 2026-12-09 10:00:00
 
 **Listen:** [Direct MP3 Link](https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/df4c0fb3-ae88-4f4b-a41a-b51300eef61f/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e)
-
----
-
-### Hermits: Quiet, Solitary Living
-
-**Released:** 2026-12-08 10:00:00
-
-**Listen:** [Direct MP3 Link](https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/5d44ce29-f1d4-48a3-a971-b504016a5acc/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e)
 
 ---
 
@@ -206,21 +214,13 @@ Last updated: 2026-12-15 09:11:15
 
 ---
 
-## The Moth
+## The Tim Ferriss Show
 
-### To Help or Not to Help: The Moth Radio Hour
+### #893: A Single-Day Treatment That Eliminated My Anxiety for ~4 Months — Dr. Jonathan Downar on The Future of Treating (and Possibly Preventing) Depression, Anxiety, and More
 
-**Released:** 2026-12-15 08:25:00
+**Released:** 2026-12-10 22:00:00
 
-**Listen:** [Direct MP3 Link](https://pdst.fm/e/tracking.swap.fm/track/v9Uiw3bGr54f6BVZKSyc/pscrb.fm/rss/p/serve.castfire.com/audio/8208728/8208728_2026-04-13-031228.192.mp3?rssID=6066)
-
----
-
-### Think Fast: The Moth Podcast
-
-**Released:** 2026-12-11 08:25:00
-
-**Listen:** [Direct MP3 Link](https://pdst.fm/e/tracking.swap.fm/track/v9Uiw3bGr54f6BVZKSyc/pscrb.fm/rss/p/serve.castfire.com/audio/8208721/8208721_2026-04-13-030821.192.mp3?rssID=6066)
+**Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/7b38c822-8f3c-43d6-be72-088b5406d4a5.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
 
 ---
 
@@ -260,6 +260,24 @@ Last updated: 2026-12-15 09:11:15
 
 ---
 
+## The Moth
+
+### To Help or Not to Help: The Moth Radio Hour
+
+**Released:** 2026-12-15 08:25:00
+
+**Listen:** [Direct MP3 Link](https://pdst.fm/e/tracking.swap.fm/track/v9Uiw3bGr54f6BVZKSyc/pscrb.fm/rss/p/serve.castfire.com/audio/8208728/8208728_2026-04-13-031228.192.mp3?rssID=6066)
+
+---
+
+### Think Fast: The Moth Podcast
+
+**Released:** 2026-12-11 08:25:00
+
+**Listen:** [Direct MP3 Link](https://pdst.fm/e/tracking.swap.fm/track/v9Uiw3bGr54f6BVZKSyc/pscrb.fm/rss/p/serve.castfire.com/audio/8208721/8208721_2026-04-13-030821.192.mp3?rssID=6066)
+
+---
+
 ## Armchair Expert
 
 ### Mom's Car: Aaron Tyrell
@@ -291,16 +309,6 @@ Last updated: 2026-12-15 09:11:15
 **Released:** 2026-12-09 08:30:00
 
 **Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/2425dc1c-340c-437c-9240-a0937bab9480.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
-
----
-
-## The Tim Ferriss Show
-
-### #893: A Single-Day Treatment That Eliminated My Anxiety for ~4 Months — Dr. Jonathan Downar on The Future of Treating (and Possibly Preventing) Depression, Anxiety, and More
-
-**Released:** 2026-12-10 22:00:00
-
-**Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/7b38c822-8f3c-43d6-be72-088b5406d4a5.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
 
 ---
 
