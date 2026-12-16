@@ -1,8 +1,34 @@
 # Recent Podcast Episodes
 
-Last updated: 2026-12-16 05:25:08
+Last updated: 2026-12-16 20:37:48
+
+## Freakonomics Radio
+
+### Is Screen Time as Poisonous as We Think? (Update)
+
+**Released:** 2026-12-16 01:00:00
+
+**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/pdst.fm/e/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/2be48404-a43c-4fa8-a32c-760a3216272e/episodes/d1079f65-c26e-4f78-a178-a369b5e9787b/audio/128/default.mp3?aid=rss_feed&awCollectionId=2be48404-a43c-4fa8-a32c-760a3216272e&awEpisodeId=d1079f65-c26e-4f78-a178-a369b5e9787b&feed=Y8lFbOT4)
+
+---
+
+### 699. Is a Chatbot as Good as a Therapist?
+
+**Released:** 2026-12-11 11:00:00
+
+**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/pdst.fm/e/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/2be48404-a43c-4fa8-a32c-760a3216272e/episodes/53804f3b-439b-42d0-b0d7-8806c4b942db/audio/128/default.mp3?aid=rss_feed&awCollectionId=2be48404-a43c-4fa8-a32c-760a3216272e&awEpisodeId=53804f3b-439b-42d0-b0d7-8806c4b942db&feed=Y8lFbOT4)
+
+---
 
 ## TED Talks Daily
+
+### Meet the chemists saving endangered animals | Tim Cernak
+
+**Released:** 2026-12-16 16:00:00
+
+**Listen:** [Direct MP3 Link](https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b1c2e4dcfc38d60f4abd0f0/media.mp3)
+
+---
 
 ### The 4-billion-year history of sound on Earth | David George Haskell and Matthew Mikkelsen
 
@@ -36,71 +62,15 @@ Last updated: 2026-12-16 05:25:08
 
 ---
 
-### Want someone to change? Ask this question | Philip Jameson
-
-**Released:** 2026-12-11 16:00:00
-
-**Listen:** [Direct MP3 Link](https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b19add2948562f8b2937323/media.mp3)
-
----
-
-## Freakonomics Radio
-
-### Is Screen Time as Poisonous as We Think? (Update)
-
-**Released:** 2026-12-16 01:00:00
-
-**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/pdst.fm/e/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/2be48404-a43c-4fa8-a32c-760a3216272e/episodes/d1079f65-c26e-4f78-a178-a369b5e9787b/audio/128/default.mp3?aid=rss_feed&awCollectionId=2be48404-a43c-4fa8-a32c-760a3216272e&awEpisodeId=d1079f65-c26e-4f78-a178-a369b5e9787b&feed=Y8lFbOT4)
-
----
-
-### 699. Is a Chatbot as Good as a Therapist?
-
-**Released:** 2026-12-11 11:00:00
-
-**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/pdst.fm/e/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/2be48404-a43c-4fa8-a32c-760a3216272e/episodes/53804f3b-439b-42d0-b0d7-8806c4b942db/audio/128/default.mp3?aid=rss_feed&awCollectionId=2be48404-a43c-4fa8-a32c-760a3216272e&awEpisodeId=53804f3b-439b-42d0-b0d7-8806c4b942db&feed=Y8lFbOT4)
-
----
-
-## Planet Money
-
-### Beach houses are falling into the ocean. And you’re paying for it
-
-**Released:** 2026-12-12 01:00:00
-
-**Listen:** [Direct MP3 Link](https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/c6216096-981f-435e-b58a-2a2cb2596c3b/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=c6216096-981f-435e-b58a-2a2cb2596c3b&feed=hvWWWzRv&t=podcast&e=nx-s1-6076356&p=510289&d=1584&size=25347619)
-
----
-
-### The most important number in the economy is acting weird right now
-
-**Released:** 2026-12-09 08:00:00
-
-**Listen:** [Direct MP3 Link](https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/a72c922e-c027-44a2-8109-11a0ae7e5ad9/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=a72c922e-c027-44a2-8109-11a0ae7e5ad9&feed=hvWWWzRv&t=podcast&e=nx-s1-6069798&p=510289&d=1297&size=20758427)
-
----
-
-## This American Life
-
-### 903: The Big Blob of Compute
-
-**Released:** 2026-12-13 20:00:00
-
-**Listen:** [Direct MP3 Link](https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audio/s/npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/2e7356fc-b807-444b-bcb6-8375facf85c5/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=2e7356fc-b807-444b-bcb6-8375facf85c5&nocache)
-
----
-
-## Hidden Brain
-
-### The Cure for Self-Importance
-
-**Released:** 2026-12-14 19:04:57
-
-**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/df179a36-a022-41e3-bf7c-b7a4efc6f51e/episodes/e4196e08-ec2a-40a6-a08b-678837d1ea41/audio/128/default.mp3?aid=rss_feed&awCollectionId=df179a36-a022-41e3-bf7c-b7a4efc6f51e&awEpisodeId=e4196e08-ec2a-40a6-a08b-678837d1ea41&feed=kwWc0lhf)
-
----
-
 ## The Joe Rogan Experience
+
+### #2597 - Timothy Alberino
+
+**Released:** 2026-12-16 18:00:00
+
+**Listen:** [Direct MP3 Link](https://traffic.megaphone.fm/GLT3401464324.mp3)
+
+---
 
 ### #2596 - William Shatner
 
@@ -126,11 +96,41 @@ Last updated: 2026-12-16 05:25:08
 
 ---
 
-### #2594 - Luke Reagan
+## This American Life
 
-**Released:** 2026-12-09 18:00:00
+### 903: The Big Blob of Compute
 
-**Listen:** [Direct MP3 Link](https://traffic.megaphone.fm/GLT6385747512.mp3)
+**Released:** 2026-12-13 20:00:00
+
+**Listen:** [Direct MP3 Link](https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audio/s/npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/2e7356fc-b807-444b-bcb6-8375facf85c5/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=2e7356fc-b807-444b-bcb6-8375facf85c5&nocache)
+
+---
+
+## Planet Money
+
+### The rise of gift guides and the shop slop industrial complex
+
+**Released:** 2026-12-16 08:00:00
+
+**Listen:** [Direct MP3 Link](https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/fefe5975-f78a-4bec-9973-d1a5a6e265f3/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=fefe5975-f78a-4bec-9973-d1a5a6e265f3&feed=hvWWWzRv&t=podcast&e=nx-s1-6080388&p=510289&d=1822&size=29165676)
+
+---
+
+### Beach houses are falling into the ocean. And you’re paying for it
+
+**Released:** 2026-12-12 01:00:00
+
+**Listen:** [Direct MP3 Link](https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/c6216096-981f-435e-b58a-2a2cb2596c3b/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=c6216096-981f-435e-b58a-2a2cb2596c3b&feed=hvWWWzRv&t=podcast&e=nx-s1-6076356&p=510289&d=1584&size=25347619)
+
+---
+
+## Hidden Brain
+
+### The Cure for Self-Importance
+
+**Released:** 2026-12-14 19:04:57
+
+**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/df179a36-a022-41e3-bf7c-b7a4efc6f51e/episodes/e4196e08-ec2a-40a6-a08b-678837d1ea41/audio/128/default.mp3?aid=rss_feed&awCollectionId=df179a36-a022-41e3-bf7c-b7a4efc6f51e&awEpisodeId=e4196e08-ec2a-40a6-a08b-678837d1ea41&feed=kwWc0lhf)
 
 ---
 
@@ -154,6 +154,14 @@ Last updated: 2026-12-16 05:25:08
 
 ## Stuff You Should Know
 
+### Short Stuff: Baader-Meinhoff Phenomenon
+
+**Released:** 2026-12-16 10:00:00
+
+**Listen:** [Direct MP3 Link](https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/62edabca-cee4-4182-80b0-b513013f4ace/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e)
+
+---
+
 ### The Story of Insulin: Canada FTW!
 
 **Released:** 2026-12-15 10:00:00
@@ -175,14 +183,6 @@ Last updated: 2026-12-16 05:25:08
 **Released:** 2026-12-10 10:00:00
 
 **Listen:** [Direct MP3 Link](https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/ccff4431-6a83-46cf-88fd-b504016eb6a3/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e)
-
----
-
-### Short Stuff: Blue-Ringed Octopus
-
-**Released:** 2026-12-09 10:00:00
-
-**Listen:** [Direct MP3 Link](https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/df4c0fb3-ae88-4f4b-a41a-b51300eef61f/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e)
 
 ---
 
@@ -224,21 +224,21 @@ Last updated: 2026-12-16 05:25:08
 
 ---
 
-## Conan O'Brien Needs A Friend
+## The Moth
 
-### Andy Richter (2026)
+### To Help or Not to Help: The Moth Radio Hour
 
-**Released:** 2026-12-14 05:05:00
+**Released:** 2026-12-15 08:25:00
 
-**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/pdrl.fm/f3efd0/dts.podtrac.com/redirect.mp3/arttrk.com/p/ST44R/claritaspod.com/measure/stitcher.simplecastaudio.com/c945bd13-c7f3-4f22-95b5-4bf98e12b21f/episodes/bf7b18ae-e4b7-4383-8fa9-da36efe79dce/audio/128/default.mp3?aid=rss_feed&awCollectionId=c945bd13-c7f3-4f22-95b5-4bf98e12b21f&awEpisodeId=bf7b18ae-e4b7-4383-8fa9-da36efe79dce&feed=dHoohVNH)
+**Listen:** [Direct MP3 Link](https://pdst.fm/e/tracking.swap.fm/track/v9Uiw3bGr54f6BVZKSyc/pscrb.fm/rss/p/serve.castfire.com/audio/8208728/8208728_2026-04-13-031228.192.mp3?rssID=6066)
 
 ---
 
-### A Very Merry White Elephant with Conan and the Chill Chums
+### Think Fast: The Moth Podcast
 
-**Released:** 2026-12-10 05:05:00
+**Released:** 2026-12-11 08:25:00
 
-**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/pdrl.fm/f3efd0/dts.podtrac.com/redirect.mp3/arttrk.com/p/ST44R/claritaspod.com/measure/stitcher.simplecastaudio.com/c945bd13-c7f3-4f22-95b5-4bf98e12b21f/episodes/e9a2cd15-14f0-452d-8f5d-e1420149c889/audio/128/default.mp3?aid=rss_feed&awCollectionId=c945bd13-c7f3-4f22-95b5-4bf98e12b21f&awEpisodeId=e9a2cd15-14f0-452d-8f5d-e1420149c889&feed=dHoohVNH)
+**Listen:** [Direct MP3 Link](https://pdst.fm/e/tracking.swap.fm/track/v9Uiw3bGr54f6BVZKSyc/pscrb.fm/rss/p/serve.castfire.com/audio/8208721/8208721_2026-04-13-030821.192.mp3?rssID=6066)
 
 ---
 
@@ -260,25 +260,33 @@ Last updated: 2026-12-16 05:25:08
 
 ---
 
-## The Moth
+## Conan O'Brien Needs A Friend
 
-### To Help or Not to Help: The Moth Radio Hour
+### Andy Richter (2026)
 
-**Released:** 2026-12-15 08:25:00
+**Released:** 2026-12-14 05:05:00
 
-**Listen:** [Direct MP3 Link](https://pdst.fm/e/tracking.swap.fm/track/v9Uiw3bGr54f6BVZKSyc/pscrb.fm/rss/p/serve.castfire.com/audio/8208728/8208728_2026-04-13-031228.192.mp3?rssID=6066)
+**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/pdrl.fm/f3efd0/dts.podtrac.com/redirect.mp3/arttrk.com/p/ST44R/claritaspod.com/measure/stitcher.simplecastaudio.com/c945bd13-c7f3-4f22-95b5-4bf98e12b21f/episodes/bf7b18ae-e4b7-4383-8fa9-da36efe79dce/audio/128/default.mp3?aid=rss_feed&awCollectionId=c945bd13-c7f3-4f22-95b5-4bf98e12b21f&awEpisodeId=bf7b18ae-e4b7-4383-8fa9-da36efe79dce&feed=dHoohVNH)
 
 ---
 
-### Think Fast: The Moth Podcast
+### A Very Merry White Elephant with Conan and the Chill Chums
 
-**Released:** 2026-12-11 08:25:00
+**Released:** 2026-12-10 05:05:00
 
-**Listen:** [Direct MP3 Link](https://pdst.fm/e/tracking.swap.fm/track/v9Uiw3bGr54f6BVZKSyc/pscrb.fm/rss/p/serve.castfire.com/audio/8208721/8208721_2026-04-13-030821.192.mp3?rssID=6066)
+**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/pdrl.fm/f3efd0/dts.podtrac.com/redirect.mp3/arttrk.com/p/ST44R/claritaspod.com/measure/stitcher.simplecastaudio.com/c945bd13-c7f3-4f22-95b5-4bf98e12b21f/episodes/e9a2cd15-14f0-452d-8f5d-e1420149c889/audio/128/default.mp3?aid=rss_feed&awCollectionId=c945bd13-c7f3-4f22-95b5-4bf98e12b21f&awEpisodeId=e9a2cd15-14f0-452d-8f5d-e1420149c889&feed=dHoohVNH)
 
 ---
 
 ## Armchair Expert
+
+### Ina Garten
+
+**Released:** 2026-12-16 08:30:00
+
+**Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/10434ace-4f01-4695-b33e-b8426543abd6.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
+
+---
 
 ### Mom's Car: Aaron Tyrell
 
@@ -301,14 +309,6 @@ Last updated: 2026-12-16 05:25:08
 **Released:** 2026-12-11 08:30:00
 
 **Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/648e54be-fbb4-4ee3-becf-ad8b088155c1.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
-
----
-
-### Ava DuVernay
-
-**Released:** 2026-12-09 08:30:00
-
-**Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/2425dc1c-340c-437c-9240-a0937bab9480.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
 
 ---
 
