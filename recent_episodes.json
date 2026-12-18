@@ -56,18 +56,11 @@
     "podcast_name": "This American Life"
   },
   {
-    "guid": "a167f2e9-a775-4190-b2c6-06fc39884eca",
-    "episode_title": "The rise of gift guides and the shop slop industrial complex",
-    "release_date": "2026-12-16 08:00:00",
-    "mp3_url": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/fefe5975-f78a-4bec-9973-d1a5a6e265f3/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=fefe5975-f78a-4bec-9973-d1a5a6e265f3&feed=hvWWWzRv&t=podcast&e=nx-s1-6080388&p=510289&d=1822&size=29165676",
-    "podcast_name": "Planet Money"
-  },
-  {
-    "guid": "665ce454-5c59-4765-bec6-5ead5765610c",
-    "episode_title": "Beach houses are falling into the ocean. And you\u2019re paying for it",
-    "release_date": "2026-12-12 01:00:00",
-    "mp3_url": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/c6216096-981f-435e-b58a-2a2cb2596c3b/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=c6216096-981f-435e-b58a-2a2cb2596c3b&feed=hvWWWzRv&t=podcast&e=nx-s1-6076356&p=510289&d=1584&size=25347619",
-    "podcast_name": "Planet Money"
+    "guid": "f8324736-f9ba-11f1-906c-774e437b400e",
+    "episode_title": "#2598 - Dave Smith",
+    "release_date": "2026-12-17 18:00:00",
+    "mp3_url": "https://traffic.megaphone.fm/GLT7935167962.mp3",
+    "podcast_name": "The Joe Rogan Experience"
   },
   {
     "guid": "402b3616-f8e8-11f1-ac54-f76e04a3f764",
@@ -91,11 +84,18 @@
     "podcast_name": "The Joe Rogan Experience"
   },
   {
-    "guid": "1a473d38-f432-11f1-90cc-cba489ba2db9",
-    "episode_title": "#2595 - Jessica Jackson & Josh Dubin",
-    "release_date": "2026-12-10 18:00:00",
-    "mp3_url": "https://traffic.megaphone.fm/GLT3909965789.mp3",
-    "podcast_name": "The Joe Rogan Experience"
+    "guid": "a167f2e9-a775-4190-b2c6-06fc39884eca",
+    "episode_title": "The rise of gift guides and the shop slop industrial complex",
+    "release_date": "2026-12-16 08:00:00",
+    "mp3_url": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/fefe5975-f78a-4bec-9973-d1a5a6e265f3/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=fefe5975-f78a-4bec-9973-d1a5a6e265f3&feed=hvWWWzRv&t=podcast&e=nx-s1-6080388&p=510289&d=1822&size=29165676",
+    "podcast_name": "Planet Money"
+  },
+  {
+    "guid": "665ce454-5c59-4765-bec6-5ead5765610c",
+    "episode_title": "Beach houses are falling into the ocean. And you\u2019re paying for it",
+    "release_date": "2026-12-12 01:00:00",
+    "mp3_url": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/c6216096-981f-435e-b58a-2a2cb2596c3b/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=c6216096-981f-435e-b58a-2a2cb2596c3b&feed=hvWWWzRv&t=podcast&e=nx-s1-6076356&p=510289&d=1584&size=25347619",
+    "podcast_name": "Planet Money"
   },
   {
     "guid": "db72c43e-2695-415f-96b7-fb024a8712bc",
@@ -147,6 +147,13 @@
     "podcast_name": "99% Invisible"
   },
   {
+    "guid": "gid://art19-episode-locator/V0/IKDF39Zlb0FbwfbUJz-MMN7-B7mHDqLtpyjgSEB2FyY",
+    "episode_title": "#894: The Brain Health Episode \u2014 Dr. Rhonda Patrick and Tim Compare Notes on Trying to Lower Alzheimer\u2019s and Parkinson\u2019s Risk with Food, Supplements, Fasting, Exercise, and Sleep ",
+    "release_date": "2026-12-17 21:30:00",
+    "mp3_url": "https://rss.art19.com/episodes/6f13c153-d0bf-4820-8cdb-47db7cdb8d4b.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca",
+    "podcast_name": "The Tim Ferriss Show"
+  },
+  {
     "guid": "4a82bc7c-d220-11f1-b770-2ba3e8072e49",
     "episode_title": "Whole Foods Market: John Mackey. The Hippie Who Took Organic Food Mainstream (2017)",
     "release_date": "2026-12-17 08:10:00",
@@ -159,13 +166,6 @@
     "release_date": "2026-12-14 08:10:00",
     "mp3_url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP9745332538.mp3",
     "podcast_name": "How I Built This"
-  },
-  {
-    "guid": "gid://art19-episode-locator/V0/wQyz3bM-ka_S6CY2ZjRN3qgzkn-SLI1PTV8X8JfwPf8",
-    "episode_title": "#893: A Single-Day Treatment That Eliminated My Anxiety for ~4 Months \u2014 Dr. Jonathan Downar on The Future of Treating (and Possibly Preventing) Depression, Anxiety, and More",
-    "release_date": "2026-12-10 22:00:00",
-    "mp3_url": "https://rss.art19.com/episodes/7b38c822-8f3c-43d6-be72-088b5406d4a5.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca",
-    "podcast_name": "The Tim Ferriss Show"
   },
   {
     "guid": "be902fc7-f8ad-4665-a859-b5230031f605",
@@ -187,34 +187,6 @@
     "release_date": "2026-12-14 05:05:00",
     "mp3_url": "https://mgln.ai/e/2/pdrl.fm/f3efd0/dts.podtrac.com/redirect.mp3/arttrk.com/p/ST44R/claritaspod.com/measure/stitcher.simplecastaudio.com/c945bd13-c7f3-4f22-95b5-4bf98e12b21f/episodes/bf7b18ae-e4b7-4383-8fa9-da36efe79dce/audio/128/default.mp3?aid=rss_feed&awCollectionId=c945bd13-c7f3-4f22-95b5-4bf98e12b21f&awEpisodeId=bf7b18ae-e4b7-4383-8fa9-da36efe79dce&feed=dHoohVNH",
     "podcast_name": "Conan O'Brien Needs A Friend"
-  },
-  {
-    "guid": "gid://art19-episode-locator/V0/eSRg3Sc_nweniyKiF3m635vMR6KCWdr-nmnuGr--BGI",
-    "episode_title": "Ina Garten",
-    "release_date": "2026-12-16 08:30:00",
-    "mp3_url": "https://rss.art19.com/episodes/10434ace-4f01-4695-b33e-b8426543abd6.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca",
-    "podcast_name": "Armchair Expert"
-  },
-  {
-    "guid": "gid://art19-episode-locator/V0/2EQas6OWbAmB1DAruUX-t-S4gYOWbAzzbS69hPZwc0M",
-    "episode_title": "Mom's Car: Aaron Tyrell",
-    "release_date": "2026-12-15 08:30:00",
-    "mp3_url": "https://rss.art19.com/episodes/e17997eb-7a38-4cc0-84f6-a0f0f5a96e2f.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca",
-    "podcast_name": "Armchair Expert"
-  },
-  {
-    "guid": "gid://art19-episode-locator/V0/mqAiNWiH38EBn26oNWykKEeFU-v_RbGw9Qwi-eZk6q0",
-    "episode_title": "Freida Pinto",
-    "release_date": "2026-12-14 08:30:00",
-    "mp3_url": "https://rss.art19.com/episodes/467deb0e-4711-4c34-aa95-8d9f60d0131e.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca",
-    "podcast_name": "Armchair Expert"
-  },
-  {
-    "guid": "gid://art19-episode-locator/V0/lS7eV7vI6cC4SZt14YzfM60yA_P-vqcK4e9s4hsr4V4",
-    "episode_title": "Armchair Anonymous: Wild Card XV",
-    "release_date": "2026-12-11 08:30:00",
-    "mp3_url": "https://rss.art19.com/episodes/648e54be-fbb4-4ee3-becf-ad8b088155c1.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca",
-    "podcast_name": "Armchair Expert"
   },
   {
     "guid": "aacb43b3-66a4-46fa-8fa0-4439ff24c619",
@@ -243,5 +215,33 @@
     "release_date": "2026-12-11 08:25:00",
     "mp3_url": "https://pdst.fm/e/tracking.swap.fm/track/v9Uiw3bGr54f6BVZKSyc/pscrb.fm/rss/p/serve.castfire.com/audio/8208721/8208721_2026-04-13-030821.192.mp3?rssID=6066",
     "podcast_name": "The Moth"
+  },
+  {
+    "guid": "gid://art19-episode-locator/V0/eSRg3Sc_nweniyKiF3m635vMR6KCWdr-nmnuGr--BGI",
+    "episode_title": "Ina Garten",
+    "release_date": "2026-12-16 08:30:00",
+    "mp3_url": "https://rss.art19.com/episodes/10434ace-4f01-4695-b33e-b8426543abd6.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca",
+    "podcast_name": "Armchair Expert"
+  },
+  {
+    "guid": "gid://art19-episode-locator/V0/2EQas6OWbAmB1DAruUX-t-S4gYOWbAzzbS69hPZwc0M",
+    "episode_title": "Mom's Car: Aaron Tyrell",
+    "release_date": "2026-12-15 08:30:00",
+    "mp3_url": "https://rss.art19.com/episodes/e17997eb-7a38-4cc0-84f6-a0f0f5a96e2f.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca",
+    "podcast_name": "Armchair Expert"
+  },
+  {
+    "guid": "gid://art19-episode-locator/V0/mqAiNWiH38EBn26oNWykKEeFU-v_RbGw9Qwi-eZk6q0",
+    "episode_title": "Freida Pinto",
+    "release_date": "2026-12-14 08:30:00",
+    "mp3_url": "https://rss.art19.com/episodes/467deb0e-4711-4c34-aa95-8d9f60d0131e.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca",
+    "podcast_name": "Armchair Expert"
+  },
+  {
+    "guid": "gid://art19-episode-locator/V0/lS7eV7vI6cC4SZt14YzfM60yA_P-vqcK4e9s4hsr4V4",
+    "episode_title": "Armchair Anonymous: Wild Card XV",
+    "release_date": "2026-12-11 08:30:00",
+    "mp3_url": "https://rss.art19.com/episodes/648e54be-fbb4-4ee3-becf-ad8b088155c1.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca",
+    "podcast_name": "Armchair Expert"
   }
 ]

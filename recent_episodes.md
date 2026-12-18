@@ -1,6 +1,6 @@
 # Recent Podcast Episodes
 
-Last updated: 2026-12-17 17:27:52
+Last updated: 2026-12-18 03:20:31
 
 ## Freakonomics Radio
 
@@ -72,25 +72,15 @@ Last updated: 2026-12-17 17:27:52
 
 ---
 
-## Planet Money
-
-### The rise of gift guides and the shop slop industrial complex
-
-**Released:** 2026-12-16 08:00:00
-
-**Listen:** [Direct MP3 Link](https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/fefe5975-f78a-4bec-9973-d1a5a6e265f3/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=fefe5975-f78a-4bec-9973-d1a5a6e265f3&feed=hvWWWzRv&t=podcast&e=nx-s1-6080388&p=510289&d=1822&size=29165676)
-
----
-
-### Beach houses are falling into the ocean. And you’re paying for it
-
-**Released:** 2026-12-12 01:00:00
-
-**Listen:** [Direct MP3 Link](https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/c6216096-981f-435e-b58a-2a2cb2596c3b/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=c6216096-981f-435e-b58a-2a2cb2596c3b&feed=hvWWWzRv&t=podcast&e=nx-s1-6076356&p=510289&d=1584&size=25347619)
-
----
-
 ## The Joe Rogan Experience
+
+### #2598 - Dave Smith
+
+**Released:** 2026-12-17 18:00:00
+
+**Listen:** [Direct MP3 Link](https://traffic.megaphone.fm/GLT7935167962.mp3)
+
+---
 
 ### #2597 - Timothy Alberino
 
@@ -116,11 +106,21 @@ Last updated: 2026-12-17 17:27:52
 
 ---
 
-### #2595 - Jessica Jackson & Josh Dubin
+## Planet Money
 
-**Released:** 2026-12-10 18:00:00
+### The rise of gift guides and the shop slop industrial complex
 
-**Listen:** [Direct MP3 Link](https://traffic.megaphone.fm/GLT3909965789.mp3)
+**Released:** 2026-12-16 08:00:00
+
+**Listen:** [Direct MP3 Link](https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/fefe5975-f78a-4bec-9973-d1a5a6e265f3/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=fefe5975-f78a-4bec-9973-d1a5a6e265f3&feed=hvWWWzRv&t=podcast&e=nx-s1-6080388&p=510289&d=1822&size=29165676)
+
+---
+
+### Beach houses are falling into the ocean. And you’re paying for it
+
+**Released:** 2026-12-12 01:00:00
+
+**Listen:** [Direct MP3 Link](https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/c6216096-981f-435e-b58a-2a2cb2596c3b/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=c6216096-981f-435e-b58a-2a2cb2596c3b&feed=hvWWWzRv&t=podcast&e=nx-s1-6076356&p=510289&d=1584&size=25347619)
 
 ---
 
@@ -186,6 +186,16 @@ Last updated: 2026-12-17 17:27:52
 
 ---
 
+## The Tim Ferriss Show
+
+### #894: The Brain Health Episode — Dr. Rhonda Patrick and Tim Compare Notes on Trying to Lower Alzheimer’s and Parkinson’s Risk with Food, Supplements, Fasting, Exercise, and Sleep 
+
+**Released:** 2026-12-17 21:30:00
+
+**Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/6f13c153-d0bf-4820-8cdb-47db7cdb8d4b.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
+
+---
+
 ## How I Built This
 
 ### Whole Foods Market: John Mackey. The Hippie Who Took Organic Food Mainstream (2017)
@@ -201,16 +211,6 @@ Last updated: 2026-12-17 17:27:52
 **Released:** 2026-12-14 08:10:00
 
 **Listen:** [Direct MP3 Link](https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP9745332538.mp3)
-
----
-
-## The Tim Ferriss Show
-
-### #893: A Single-Day Treatment That Eliminated My Anxiety for ~4 Months — Dr. Jonathan Downar on The Future of Treating (and Possibly Preventing) Depression, Anxiety, and More
-
-**Released:** 2026-12-10 22:00:00
-
-**Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/7b38c822-8f3c-43d6-be72-088b5406d4a5.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
 
 ---
 
@@ -239,40 +239,6 @@ Last updated: 2026-12-17 17:27:52
 **Released:** 2026-12-14 05:05:00
 
 **Listen:** [Direct MP3 Link](https://mgln.ai/e/2/pdrl.fm/f3efd0/dts.podtrac.com/redirect.mp3/arttrk.com/p/ST44R/claritaspod.com/measure/stitcher.simplecastaudio.com/c945bd13-c7f3-4f22-95b5-4bf98e12b21f/episodes/bf7b18ae-e4b7-4383-8fa9-da36efe79dce/audio/128/default.mp3?aid=rss_feed&awCollectionId=c945bd13-c7f3-4f22-95b5-4bf98e12b21f&awEpisodeId=bf7b18ae-e4b7-4383-8fa9-da36efe79dce&feed=dHoohVNH)
-
----
-
-## Armchair Expert
-
-### Ina Garten
-
-**Released:** 2026-12-16 08:30:00
-
-**Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/10434ace-4f01-4695-b33e-b8426543abd6.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
-
----
-
-### Mom's Car: Aaron Tyrell
-
-**Released:** 2026-12-15 08:30:00
-
-**Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/e17997eb-7a38-4cc0-84f6-a0f0f5a96e2f.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
-
----
-
-### Freida Pinto
-
-**Released:** 2026-12-14 08:30:00
-
-**Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/467deb0e-4711-4c34-aa95-8d9f60d0131e.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
-
----
-
-### Armchair Anonymous: Wild Card XV
-
-**Released:** 2026-12-11 08:30:00
-
-**Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/648e54be-fbb4-4ee3-becf-ad8b088155c1.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
 
 ---
 
@@ -309,6 +275,40 @@ Last updated: 2026-12-17 17:27:52
 **Released:** 2026-12-11 08:25:00
 
 **Listen:** [Direct MP3 Link](https://pdst.fm/e/tracking.swap.fm/track/v9Uiw3bGr54f6BVZKSyc/pscrb.fm/rss/p/serve.castfire.com/audio/8208721/8208721_2026-04-13-030821.192.mp3?rssID=6066)
+
+---
+
+## Armchair Expert
+
+### Ina Garten
+
+**Released:** 2026-12-16 08:30:00
+
+**Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/10434ace-4f01-4695-b33e-b8426543abd6.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
+
+---
+
+### Mom's Car: Aaron Tyrell
+
+**Released:** 2026-12-15 08:30:00
+
+**Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/e17997eb-7a38-4cc0-84f6-a0f0f5a96e2f.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
+
+---
+
+### Freida Pinto
+
+**Released:** 2026-12-14 08:30:00
+
+**Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/467deb0e-4711-4c34-aa95-8d9f60d0131e.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
+
+---
+
+### Armchair Anonymous: Wild Card XV
+
+**Released:** 2026-12-11 08:30:00
+
+**Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/648e54be-fbb4-4ee3-becf-ad8b088155c1.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
 
 ---
 
