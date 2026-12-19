@@ -1,6 +1,6 @@
 # Recent Podcast Episodes
 
-Last updated: 2026-12-18 17:08:49
+Last updated: 2026-12-19 03:14:25
 
 ## TED Talks Daily
 
@@ -44,17 +44,33 @@ Last updated: 2026-12-18 17:08:49
 
 ---
 
-## This American Life
+## Freakonomics Radio
 
-### 903: The Big Blob of Compute
+### “The Greatest Piece of Participatory Art Ever Created” (Update)
 
-**Released:** 2026-12-13 20:00:00
+**Released:** 2026-12-18 11:00:00
 
-**Listen:** [Direct MP3 Link](https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audio/s/npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/2e7356fc-b807-444b-bcb6-8375facf85c5/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=2e7356fc-b807-444b-bcb6-8375facf85c5&nocache)
+**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/pdst.fm/e/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/2be48404-a43c-4fa8-a32c-760a3216272e/episodes/8f5fafb8-d387-402b-8c0a-6a779588991b/audio/128/default.mp3?aid=rss_feed&awCollectionId=2be48404-a43c-4fa8-a32c-760a3216272e&awEpisodeId=8f5fafb8-d387-402b-8c0a-6a779588991b&feed=Y8lFbOT4)
+
+---
+
+### Is Screen Time as Poisonous as We Think? (Update)
+
+**Released:** 2026-12-16 01:00:00
+
+**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/pdst.fm/e/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/2be48404-a43c-4fa8-a32c-760a3216272e/episodes/d1079f65-c26e-4f78-a178-a369b5e9787b/audio/128/default.mp3?aid=rss_feed&awCollectionId=2be48404-a43c-4fa8-a32c-760a3216272e&awEpisodeId=d1079f65-c26e-4f78-a178-a369b5e9787b&feed=Y8lFbOT4)
 
 ---
 
 ## Planet Money
+
+### Beware: the skincare sales trap
+
+**Released:** 2026-12-19 01:30:47
+
+**Listen:** [Direct MP3 Link](https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/41104c44-6d26-42df-abfd-20b167d9c215/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=41104c44-6d26-42df-abfd-20b167d9c215&feed=hvWWWzRv&t=podcast&e=nx-s1-6084341&p=510289&d=2152&size=34433236)
+
+---
 
 ### The rise of gift guides and the shop slop industrial complex
 
@@ -64,15 +80,15 @@ Last updated: 2026-12-18 17:08:49
 
 ---
 
-### Beach houses are falling into the ocean. And you’re paying for it
+## The Joe Rogan Experience
 
-**Released:** 2026-12-12 01:00:00
+### #2599 - Lucy Biggers
 
-**Listen:** [Direct MP3 Link](https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/c6216096-981f-435e-b58a-2a2cb2596c3b/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=c6216096-981f-435e-b58a-2a2cb2596c3b&feed=hvWWWzRv&t=podcast&e=nx-s1-6076356&p=510289&d=1584&size=25347619)
+**Released:** 2026-12-18 18:00:00
+
+**Listen:** [Direct MP3 Link](https://traffic.megaphone.fm/GLT8696999775.mp3)
 
 ---
-
-## The Joe Rogan Experience
 
 ### #2598 - Dave Smith
 
@@ -98,29 +114,13 @@ Last updated: 2026-12-18 17:08:49
 
 ---
 
-### JRE MMA Show #190 with Arman Tsarukyan
+## This American Life
 
-**Released:** 2026-12-11 18:00:00
+### 903: The Big Blob of Compute
 
-**Listen:** [Direct MP3 Link](https://traffic.megaphone.fm/GLT9590839885.mp3)
+**Released:** 2026-12-13 20:00:00
 
----
-
-## Freakonomics Radio
-
-### “The Greatest Piece of Participatory Art Ever Created” (Update)
-
-**Released:** 2026-12-18 11:00:00
-
-**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/pdst.fm/e/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/2be48404-a43c-4fa8-a32c-760a3216272e/episodes/8f5fafb8-d387-402b-8c0a-6a779588991b/audio/128/default.mp3?aid=rss_feed&awCollectionId=2be48404-a43c-4fa8-a32c-760a3216272e&awEpisodeId=8f5fafb8-d387-402b-8c0a-6a779588991b&feed=Y8lFbOT4)
-
----
-
-### Is Screen Time as Poisonous as We Think? (Update)
-
-**Released:** 2026-12-16 01:00:00
-
-**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/pdst.fm/e/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/2be48404-a43c-4fa8-a32c-760a3216272e/episodes/d1079f65-c26e-4f78-a178-a369b5e9787b/audio/128/default.mp3?aid=rss_feed&awCollectionId=2be48404-a43c-4fa8-a32c-760a3216272e&awEpisodeId=d1079f65-c26e-4f78-a178-a369b5e9787b&feed=Y8lFbOT4)
+**Listen:** [Direct MP3 Link](https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audio/s/npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/2e7356fc-b807-444b-bcb6-8375facf85c5/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=2e7356fc-b807-444b-bcb6-8375facf85c5&nocache)
 
 ---
 
@@ -194,26 +194,6 @@ Last updated: 2026-12-18 17:08:49
 
 ---
 
-## The Tim Ferriss Show
-
-### #894: The Brain Health Episode — Dr. Rhonda Patrick and Tim Compare Notes on Trying to Lower Alzheimer’s and Parkinson’s Risk with Food, Supplements, Fasting, Exercise, and Sleep 
-
-**Released:** 2026-12-17 21:30:00
-
-**Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/6f13c153-d0bf-4820-8cdb-47db7cdb8d4b.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
-
----
-
-## Revisionist History
-
-### Twas the Night Before Christmas
-
-**Released:** 2026-12-17 08:00:00
-
-**Listen:** [Direct MP3 Link](https://pdrl.fm/ebe9fc/podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/tracking.swap.fm/track/SxlTEPDY7xDg35RXkASs/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/0e563f45-9d14-4ce8-8ef0-ae32006cd7e7/be902fc7-f8ad-4665-a859-b5230031f605/audio.mp3?utm_source=Podcast&in_playlist=0d4cc74d-fff7-4b89-8818-ae32006cd7f0)
-
----
-
 ## How I Built This
 
 ### Whole Foods Market: John Mackey. The Hippie Who Took Organic Food Mainstream (2017)
@@ -229,6 +209,44 @@ Last updated: 2026-12-18 17:08:49
 **Released:** 2026-12-14 08:10:00
 
 **Listen:** [Direct MP3 Link](https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP9745332538.mp3)
+
+---
+
+## Revisionist History
+
+### Twas the Night Before Christmas
+
+**Released:** 2026-12-17 08:00:00
+
+**Listen:** [Direct MP3 Link](https://pdrl.fm/ebe9fc/podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/tracking.swap.fm/track/SxlTEPDY7xDg35RXkASs/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/0e563f45-9d14-4ce8-8ef0-ae32006cd7e7/be902fc7-f8ad-4665-a859-b5230031f605/audio.mp3?utm_source=Podcast&in_playlist=0d4cc74d-fff7-4b89-8818-ae32006cd7f0)
+
+---
+
+## The Tim Ferriss Show
+
+### #894: The Brain Health Episode — Dr. Rhonda Patrick and Tim Compare Notes on Trying to Lower Alzheimer’s and Parkinson’s Risk with Food, Supplements, Fasting, Exercise, and Sleep 
+
+**Released:** 2026-12-17 21:30:00
+
+**Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/6f13c153-d0bf-4820-8cdb-47db7cdb8d4b.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
+
+---
+
+## The Moth
+
+### Holiday Enthusiast: The Moth Podcast
+
+**Released:** 2026-12-18 08:25:00
+
+**Listen:** [Direct MP3 Link](https://pdst.fm/e/tracking.swap.fm/track/v9Uiw3bGr54f6BVZKSyc/pscrb.fm/rss/p/serve.castfire.com/audio/8208723/8208723_2026-04-13-030923.192.mp3?rssID=6066)
+
+---
+
+### To Help or Not to Help: The Moth Radio Hour
+
+**Released:** 2026-12-15 08:25:00
+
+**Listen:** [Direct MP3 Link](https://pdst.fm/e/tracking.swap.fm/track/v9Uiw3bGr54f6BVZKSyc/pscrb.fm/rss/p/serve.castfire.com/audio/8208728/8208728_2026-04-13-031228.192.mp3?rssID=6066)
 
 ---
 
@@ -299,24 +317,6 @@ Last updated: 2026-12-18 17:08:49
 **Released:** 2026-12-14 08:30:00
 
 **Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/467deb0e-4711-4c34-aa95-8d9f60d0131e.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
-
----
-
-## The Moth
-
-### Holiday Enthusiast: The Moth Podcast
-
-**Released:** 2026-12-18 08:25:00
-
-**Listen:** [Direct MP3 Link](https://pdst.fm/e/tracking.swap.fm/track/v9Uiw3bGr54f6BVZKSyc/pscrb.fm/rss/p/serve.castfire.com/audio/8208723/8208723_2026-04-13-030923.192.mp3?rssID=6066)
-
----
-
-### To Help or Not to Help: The Moth Radio Hour
-
-**Released:** 2026-12-15 08:25:00
-
-**Listen:** [Direct MP3 Link](https://pdst.fm/e/tracking.swap.fm/track/v9Uiw3bGr54f6BVZKSyc/pscrb.fm/rss/p/serve.castfire.com/audio/8208728/8208728_2026-04-13-031228.192.mp3?rssID=6066)
 
 ---
 
