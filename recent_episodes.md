@@ -1,6 +1,6 @@
 # Recent Podcast Episodes
 
-Last updated: 2026-12-20 02:57:12
+Last updated: 2026-12-20 16:33:29
 
 ## Freakonomics Radio
 
@@ -20,7 +20,25 @@ Last updated: 2026-12-20 02:57:12
 
 ---
 
+## This American Life
+
+### 903: The Big Blob of Compute
+
+**Released:** 2026-12-13 20:00:00
+
+**Listen:** [Direct MP3 Link](https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audio/s/npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/2e7356fc-b807-444b-bcb6-8375facf85c5/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=2e7356fc-b807-444b-bcb6-8375facf85c5&nocache)
+
+---
+
 ## TED Talks Daily
+
+### Sunday Pick: Creative collaboration with Jon Batiste and Suleika Jaouad | from ReThinking with Adam Grant
+
+**Released:** 2026-12-20 07:00:00
+
+**Listen:** [Direct MP3 Link](https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b219e78e217532856ae66b1/media.mp3)
+
+---
 
 ### The science behind dramatically better conversations | Charles Duhigg (re-release)
 
@@ -51,42 +69,6 @@ Last updated: 2026-12-20 02:57:12
 **Released:** 2026-12-16 16:00:00
 
 **Listen:** [Direct MP3 Link](https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b1c2e4dcfc38d60f4abd0f0/media.mp3)
-
----
-
-### The 4-billion-year history of sound on Earth | David George Haskell and Matthew Mikkelsen
-
-**Released:** 2026-12-15 16:00:00
-
-**Listen:** [Direct MP3 Link](https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b1c2595cfc38d60f4abd0ef/media.mp3)
-
----
-
-## This American Life
-
-### 903: The Big Blob of Compute
-
-**Released:** 2026-12-13 20:00:00
-
-**Listen:** [Direct MP3 Link](https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audio/s/npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/2e7356fc-b807-444b-bcb6-8375facf85c5/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=2e7356fc-b807-444b-bcb6-8375facf85c5&nocache)
-
----
-
-## Planet Money
-
-### Beware: the skincare sales trap
-
-**Released:** 2026-12-19 01:30:47
-
-**Listen:** [Direct MP3 Link](https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/41104c44-6d26-42df-abfd-20b167d9c215/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=41104c44-6d26-42df-abfd-20b167d9c215&feed=hvWWWzRv&t=podcast&e=nx-s1-6084341&p=510289&d=2152&size=34433236)
-
----
-
-### The rise of gift guides and the shop slop industrial complex
-
-**Released:** 2026-12-16 08:00:00
-
-**Listen:** [Direct MP3 Link](https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/fefe5975-f78a-4bec-9973-d1a5a6e265f3/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=fefe5975-f78a-4bec-9973-d1a5a6e265f3&feed=hvWWWzRv&t=podcast&e=nx-s1-6080388&p=510289&d=1822&size=29165676)
 
 ---
 
@@ -131,6 +113,24 @@ Last updated: 2026-12-20 02:57:12
 **Released:** 2026-12-14 19:04:57
 
 **Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/df179a36-a022-41e3-bf7c-b7a4efc6f51e/episodes/e4196e08-ec2a-40a6-a08b-678837d1ea41/audio/128/default.mp3?aid=rss_feed&awCollectionId=df179a36-a022-41e3-bf7c-b7a4efc6f51e&awEpisodeId=e4196e08-ec2a-40a6-a08b-678837d1ea41&feed=kwWc0lhf)
+
+---
+
+## Planet Money
+
+### Beware: the skincare sales trap
+
+**Released:** 2026-12-19 01:30:47
+
+**Listen:** [Direct MP3 Link](https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/41104c44-6d26-42df-abfd-20b167d9c215/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=41104c44-6d26-42df-abfd-20b167d9c215&feed=hvWWWzRv&t=podcast&e=nx-s1-6084341&p=510289&d=2152&size=34433236)
+
+---
+
+### The rise of gift guides and the shop slop industrial complex
+
+**Released:** 2026-12-16 08:00:00
+
+**Listen:** [Direct MP3 Link](https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/fefe5975-f78a-4bec-9973-d1a5a6e265f3/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=fefe5975-f78a-4bec-9973-d1a5a6e265f3&feed=hvWWWzRv&t=podcast&e=nx-s1-6080388&p=510289&d=1822&size=29165676)
 
 ---
 
@@ -194,6 +194,16 @@ Last updated: 2026-12-20 02:57:12
 
 ---
 
+## The Tim Ferriss Show
+
+### #894: The Brain Health Episode — Dr. Rhonda Patrick and Tim Compare Notes on Trying to Lower Alzheimer’s and Parkinson’s Risk with Food, Supplements, Fasting, Exercise, and Sleep 
+
+**Released:** 2026-12-17 21:30:00
+
+**Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/6f13c153-d0bf-4820-8cdb-47db7cdb8d4b.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
+
+---
+
 ## Revisionist History
 
 ### Twas the Night Before Christmas
@@ -201,76 +211,6 @@ Last updated: 2026-12-20 02:57:12
 **Released:** 2026-12-17 08:00:00
 
 **Listen:** [Direct MP3 Link](https://pdrl.fm/ebe9fc/podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/tracking.swap.fm/track/SxlTEPDY7xDg35RXkASs/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/0e563f45-9d14-4ce8-8ef0-ae32006cd7e7/be902fc7-f8ad-4665-a859-b5230031f605/audio.mp3?utm_source=Podcast&in_playlist=0d4cc74d-fff7-4b89-8818-ae32006cd7f0)
-
----
-
-## Armchair Expert
-
-### Holiday Spectacular Live 2026
-
-**Released:** 2026-12-18 08:30:00
-
-**Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/cbdeeed5-e038-4af3-83d0-bc4610486740.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
-
----
-
-### Ina Garten
-
-**Released:** 2026-12-16 08:30:00
-
-**Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/10434ace-4f01-4695-b33e-b8426543abd6.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
-
----
-
-### Mom's Car: Aaron Tyrell
-
-**Released:** 2026-12-15 08:30:00
-
-**Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/e17997eb-7a38-4cc0-84f6-a0f0f5a96e2f.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
-
----
-
-### Freida Pinto
-
-**Released:** 2026-12-14 08:30:00
-
-**Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/467deb0e-4711-4c34-aa95-8d9f60d0131e.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
-
----
-
-## The Moth
-
-### Holiday Enthusiast: The Moth Podcast
-
-**Released:** 2026-12-18 08:25:00
-
-**Listen:** [Direct MP3 Link](https://pdst.fm/e/tracking.swap.fm/track/v9Uiw3bGr54f6BVZKSyc/pscrb.fm/rss/p/serve.castfire.com/audio/8208723/8208723_2026-04-13-030923.192.mp3?rssID=6066)
-
----
-
-### To Help or Not to Help: The Moth Radio Hour
-
-**Released:** 2026-12-15 08:25:00
-
-**Listen:** [Direct MP3 Link](https://pdst.fm/e/tracking.swap.fm/track/v9Uiw3bGr54f6BVZKSyc/pscrb.fm/rss/p/serve.castfire.com/audio/8208728/8208728_2026-04-13-031228.192.mp3?rssID=6066)
-
----
-
-## Conan O'Brien Needs A Friend
-
-### A Bird in the Hair is Worth Two in the Chochi
-
-**Released:** 2026-12-17 05:05:00
-
-**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/pdrl.fm/f3efd0/dts.podtrac.com/redirect.mp3/arttrk.com/p/ST44R/claritaspod.com/measure/stitcher.simplecastaudio.com/c945bd13-c7f3-4f22-95b5-4bf98e12b21f/episodes/78261833-abab-440d-b2c8-3003958b286d/audio/128/default.mp3?aid=rss_feed&awCollectionId=c945bd13-c7f3-4f22-95b5-4bf98e12b21f&awEpisodeId=78261833-abab-440d-b2c8-3003958b286d&feed=dHoohVNH)
-
----
-
-### Andy Richter (2026)
-
-**Released:** 2026-12-14 05:05:00
-
-**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/pdrl.fm/f3efd0/dts.podtrac.com/redirect.mp3/arttrk.com/p/ST44R/claritaspod.com/measure/stitcher.simplecastaudio.com/c945bd13-c7f3-4f22-95b5-4bf98e12b21f/episodes/bf7b18ae-e4b7-4383-8fa9-da36efe79dce/audio/128/default.mp3?aid=rss_feed&awCollectionId=c945bd13-c7f3-4f22-95b5-4bf98e12b21f&awEpisodeId=bf7b18ae-e4b7-4383-8fa9-da36efe79dce&feed=dHoohVNH)
 
 ---
 
@@ -310,13 +250,73 @@ Last updated: 2026-12-20 02:57:12
 
 ---
 
-## The Tim Ferriss Show
+## Conan O'Brien Needs A Friend
 
-### #894: The Brain Health Episode — Dr. Rhonda Patrick and Tim Compare Notes on Trying to Lower Alzheimer’s and Parkinson’s Risk with Food, Supplements, Fasting, Exercise, and Sleep 
+### A Bird in the Hair is Worth Two in the Chochi
 
-**Released:** 2026-12-17 21:30:00
+**Released:** 2026-12-17 05:05:00
 
-**Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/6f13c153-d0bf-4820-8cdb-47db7cdb8d4b.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
+**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/pdrl.fm/f3efd0/dts.podtrac.com/redirect.mp3/arttrk.com/p/ST44R/claritaspod.com/measure/stitcher.simplecastaudio.com/c945bd13-c7f3-4f22-95b5-4bf98e12b21f/episodes/78261833-abab-440d-b2c8-3003958b286d/audio/128/default.mp3?aid=rss_feed&awCollectionId=c945bd13-c7f3-4f22-95b5-4bf98e12b21f&awEpisodeId=78261833-abab-440d-b2c8-3003958b286d&feed=dHoohVNH)
+
+---
+
+### Andy Richter (2026)
+
+**Released:** 2026-12-14 05:05:00
+
+**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/pdrl.fm/f3efd0/dts.podtrac.com/redirect.mp3/arttrk.com/p/ST44R/claritaspod.com/measure/stitcher.simplecastaudio.com/c945bd13-c7f3-4f22-95b5-4bf98e12b21f/episodes/bf7b18ae-e4b7-4383-8fa9-da36efe79dce/audio/128/default.mp3?aid=rss_feed&awCollectionId=c945bd13-c7f3-4f22-95b5-4bf98e12b21f&awEpisodeId=bf7b18ae-e4b7-4383-8fa9-da36efe79dce&feed=dHoohVNH)
+
+---
+
+## The Moth
+
+### Holiday Enthusiast: The Moth Podcast
+
+**Released:** 2026-12-18 08:25:00
+
+**Listen:** [Direct MP3 Link](https://pdst.fm/e/tracking.swap.fm/track/v9Uiw3bGr54f6BVZKSyc/pscrb.fm/rss/p/serve.castfire.com/audio/8208723/8208723_2026-04-13-030923.192.mp3?rssID=6066)
+
+---
+
+### To Help or Not to Help: The Moth Radio Hour
+
+**Released:** 2026-12-15 08:25:00
+
+**Listen:** [Direct MP3 Link](https://pdst.fm/e/tracking.swap.fm/track/v9Uiw3bGr54f6BVZKSyc/pscrb.fm/rss/p/serve.castfire.com/audio/8208728/8208728_2026-04-13-031228.192.mp3?rssID=6066)
+
+---
+
+## Armchair Expert
+
+### Holiday Spectacular Live 2026
+
+**Released:** 2026-12-18 08:30:00
+
+**Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/cbdeeed5-e038-4af3-83d0-bc4610486740.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
+
+---
+
+### Ina Garten
+
+**Released:** 2026-12-16 08:30:00
+
+**Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/10434ace-4f01-4695-b33e-b8426543abd6.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
+
+---
+
+### Mom's Car: Aaron Tyrell
+
+**Released:** 2026-12-15 08:30:00
+
+**Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/e17997eb-7a38-4cc0-84f6-a0f0f5a96e2f.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
+
+---
+
+### Freida Pinto
+
+**Released:** 2026-12-14 08:30:00
+
+**Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/467deb0e-4711-4c34-aa95-8d9f60d0131e.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
 
 ---
 
