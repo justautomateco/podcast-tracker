@@ -1,6 +1,6 @@
 # Recent Podcast Episodes
 
-Last updated: 2026-12-21 03:16:41
+Last updated: 2026-12-21 20:37:45
 
 ## Freakonomics Radio
 
@@ -20,7 +20,25 @@ Last updated: 2026-12-21 03:16:41
 
 ---
 
+## Serial
+
+### METRO - Mamdani's New York, One Year Later
+
+**Released:** 2026-12-21 09:00:00
+
+**Listen:** [Direct MP3 Link](https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/nyt.simplecastaudio.com/521189a6-a4f6-404d-85cf-455a989a10a4/episodes/627acb58-85fa-494c-bb4e-a89eb966b48c/audio/128/default.mp3?aid=rss_feed&awCollectionId=521189a6-a4f6-404d-85cf-455a989a10a4&awEpisodeId=627acb58-85fa-494c-bb4e-a89eb966b48c&feed=PpzWFGhg)
+
+---
+
 ## TED Talks Daily
+
+### 4 relationship traps that lead to burnout | Eric Quintane (re-release)
+
+**Released:** 2026-12-21 16:00:00
+
+**Listen:** [Direct MP3 Link](https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b240b5f1ed3387c9fe53026/media.mp3)
+
+---
 
 ### Sunday Pick: Creative collaboration with Jon Batiste and Suleika Jaouad | from ReThinking with Adam Grant
 
@@ -54,24 +72,6 @@ Last updated: 2026-12-21 03:16:41
 
 ---
 
-### Meet the chemists saving endangered animals | Tim Cernak
-
-**Released:** 2026-12-16 16:00:00
-
-**Listen:** [Direct MP3 Link](https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b1c2e4dcfc38d60f4abd0f0/media.mp3)
-
----
-
-## This American Life
-
-### 904: There’s a Word for That
-
-**Released:** 2026-12-20 20:00:00
-
-**Listen:** [Direct MP3 Link](https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audio/s/npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/d082de6b-9a3b-4309-a6d4-08afe41a8a13/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=d082de6b-9a3b-4309-a6d4-08afe41a8a13&nocache)
-
----
-
 ## Planet Money
 
 ### Beware: the skincare sales trap
@@ -87,6 +87,16 @@ Last updated: 2026-12-21 03:16:41
 **Released:** 2026-12-16 08:00:00
 
 **Listen:** [Direct MP3 Link](https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/fefe5975-f78a-4bec-9973-d1a5a6e265f3/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=fefe5975-f78a-4bec-9973-d1a5a6e265f3&feed=hvWWWzRv&t=podcast&e=nx-s1-6080388&p=510289&d=1822&size=29165676)
+
+---
+
+## This American Life
+
+### 904: There’s a Word for That
+
+**Released:** 2026-12-20 20:00:00
+
+**Listen:** [Direct MP3 Link](https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audio/s/npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/d082de6b-9a3b-4309-a6d4-08afe41a8a13/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=d082de6b-9a3b-4309-a6d4-08afe41a8a13&nocache)
 
 ---
 
@@ -126,11 +136,29 @@ Last updated: 2026-12-21 03:16:41
 
 ## Hidden Brain
 
-### The Cure for Self-Importance
+### No Hard Feelings
 
-**Released:** 2026-12-14 19:04:57
+**Released:** 2026-12-21 15:00:00
 
-**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/df179a36-a022-41e3-bf7c-b7a4efc6f51e/episodes/e4196e08-ec2a-40a6-a08b-678837d1ea41/audio/128/default.mp3?aid=rss_feed&awCollectionId=df179a36-a022-41e3-bf7c-b7a4efc6f51e&awEpisodeId=e4196e08-ec2a-40a6-a08b-678837d1ea41&feed=kwWc0lhf)
+**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/df179a36-a022-41e3-bf7c-b7a4efc6f51e/episodes/da1ce961-3536-41e7-80b2-5d3a5e36c89a/audio/128/default.mp3?aid=rss_feed&awCollectionId=df179a36-a022-41e3-bf7c-b7a4efc6f51e&awEpisodeId=da1ce961-3536-41e7-80b2-5d3a5e36c89a&feed=kwWc0lhf)
+
+---
+
+## 99% Invisible
+
+### 100 Objects #29: Chop-O-Matic
+
+**Released:** 2026-12-18 08:00:00
+
+**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/3bb687b0-04af-4257-90f1-39eef4e631b6/episodes/0745a605-c9f7-4b52-abe1-93f4c817a8c1/audio/128/default.mp3?aid=rss_feed&awCollectionId=3bb687b0-04af-4257-90f1-39eef4e631b6&awEpisodeId=0745a605-c9f7-4b52-abe1-93f4c817a8c1&feed=BqbsxVfO)
+
+---
+
+### Ferry Tales
+
+**Released:** 2026-12-15 09:00:00
+
+**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/3bb687b0-04af-4257-90f1-39eef4e631b6/episodes/3a28e81d-d494-4888-a384-5f87b4963073/audio/128/default.mp3?aid=rss_feed&awCollectionId=3bb687b0-04af-4257-90f1-39eef4e631b6&awEpisodeId=3a28e81d-d494-4888-a384-5f87b4963073&feed=BqbsxVfO)
 
 ---
 
@@ -176,24 +204,6 @@ Last updated: 2026-12-21 03:16:41
 
 ---
 
-## 99% Invisible
-
-### 100 Objects #29: Chop-O-Matic
-
-**Released:** 2026-12-18 08:00:00
-
-**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/3bb687b0-04af-4257-90f1-39eef4e631b6/episodes/0745a605-c9f7-4b52-abe1-93f4c817a8c1/audio/128/default.mp3?aid=rss_feed&awCollectionId=3bb687b0-04af-4257-90f1-39eef4e631b6&awEpisodeId=0745a605-c9f7-4b52-abe1-93f4c817a8c1&feed=BqbsxVfO)
-
----
-
-### Ferry Tales
-
-**Released:** 2026-12-15 09:00:00
-
-**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/3bb687b0-04af-4257-90f1-39eef4e631b6/episodes/3a28e81d-d494-4888-a384-5f87b4963073/audio/128/default.mp3?aid=rss_feed&awCollectionId=3bb687b0-04af-4257-90f1-39eef4e631b6&awEpisodeId=3a28e81d-d494-4888-a384-5f87b4963073&feed=BqbsxVfO)
-
----
-
 ## The Tim Ferriss Show
 
 ### #894: The Brain Health Episode — Dr. Rhonda Patrick and Tim Compare Notes on Trying to Lower Alzheimer’s and Parkinson’s Risk with Food, Supplements, Fasting, Exercise, and Sleep 
@@ -216,6 +226,14 @@ Last updated: 2026-12-21 03:16:41
 
 ## How I Built This
 
+### Purely Elizabeth: Elizabeth Stein. How Homemade Granola Became a $300M/Year Brand
+
+**Released:** 2026-12-21 08:10:00
+
+**Listen:** [Direct MP3 Link](https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP4598258311.mp3)
+
+---
+
 ### Whole Foods Market: John Mackey. The Hippie Who Took Organic Food Mainstream (2017)
 
 **Released:** 2026-12-17 08:10:00
@@ -224,29 +242,39 @@ Last updated: 2026-12-21 03:16:41
 
 ---
 
-### Zynga: Mark Pincus. How FarmVille took over Facebook
+## Conan O'Brien Needs A Friend
 
-**Released:** 2026-12-14 08:10:00
+### Jeff Garlin
 
-**Listen:** [Direct MP3 Link](https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP9745332538.mp3)
+**Released:** 2026-12-21 05:05:00
+
+**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/pdrl.fm/f3efd0/dts.podtrac.com/redirect.mp3/arttrk.com/p/ST44R/claritaspod.com/measure/stitcher.simplecastaudio.com/c945bd13-c7f3-4f22-95b5-4bf98e12b21f/episodes/15c8e7f8-1fd1-4937-a20a-7844c9c92dd8/audio/128/default.mp3?aid=rss_feed&awCollectionId=c945bd13-c7f3-4f22-95b5-4bf98e12b21f&awEpisodeId=15c8e7f8-1fd1-4937-a20a-7844c9c92dd8&feed=dHoohVNH)
+
+---
+
+### A Bird in the Hair is Worth Two in the Chochi
+
+**Released:** 2026-12-17 05:05:00
+
+**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/pdrl.fm/f3efd0/dts.podtrac.com/redirect.mp3/arttrk.com/p/ST44R/claritaspod.com/measure/stitcher.simplecastaudio.com/c945bd13-c7f3-4f22-95b5-4bf98e12b21f/episodes/78261833-abab-440d-b2c8-3003958b286d/audio/128/default.mp3?aid=rss_feed&awCollectionId=c945bd13-c7f3-4f22-95b5-4bf98e12b21f&awEpisodeId=78261833-abab-440d-b2c8-3003958b286d&feed=dHoohVNH)
 
 ---
 
 ## SmartLess 
+
+### "Nick Frost"
+
+**Released:** 2026-12-21 08:01:00
+
+**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/559b7461-a7b0-4341-b142-0ae492cb0a65/episodes/ad60154b-c536-4264-8671-84787d12c91c/audio/128/default.mp3?aid=rss_feed&awCollectionId=559b7461-a7b0-4341-b142-0ae492cb0a65&awEpisodeId=ad60154b-c536-4264-8671-84787d12c91c&feed=hNaFxXpO)
+
+---
 
 ### "RE-RELEASE: Robert Downey Jr.”
 
 **Released:** 2026-12-17 08:00:00
 
 **Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/559b7461-a7b0-4341-b142-0ae492cb0a65/episodes/6528ee3c-e4ee-46f4-a535-7f4773e11ede/audio/128/default.mp3?aid=rss_feed&awCollectionId=559b7461-a7b0-4341-b142-0ae492cb0a65&awEpisodeId=6528ee3c-e4ee-46f4-a535-7f4773e11ede&feed=hNaFxXpO)
-
----
-
-### "Justin Timberlake"
-
-**Released:** 2026-12-14 08:01:00
-
-**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/559b7461-a7b0-4341-b142-0ae492cb0a65/episodes/b7ab2db4-41e2-4967-97c2-b6e59c6a2422/audio/128/default.mp3?aid=rss_feed&awCollectionId=559b7461-a7b0-4341-b142-0ae492cb0a65&awEpisodeId=b7ab2db4-41e2-4967-97c2-b6e59c6a2422&feed=hNaFxXpO)
 
 ---
 
@@ -268,25 +296,15 @@ Last updated: 2026-12-21 03:16:41
 
 ---
 
-## Conan O'Brien Needs A Friend
-
-### A Bird in the Hair is Worth Two in the Chochi
-
-**Released:** 2026-12-17 05:05:00
-
-**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/pdrl.fm/f3efd0/dts.podtrac.com/redirect.mp3/arttrk.com/p/ST44R/claritaspod.com/measure/stitcher.simplecastaudio.com/c945bd13-c7f3-4f22-95b5-4bf98e12b21f/episodes/78261833-abab-440d-b2c8-3003958b286d/audio/128/default.mp3?aid=rss_feed&awCollectionId=c945bd13-c7f3-4f22-95b5-4bf98e12b21f&awEpisodeId=78261833-abab-440d-b2c8-3003958b286d&feed=dHoohVNH)
-
----
-
-### Andy Richter (2026)
-
-**Released:** 2026-12-14 05:05:00
-
-**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/pdrl.fm/f3efd0/dts.podtrac.com/redirect.mp3/arttrk.com/p/ST44R/claritaspod.com/measure/stitcher.simplecastaudio.com/c945bd13-c7f3-4f22-95b5-4bf98e12b21f/episodes/bf7b18ae-e4b7-4383-8fa9-da36efe79dce/audio/128/default.mp3?aid=rss_feed&awCollectionId=c945bd13-c7f3-4f22-95b5-4bf98e12b21f&awEpisodeId=bf7b18ae-e4b7-4383-8fa9-da36efe79dce&feed=dHoohVNH)
-
----
-
 ## Armchair Expert
+
+### Best of Monday 2026
+
+**Released:** 2026-12-21 08:30:00
+
+**Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/c7c2a179-815e-44fc-86e1-f1498e3a4763.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
+
+---
 
 ### Holiday Spectacular Live 2026
 
@@ -309,14 +327,6 @@ Last updated: 2026-12-21 03:16:41
 **Released:** 2026-12-15 08:30:00
 
 **Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/e17997eb-7a38-4cc0-84f6-a0f0f5a96e2f.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
-
----
-
-### Freida Pinto
-
-**Released:** 2026-12-14 08:30:00
-
-**Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/467deb0e-4711-4c34-aa95-8d9f60d0131e.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
 
 ---
 
