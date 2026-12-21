@@ -1,6 +1,6 @@
 # Recent Podcast Episodes
 
-Last updated: 2026-12-20 16:33:29
+Last updated: 2026-12-21 03:16:41
 
 ## Freakonomics Radio
 
@@ -17,16 +17,6 @@ Last updated: 2026-12-20 16:33:29
 **Released:** 2026-12-16 01:00:00
 
 **Listen:** [Direct MP3 Link](https://mgln.ai/e/2/pdst.fm/e/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/2be48404-a43c-4fa8-a32c-760a3216272e/episodes/d1079f65-c26e-4f78-a178-a369b5e9787b/audio/128/default.mp3?aid=rss_feed&awCollectionId=2be48404-a43c-4fa8-a32c-760a3216272e&awEpisodeId=d1079f65-c26e-4f78-a178-a369b5e9787b&feed=Y8lFbOT4)
-
----
-
-## This American Life
-
-### 903: The Big Blob of Compute
-
-**Released:** 2026-12-13 20:00:00
-
-**Listen:** [Direct MP3 Link](https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audio/s/npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/2e7356fc-b807-444b-bcb6-8375facf85c5/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=2e7356fc-b807-444b-bcb6-8375facf85c5&nocache)
 
 ---
 
@@ -72,6 +62,34 @@ Last updated: 2026-12-20 16:33:29
 
 ---
 
+## This American Life
+
+### 904: There’s a Word for That
+
+**Released:** 2026-12-20 20:00:00
+
+**Listen:** [Direct MP3 Link](https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audio/s/npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/d082de6b-9a3b-4309-a6d4-08afe41a8a13/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=d082de6b-9a3b-4309-a6d4-08afe41a8a13&nocache)
+
+---
+
+## Planet Money
+
+### Beware: the skincare sales trap
+
+**Released:** 2026-12-19 01:30:47
+
+**Listen:** [Direct MP3 Link](https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/41104c44-6d26-42df-abfd-20b167d9c215/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=41104c44-6d26-42df-abfd-20b167d9c215&feed=hvWWWzRv&t=podcast&e=nx-s1-6084341&p=510289&d=2152&size=34433236)
+
+---
+
+### The rise of gift guides and the shop slop industrial complex
+
+**Released:** 2026-12-16 08:00:00
+
+**Listen:** [Direct MP3 Link](https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/fefe5975-f78a-4bec-9973-d1a5a6e265f3/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=fefe5975-f78a-4bec-9973-d1a5a6e265f3&feed=hvWWWzRv&t=podcast&e=nx-s1-6080388&p=510289&d=1822&size=29165676)
+
+---
+
 ## The Joe Rogan Experience
 
 ### #2599 - Lucy Biggers
@@ -113,24 +131,6 @@ Last updated: 2026-12-20 16:33:29
 **Released:** 2026-12-14 19:04:57
 
 **Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/df179a36-a022-41e3-bf7c-b7a4efc6f51e/episodes/e4196e08-ec2a-40a6-a08b-678837d1ea41/audio/128/default.mp3?aid=rss_feed&awCollectionId=df179a36-a022-41e3-bf7c-b7a4efc6f51e&awEpisodeId=e4196e08-ec2a-40a6-a08b-678837d1ea41&feed=kwWc0lhf)
-
----
-
-## Planet Money
-
-### Beware: the skincare sales trap
-
-**Released:** 2026-12-19 01:30:47
-
-**Listen:** [Direct MP3 Link](https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/41104c44-6d26-42df-abfd-20b167d9c215/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=41104c44-6d26-42df-abfd-20b167d9c215&feed=hvWWWzRv&t=podcast&e=nx-s1-6084341&p=510289&d=2152&size=34433236)
-
----
-
-### The rise of gift guides and the shop slop industrial complex
-
-**Released:** 2026-12-16 08:00:00
-
-**Listen:** [Direct MP3 Link](https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/fefe5975-f78a-4bec-9973-d1a5a6e265f3/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=fefe5975-f78a-4bec-9973-d1a5a6e265f3&feed=hvWWWzRv&t=podcast&e=nx-s1-6080388&p=510289&d=1822&size=29165676)
 
 ---
 
@@ -250,24 +250,6 @@ Last updated: 2026-12-20 16:33:29
 
 ---
 
-## Conan O'Brien Needs A Friend
-
-### A Bird in the Hair is Worth Two in the Chochi
-
-**Released:** 2026-12-17 05:05:00
-
-**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/pdrl.fm/f3efd0/dts.podtrac.com/redirect.mp3/arttrk.com/p/ST44R/claritaspod.com/measure/stitcher.simplecastaudio.com/c945bd13-c7f3-4f22-95b5-4bf98e12b21f/episodes/78261833-abab-440d-b2c8-3003958b286d/audio/128/default.mp3?aid=rss_feed&awCollectionId=c945bd13-c7f3-4f22-95b5-4bf98e12b21f&awEpisodeId=78261833-abab-440d-b2c8-3003958b286d&feed=dHoohVNH)
-
----
-
-### Andy Richter (2026)
-
-**Released:** 2026-12-14 05:05:00
-
-**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/pdrl.fm/f3efd0/dts.podtrac.com/redirect.mp3/arttrk.com/p/ST44R/claritaspod.com/measure/stitcher.simplecastaudio.com/c945bd13-c7f3-4f22-95b5-4bf98e12b21f/episodes/bf7b18ae-e4b7-4383-8fa9-da36efe79dce/audio/128/default.mp3?aid=rss_feed&awCollectionId=c945bd13-c7f3-4f22-95b5-4bf98e12b21f&awEpisodeId=bf7b18ae-e4b7-4383-8fa9-da36efe79dce&feed=dHoohVNH)
-
----
-
 ## The Moth
 
 ### Holiday Enthusiast: The Moth Podcast
@@ -283,6 +265,24 @@ Last updated: 2026-12-20 16:33:29
 **Released:** 2026-12-15 08:25:00
 
 **Listen:** [Direct MP3 Link](https://pdst.fm/e/tracking.swap.fm/track/v9Uiw3bGr54f6BVZKSyc/pscrb.fm/rss/p/serve.castfire.com/audio/8208728/8208728_2026-04-13-031228.192.mp3?rssID=6066)
+
+---
+
+## Conan O'Brien Needs A Friend
+
+### A Bird in the Hair is Worth Two in the Chochi
+
+**Released:** 2026-12-17 05:05:00
+
+**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/pdrl.fm/f3efd0/dts.podtrac.com/redirect.mp3/arttrk.com/p/ST44R/claritaspod.com/measure/stitcher.simplecastaudio.com/c945bd13-c7f3-4f22-95b5-4bf98e12b21f/episodes/78261833-abab-440d-b2c8-3003958b286d/audio/128/default.mp3?aid=rss_feed&awCollectionId=c945bd13-c7f3-4f22-95b5-4bf98e12b21f&awEpisodeId=78261833-abab-440d-b2c8-3003958b286d&feed=dHoohVNH)
+
+---
+
+### Andy Richter (2026)
+
+**Released:** 2026-12-14 05:05:00
+
+**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/pdrl.fm/f3efd0/dts.podtrac.com/redirect.mp3/arttrk.com/p/ST44R/claritaspod.com/measure/stitcher.simplecastaudio.com/c945bd13-c7f3-4f22-95b5-4bf98e12b21f/episodes/bf7b18ae-e4b7-4383-8fa9-da36efe79dce/audio/128/default.mp3?aid=rss_feed&awCollectionId=c945bd13-c7f3-4f22-95b5-4bf98e12b21f&awEpisodeId=bf7b18ae-e4b7-4383-8fa9-da36efe79dce&feed=dHoohVNH)
 
 ---
 
