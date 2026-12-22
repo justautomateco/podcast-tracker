@@ -1,6 +1,16 @@
 # Recent Podcast Episodes
 
-Last updated: 2026-12-22 04:57:04
+Last updated: 2026-12-22 18:32:24
+
+## Serial
+
+### METRO - Mamdani's New York, One Year Later
+
+**Released:** 2026-12-21 09:00:00
+
+**Listen:** [Direct MP3 Link](https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/nyt.simplecastaudio.com/521189a6-a4f6-404d-85cf-455a989a10a4/episodes/627acb58-85fa-494c-bb4e-a89eb966b48c/audio/128/default.mp3?aid=rss_feed&awCollectionId=521189a6-a4f6-404d-85cf-455a989a10a4&awEpisodeId=627acb58-85fa-494c-bb4e-a89eb966b48c&feed=PpzWFGhg)
+
+---
 
 ## Freakonomics Radio
 
@@ -20,17 +30,15 @@ Last updated: 2026-12-22 04:57:04
 
 ---
 
-## Serial
+## TED Talks Daily
 
-### METRO - Mamdani's New York, One Year Later
+### My $60 million science experiment | Mark Rober (re-release)
 
-**Released:** 2026-12-21 09:00:00
+**Released:** 2026-12-22 16:00:00
 
-**Listen:** [Direct MP3 Link](https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/nyt.simplecastaudio.com/521189a6-a4f6-404d-85cf-455a989a10a4/episodes/627acb58-85fa-494c-bb4e-a89eb966b48c/audio/128/default.mp3?aid=rss_feed&awCollectionId=521189a6-a4f6-404d-85cf-455a989a10a4&awEpisodeId=627acb58-85fa-494c-bb4e-a89eb966b48c&feed=PpzWFGhg)
+**Listen:** [Direct MP3 Link](https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b240c98da3f9ce27dbb7206/media.mp3)
 
 ---
-
-## TED Talks Daily
 
 ### 4 relationship traps that lead to burnout | Eric Quintane (re-release)
 
@@ -64,33 +72,15 @@ Last updated: 2026-12-22 04:57:04
 
 ---
 
-### What countries with young democracies can teach the world | Janelle A.N. Persaud
-
-**Released:** 2026-12-17 16:00:00
-
-**Listen:** [Direct MP3 Link](https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b21863de217532856ae66ae/media.mp3)
-
----
-
-## Planet Money
-
-### Beware: the skincare sales trap
-
-**Released:** 2026-12-19 01:30:47
-
-**Listen:** [Direct MP3 Link](https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/41104c44-6d26-42df-abfd-20b167d9c215/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=41104c44-6d26-42df-abfd-20b167d9c215&feed=hvWWWzRv&t=podcast&e=nx-s1-6084341&p=510289&d=2149&size=34395599)
-
----
-
-### The rise of gift guides and the shop slop industrial complex
-
-**Released:** 2026-12-16 08:00:00
-
-**Listen:** [Direct MP3 Link](https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/fefe5975-f78a-4bec-9973-d1a5a6e265f3/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=fefe5975-f78a-4bec-9973-d1a5a6e265f3&feed=hvWWWzRv&t=podcast&e=nx-s1-6080388&p=510289&d=1822&size=29165676)
-
----
-
 ## The Joe Rogan Experience
+
+### #2600 - Matt McCusker
+
+**Released:** 2026-12-22 18:00:00
+
+**Listen:** [Direct MP3 Link](https://traffic.megaphone.fm/GLT7726486199.mp3)
+
+---
 
 ### #2599 - Lucy Biggers
 
@@ -116,11 +106,21 @@ Last updated: 2026-12-22 04:57:04
 
 ---
 
-### #2596 - William Shatner
+## Planet Money
 
-**Released:** 2026-12-15 18:00:00
+### Beware: the skincare sales trap
 
-**Listen:** [Direct MP3 Link](https://traffic.megaphone.fm/GLT7379383758.mp3)
+**Released:** 2026-12-19 01:30:47
+
+**Listen:** [Direct MP3 Link](https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/41104c44-6d26-42df-abfd-20b167d9c215/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=41104c44-6d26-42df-abfd-20b167d9c215&feed=hvWWWzRv&t=podcast&e=nx-s1-6084341&p=510289&d=2149&size=34395599)
+
+---
+
+### The rise of gift guides and the shop slop industrial complex
+
+**Released:** 2026-12-16 08:00:00
+
+**Listen:** [Direct MP3 Link](https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/fefe5975-f78a-4bec-9973-d1a5a6e265f3/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=fefe5975-f78a-4bec-9973-d1a5a6e265f3&feed=hvWWWzRv&t=podcast&e=nx-s1-6080388&p=510289&d=1822&size=29165676)
 
 ---
 
@@ -144,7 +144,33 @@ Last updated: 2026-12-22 04:57:04
 
 ---
 
+## 99% Invisible
+
+### Mini-Stories: Volume 23
+
+**Released:** 2026-12-22 09:00:00
+
+**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/3bb687b0-04af-4257-90f1-39eef4e631b6/episodes/57638b26-515f-48f2-b71f-38f0c403a1fe/audio/128/default.mp3?aid=rss_feed&awCollectionId=3bb687b0-04af-4257-90f1-39eef4e631b6&awEpisodeId=57638b26-515f-48f2-b71f-38f0c403a1fe&feed=BqbsxVfO)
+
+---
+
+### 100 Objects #29: Chop-O-Matic
+
+**Released:** 2026-12-18 08:00:00
+
+**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/3bb687b0-04af-4257-90f1-39eef4e631b6/episodes/0745a605-c9f7-4b52-abe1-93f4c817a8c1/audio/128/default.mp3?aid=rss_feed&awCollectionId=3bb687b0-04af-4257-90f1-39eef4e631b6&awEpisodeId=0745a605-c9f7-4b52-abe1-93f4c817a8c1&feed=BqbsxVfO)
+
+---
+
 ## Stuff You Should Know
+
+### Star Wars Action Figures
+
+**Released:** 2026-12-22 10:00:00
+
+**Listen:** [Direct MP3 Link](https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/661a80f9-f1d8-47fb-b208-b52700e8c366/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e)
+
+---
 
 ### Selects: Sand Dunes: They Are What You Think They Are
 
@@ -178,33 +204,15 @@ Last updated: 2026-12-22 04:57:04
 
 ---
 
-### SYSK Warm and Fuzzy Playlist: Cake: So Great. So, So Great
-
-**Released:** 2026-12-18 10:30:00
-
-**Listen:** [Direct MP3 Link](https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/b48dbb76-5058-4e4f-bec8-b51a010abe66/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e)
-
----
-
-## 99% Invisible
-
-### 100 Objects #29: Chop-O-Matic
-
-**Released:** 2026-12-18 08:00:00
-
-**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/3bb687b0-04af-4257-90f1-39eef4e631b6/episodes/0745a605-c9f7-4b52-abe1-93f4c817a8c1/audio/128/default.mp3?aid=rss_feed&awCollectionId=3bb687b0-04af-4257-90f1-39eef4e631b6&awEpisodeId=0745a605-c9f7-4b52-abe1-93f4c817a8c1&feed=BqbsxVfO)
-
----
-
-### Ferry Tales
-
-**Released:** 2026-12-15 09:00:00
-
-**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/3bb687b0-04af-4257-90f1-39eef4e631b6/episodes/3a28e81d-d494-4888-a384-5f87b4963073/audio/128/default.mp3?aid=rss_feed&awCollectionId=3bb687b0-04af-4257-90f1-39eef4e631b6&awEpisodeId=3a28e81d-d494-4888-a384-5f87b4963073&feed=BqbsxVfO)
-
----
-
 ## Revisionist History
+
+### From Search Engine: My Dad thinks he’s making a Bollywood movie. Is it a scam?
+
+**Released:** 2026-12-22 08:00:00
+
+**Listen:** [Direct MP3 Link](https://pdrl.fm/ebe9fc/podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/tracking.swap.fm/track/SxlTEPDY7xDg35RXkASs/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/0e563f45-9d14-4ce8-8ef0-ae32006cd7e7/7b6cccfd-7d5c-4bcd-8731-b522010c6d51/audio.mp3?utm_source=Podcast&in_playlist=0d4cc74d-fff7-4b89-8818-ae32006cd7f0)
+
+---
 
 ### Twas the Night Before Christmas
 
@@ -232,55 +240,21 @@ Last updated: 2026-12-22 04:57:04
 
 ---
 
-## Armchair Expert
-
-### Best of Monday 2026
-
-**Released:** 2026-12-21 08:30:00
-
-**Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/c7c2a179-815e-44fc-86e1-f1498e3a4763.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
-
----
-
-### Holiday Spectacular Live 2026
-
-**Released:** 2026-12-18 08:30:00
-
-**Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/cbdeeed5-e038-4af3-83d0-bc4610486740.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
-
----
-
-### Ina Garten
-
-**Released:** 2026-12-16 08:30:00
-
-**Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/10434ace-4f01-4695-b33e-b8426543abd6.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
-
----
-
-### Mom's Car: Aaron Tyrell
-
-**Released:** 2026-12-15 08:30:00
-
-**Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/e17997eb-7a38-4cc0-84f6-a0f0f5a96e2f.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
-
----
-
 ## The Moth
+
+### The Moth Holiday Special: Unexpected Gifts of December: The Moth Radio Hour
+
+**Released:** 2026-12-22 08:25:00
+
+**Listen:** [Direct MP3 Link](https://pdst.fm/e/tracking.swap.fm/track/v9Uiw3bGr54f6BVZKSyc/pscrb.fm/rss/p/serve.castfire.com/audio/8208727/8208727_2026-04-13-031127.192.mp3?rssID=6066)
+
+---
 
 ### Holiday Enthusiast: The Moth Podcast
 
 **Released:** 2026-12-18 08:25:00
 
 **Listen:** [Direct MP3 Link](https://pdst.fm/e/tracking.swap.fm/track/v9Uiw3bGr54f6BVZKSyc/pscrb.fm/rss/p/serve.castfire.com/audio/8208723/8208723_2026-04-13-030923.192.mp3?rssID=6066)
-
----
-
-### To Help or Not to Help: The Moth Radio Hour
-
-**Released:** 2026-12-15 08:25:00
-
-**Listen:** [Direct MP3 Link](https://pdst.fm/e/tracking.swap.fm/track/v9Uiw3bGr54f6BVZKSyc/pscrb.fm/rss/p/serve.castfire.com/audio/8208728/8208728_2026-04-13-031228.192.mp3?rssID=6066)
 
 ---
 
@@ -317,6 +291,40 @@ Last updated: 2026-12-22 04:57:04
 **Released:** 2026-12-17 08:00:00
 
 **Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/559b7461-a7b0-4341-b142-0ae492cb0a65/episodes/6528ee3c-e4ee-46f4-a535-7f4773e11ede/audio/128/default.mp3?aid=rss_feed&awCollectionId=559b7461-a7b0-4341-b142-0ae492cb0a65&awEpisodeId=6528ee3c-e4ee-46f4-a535-7f4773e11ede&feed=hNaFxXpO)
+
+---
+
+## Armchair Expert
+
+### Mom's Car: Rick Glassman
+
+**Released:** 2026-12-22 08:30:00
+
+**Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/2ab62113-5df0-4a46-bfe7-5f6094aec4a3.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
+
+---
+
+### Best of Monday 2026
+
+**Released:** 2026-12-21 08:30:00
+
+**Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/c7c2a179-815e-44fc-86e1-f1498e3a4763.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
+
+---
+
+### Holiday Spectacular Live 2026
+
+**Released:** 2026-12-18 08:30:00
+
+**Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/cbdeeed5-e038-4af3-83d0-bc4610486740.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
+
+---
+
+### Ina Garten
+
+**Released:** 2026-12-16 08:30:00
+
+**Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/10434ace-4f01-4695-b33e-b8426543abd6.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
 
 ---
 
