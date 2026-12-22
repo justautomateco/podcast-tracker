@@ -1,6 +1,6 @@
 # Recent Podcast Episodes
 
-Last updated: 2026-12-21 20:37:45
+Last updated: 2026-12-22 04:57:04
 
 ## Freakonomics Radio
 
@@ -78,7 +78,7 @@ Last updated: 2026-12-21 20:37:45
 
 **Released:** 2026-12-19 01:30:47
 
-**Listen:** [Direct MP3 Link](https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/41104c44-6d26-42df-abfd-20b167d9c215/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=41104c44-6d26-42df-abfd-20b167d9c215&feed=hvWWWzRv&t=podcast&e=nx-s1-6084341&p=510289&d=2152&size=34433236)
+**Listen:** [Direct MP3 Link](https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/41104c44-6d26-42df-abfd-20b167d9c215/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=41104c44-6d26-42df-abfd-20b167d9c215&feed=hvWWWzRv&t=podcast&e=nx-s1-6084341&p=510289&d=2149&size=34395599)
 
 ---
 
@@ -87,16 +87,6 @@ Last updated: 2026-12-21 20:37:45
 **Released:** 2026-12-16 08:00:00
 
 **Listen:** [Direct MP3 Link](https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/fefe5975-f78a-4bec-9973-d1a5a6e265f3/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=fefe5975-f78a-4bec-9973-d1a5a6e265f3&feed=hvWWWzRv&t=podcast&e=nx-s1-6080388&p=510289&d=1822&size=29165676)
-
----
-
-## This American Life
-
-### 904: There’s a Word for That
-
-**Released:** 2026-12-20 20:00:00
-
-**Listen:** [Direct MP3 Link](https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audio/s/npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/d082de6b-9a3b-4309-a6d4-08afe41a8a13/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=d082de6b-9a3b-4309-a6d4-08afe41a8a13&nocache)
 
 ---
 
@@ -134,6 +124,16 @@ Last updated: 2026-12-21 20:37:45
 
 ---
 
+## This American Life
+
+### 904: There’s a Word for That
+
+**Released:** 2026-12-20 20:00:00
+
+**Listen:** [Direct MP3 Link](https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audio/s/npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/d082de6b-9a3b-4309-a6d4-08afe41a8a13/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=d082de6b-9a3b-4309-a6d4-08afe41a8a13&nocache)
+
+---
+
 ## Hidden Brain
 
 ### No Hard Feelings
@@ -141,24 +141,6 @@ Last updated: 2026-12-21 20:37:45
 **Released:** 2026-12-21 15:00:00
 
 **Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/df179a36-a022-41e3-bf7c-b7a4efc6f51e/episodes/da1ce961-3536-41e7-80b2-5d3a5e36c89a/audio/128/default.mp3?aid=rss_feed&awCollectionId=df179a36-a022-41e3-bf7c-b7a4efc6f51e&awEpisodeId=da1ce961-3536-41e7-80b2-5d3a5e36c89a&feed=kwWc0lhf)
-
----
-
-## 99% Invisible
-
-### 100 Objects #29: Chop-O-Matic
-
-**Released:** 2026-12-18 08:00:00
-
-**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/3bb687b0-04af-4257-90f1-39eef4e631b6/episodes/0745a605-c9f7-4b52-abe1-93f4c817a8c1/audio/128/default.mp3?aid=rss_feed&awCollectionId=3bb687b0-04af-4257-90f1-39eef4e631b6&awEpisodeId=0745a605-c9f7-4b52-abe1-93f4c817a8c1&feed=BqbsxVfO)
-
----
-
-### Ferry Tales
-
-**Released:** 2026-12-15 09:00:00
-
-**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/3bb687b0-04af-4257-90f1-39eef4e631b6/episodes/3a28e81d-d494-4888-a384-5f87b4963073/audio/128/default.mp3?aid=rss_feed&awCollectionId=3bb687b0-04af-4257-90f1-39eef4e631b6&awEpisodeId=3a28e81d-d494-4888-a384-5f87b4963073&feed=BqbsxVfO)
 
 ---
 
@@ -204,13 +186,21 @@ Last updated: 2026-12-21 20:37:45
 
 ---
 
-## The Tim Ferriss Show
+## 99% Invisible
 
-### #894: The Brain Health Episode — Dr. Rhonda Patrick and Tim Compare Notes on Trying to Lower Alzheimer’s and Parkinson’s Risk with Food, Supplements, Fasting, Exercise, and Sleep 
+### 100 Objects #29: Chop-O-Matic
 
-**Released:** 2026-12-17 21:30:00
+**Released:** 2026-12-18 08:00:00
 
-**Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/6f13c153-d0bf-4820-8cdb-47db7cdb8d4b.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
+**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/3bb687b0-04af-4257-90f1-39eef4e631b6/episodes/0745a605-c9f7-4b52-abe1-93f4c817a8c1/audio/128/default.mp3?aid=rss_feed&awCollectionId=3bb687b0-04af-4257-90f1-39eef4e631b6&awEpisodeId=0745a605-c9f7-4b52-abe1-93f4c817a8c1&feed=BqbsxVfO)
+
+---
+
+### Ferry Tales
+
+**Released:** 2026-12-15 09:00:00
+
+**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/3bb687b0-04af-4257-90f1-39eef4e631b6/episodes/3a28e81d-d494-4888-a384-5f87b4963073/audio/128/default.mp3?aid=rss_feed&awCollectionId=3bb687b0-04af-4257-90f1-39eef4e631b6&awEpisodeId=3a28e81d-d494-4888-a384-5f87b4963073&feed=BqbsxVfO)
 
 ---
 
@@ -239,6 +229,58 @@ Last updated: 2026-12-21 20:37:45
 **Released:** 2026-12-17 08:10:00
 
 **Listen:** [Direct MP3 Link](https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP1643971718.mp3)
+
+---
+
+## Armchair Expert
+
+### Best of Monday 2026
+
+**Released:** 2026-12-21 08:30:00
+
+**Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/c7c2a179-815e-44fc-86e1-f1498e3a4763.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
+
+---
+
+### Holiday Spectacular Live 2026
+
+**Released:** 2026-12-18 08:30:00
+
+**Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/cbdeeed5-e038-4af3-83d0-bc4610486740.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
+
+---
+
+### Ina Garten
+
+**Released:** 2026-12-16 08:30:00
+
+**Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/10434ace-4f01-4695-b33e-b8426543abd6.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
+
+---
+
+### Mom's Car: Aaron Tyrell
+
+**Released:** 2026-12-15 08:30:00
+
+**Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/e17997eb-7a38-4cc0-84f6-a0f0f5a96e2f.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
+
+---
+
+## The Moth
+
+### Holiday Enthusiast: The Moth Podcast
+
+**Released:** 2026-12-18 08:25:00
+
+**Listen:** [Direct MP3 Link](https://pdst.fm/e/tracking.swap.fm/track/v9Uiw3bGr54f6BVZKSyc/pscrb.fm/rss/p/serve.castfire.com/audio/8208723/8208723_2026-04-13-030923.192.mp3?rssID=6066)
+
+---
+
+### To Help or Not to Help: The Moth Radio Hour
+
+**Released:** 2026-12-15 08:25:00
+
+**Listen:** [Direct MP3 Link](https://pdst.fm/e/tracking.swap.fm/track/v9Uiw3bGr54f6BVZKSyc/pscrb.fm/rss/p/serve.castfire.com/audio/8208728/8208728_2026-04-13-031228.192.mp3?rssID=6066)
 
 ---
 
@@ -278,55 +320,13 @@ Last updated: 2026-12-21 20:37:45
 
 ---
 
-## The Moth
+## The Tim Ferriss Show
 
-### Holiday Enthusiast: The Moth Podcast
+### #894: The Brain Health Episode — Dr. Rhonda Patrick and Tim Compare Notes on Trying to Lower Alzheimer’s and Parkinson’s Risk with Food, Supplements, Fasting, Exercise, and Sleep 
 
-**Released:** 2026-12-18 08:25:00
+**Released:** 2026-12-17 21:30:00
 
-**Listen:** [Direct MP3 Link](https://pdst.fm/e/tracking.swap.fm/track/v9Uiw3bGr54f6BVZKSyc/pscrb.fm/rss/p/serve.castfire.com/audio/8208723/8208723_2026-04-13-030923.192.mp3?rssID=6066)
-
----
-
-### To Help or Not to Help: The Moth Radio Hour
-
-**Released:** 2026-12-15 08:25:00
-
-**Listen:** [Direct MP3 Link](https://pdst.fm/e/tracking.swap.fm/track/v9Uiw3bGr54f6BVZKSyc/pscrb.fm/rss/p/serve.castfire.com/audio/8208728/8208728_2026-04-13-031228.192.mp3?rssID=6066)
-
----
-
-## Armchair Expert
-
-### Best of Monday 2026
-
-**Released:** 2026-12-21 08:30:00
-
-**Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/c7c2a179-815e-44fc-86e1-f1498e3a4763.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
-
----
-
-### Holiday Spectacular Live 2026
-
-**Released:** 2026-12-18 08:30:00
-
-**Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/cbdeeed5-e038-4af3-83d0-bc4610486740.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
-
----
-
-### Ina Garten
-
-**Released:** 2026-12-16 08:30:00
-
-**Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/10434ace-4f01-4695-b33e-b8426543abd6.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
-
----
-
-### Mom's Car: Aaron Tyrell
-
-**Released:** 2026-12-15 08:30:00
-
-**Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/e17997eb-7a38-4cc0-84f6-a0f0f5a96e2f.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
+**Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/6f13c153-d0bf-4820-8cdb-47db7cdb8d4b.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
 
 ---
 
