@@ -1,34 +1,6 @@
 # Recent Podcast Episodes
 
-Last updated: 2026-12-22 18:32:24
-
-## Serial
-
-### METRO - Mamdani's New York, One Year Later
-
-**Released:** 2026-12-21 09:00:00
-
-**Listen:** [Direct MP3 Link](https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/nyt.simplecastaudio.com/521189a6-a4f6-404d-85cf-455a989a10a4/episodes/627acb58-85fa-494c-bb4e-a89eb966b48c/audio/128/default.mp3?aid=rss_feed&awCollectionId=521189a6-a4f6-404d-85cf-455a989a10a4&awEpisodeId=627acb58-85fa-494c-bb4e-a89eb966b48c&feed=PpzWFGhg)
-
----
-
-## Freakonomics Radio
-
-### “The Greatest Piece of Participatory Art Ever Created” (Update)
-
-**Released:** 2026-12-18 11:00:00
-
-**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/pdst.fm/e/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/2be48404-a43c-4fa8-a32c-760a3216272e/episodes/8f5fafb8-d387-402b-8c0a-6a779588991b/audio/128/default.mp3?aid=rss_feed&awCollectionId=2be48404-a43c-4fa8-a32c-760a3216272e&awEpisodeId=8f5fafb8-d387-402b-8c0a-6a779588991b&feed=Y8lFbOT4)
-
----
-
-### Is Screen Time as Poisonous as We Think? (Update)
-
-**Released:** 2026-12-16 01:00:00
-
-**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/pdst.fm/e/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/2be48404-a43c-4fa8-a32c-760a3216272e/episodes/d1079f65-c26e-4f78-a178-a369b5e9787b/audio/128/default.mp3?aid=rss_feed&awCollectionId=2be48404-a43c-4fa8-a32c-760a3216272e&awEpisodeId=d1079f65-c26e-4f78-a178-a369b5e9787b&feed=Y8lFbOT4)
-
----
+Last updated: 2026-12-23 04:08:56
 
 ## TED Talks Daily
 
@@ -69,6 +41,36 @@ Last updated: 2026-12-22 18:32:24
 **Released:** 2026-12-18 05:00:00
 
 **Listen:** [Direct MP3 Link](https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b218d83e217532856ae66af/media.mp3)
+
+---
+
+## Serial
+
+### METRO - Mamdani's New York, One Year Later
+
+**Released:** 2026-12-21 09:00:00
+
+**Listen:** [Direct MP3 Link](https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/nyt.simplecastaudio.com/521189a6-a4f6-404d-85cf-455a989a10a4/episodes/627acb58-85fa-494c-bb4e-a89eb966b48c/audio/128/default.mp3?aid=rss_feed&awCollectionId=521189a6-a4f6-404d-85cf-455a989a10a4&awEpisodeId=627acb58-85fa-494c-bb4e-a89eb966b48c&feed=PpzWFGhg)
+
+---
+
+## Freakonomics Radio
+
+### “The Greatest Piece of Participatory Art Ever Created” (Update)
+
+**Released:** 2026-12-18 11:00:00
+
+**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/pdst.fm/e/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/2be48404-a43c-4fa8-a32c-760a3216272e/episodes/8f5fafb8-d387-402b-8c0a-6a779588991b/audio/128/default.mp3?aid=rss_feed&awCollectionId=2be48404-a43c-4fa8-a32c-760a3216272e&awEpisodeId=8f5fafb8-d387-402b-8c0a-6a779588991b&feed=Y8lFbOT4)
+
+---
+
+## This American Life
+
+### 904: There’s a Word for That
+
+**Released:** 2026-12-20 20:00:00
+
+**Listen:** [Direct MP3 Link](https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audio/s/npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/d082de6b-9a3b-4309-a6d4-08afe41a8a13/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=d082de6b-9a3b-4309-a6d4-08afe41a8a13&nocache)
 
 ---
 
@@ -121,16 +123,6 @@ Last updated: 2026-12-22 18:32:24
 **Released:** 2026-12-16 08:00:00
 
 **Listen:** [Direct MP3 Link](https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/fefe5975-f78a-4bec-9973-d1a5a6e265f3/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=fefe5975-f78a-4bec-9973-d1a5a6e265f3&feed=hvWWWzRv&t=podcast&e=nx-s1-6080388&p=510289&d=1822&size=29165676)
-
----
-
-## This American Life
-
-### 904: There’s a Word for That
-
-**Released:** 2026-12-20 20:00:00
-
-**Listen:** [Direct MP3 Link](https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audio/s/npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/d082de6b-9a3b-4309-a6d4-08afe41a8a13/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=d082de6b-9a3b-4309-a6d4-08afe41a8a13&nocache)
 
 ---
 
@@ -240,24 +232,6 @@ Last updated: 2026-12-22 18:32:24
 
 ---
 
-## The Moth
-
-### The Moth Holiday Special: Unexpected Gifts of December: The Moth Radio Hour
-
-**Released:** 2026-12-22 08:25:00
-
-**Listen:** [Direct MP3 Link](https://pdst.fm/e/tracking.swap.fm/track/v9Uiw3bGr54f6BVZKSyc/pscrb.fm/rss/p/serve.castfire.com/audio/8208727/8208727_2026-04-13-031127.192.mp3?rssID=6066)
-
----
-
-### Holiday Enthusiast: The Moth Podcast
-
-**Released:** 2026-12-18 08:25:00
-
-**Listen:** [Direct MP3 Link](https://pdst.fm/e/tracking.swap.fm/track/v9Uiw3bGr54f6BVZKSyc/pscrb.fm/rss/p/serve.castfire.com/audio/8208723/8208723_2026-04-13-030923.192.mp3?rssID=6066)
-
----
-
 ## Conan O'Brien Needs A Friend
 
 ### Jeff Garlin
@@ -325,6 +299,24 @@ Last updated: 2026-12-22 18:32:24
 **Released:** 2026-12-16 08:30:00
 
 **Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/10434ace-4f01-4695-b33e-b8426543abd6.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
+
+---
+
+## The Moth
+
+### The Moth Holiday Special: Unexpected Gifts of December: The Moth Radio Hour
+
+**Released:** 2026-12-22 08:25:00
+
+**Listen:** [Direct MP3 Link](https://pdst.fm/e/tracking.swap.fm/track/v9Uiw3bGr54f6BVZKSyc/pscrb.fm/rss/p/serve.castfire.com/audio/8208727/8208727_2026-04-13-031127.192.mp3?rssID=6066)
+
+---
+
+### Holiday Enthusiast: The Moth Podcast
+
+**Released:** 2026-12-18 08:25:00
+
+**Listen:** [Direct MP3 Link](https://pdst.fm/e/tracking.swap.fm/track/v9Uiw3bGr54f6BVZKSyc/pscrb.fm/rss/p/serve.castfire.com/audio/8208723/8208723_2026-04-13-030923.192.mp3?rssID=6066)
 
 ---
 
