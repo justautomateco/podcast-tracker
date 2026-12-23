@@ -1,5 +1,12 @@
 [
   {
+    "guid": "6b2413e91ed3387c9fe53027",
+    "episode_title": "The wildlife sanctuary you can visit from anywhere | Maya Higa (re-release)",
+    "release_date": "2026-12-23 05:00:00",
+    "mp3_url": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b2413e91ed3387c9fe53027/media.mp3",
+    "podcast_name": "TED Talks Daily"
+  },
+  {
     "guid": "6b240c98da3f9ce27dbb7206",
     "episode_title": "My $60 million science experiment | Mark Rober (re-release)",
     "release_date": "2026-12-22 16:00:00",
@@ -28,13 +35,6 @@
     "podcast_name": "TED Talks Daily"
   },
   {
-    "guid": "6b218d83e217532856ae66af",
-    "episode_title": "Why your best investment choice is to go clean | Emmanuel Lagarrigue",
-    "release_date": "2026-12-18 05:00:00",
-    "mp3_url": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b218d83e217532856ae66af/media.mp3",
-    "podcast_name": "TED Talks Daily"
-  },
-  {
     "guid": "1b1b88ee-85a8-4ecd-b595-3910f8852646",
     "episode_title": "METRO - Mamdani's New York, One Year Later",
     "release_date": "2026-12-21 09:00:00",
@@ -49,53 +49,18 @@
     "podcast_name": "Freakonomics Radio"
   },
   {
+    "guid": "46286 at https://www.thisamericanlife.org",
+    "episode_title": "Lights, Camera, Christmas!",
+    "release_date": "2026-12-23 00:00:00",
+    "mp3_url": "https://npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/f5e6a4af-5a9e-4125-a988-d85eac71c8fe/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=f5e6a4af-5a9e-4125-a988-d85eac71c8fe&nocache",
+    "podcast_name": "This American Life"
+  },
+  {
     "guid": "46276 at https://www.thisamericanlife.org",
     "episode_title": "904: There\u2019s a Word for That",
     "release_date": "2026-12-20 20:00:00",
     "mp3_url": "https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audio/s/npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/d082de6b-9a3b-4309-a6d4-08afe41a8a13/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=d082de6b-9a3b-4309-a6d4-08afe41a8a13&nocache",
     "podcast_name": "This American Life"
-  },
-  {
-    "guid": "67424ec4-fdb1-11f1-a69b-7f8895deb00e",
-    "episode_title": "#2600 - Matt McCusker",
-    "release_date": "2026-12-22 18:00:00",
-    "mp3_url": "https://traffic.megaphone.fm/GLT7726486199.mp3",
-    "podcast_name": "The Joe Rogan Experience"
-  },
-  {
-    "guid": "e6e1350e-faa6-11f1-a831-bfbcf18fe36b",
-    "episode_title": "#2599 - Lucy Biggers",
-    "release_date": "2026-12-18 18:00:00",
-    "mp3_url": "https://traffic.megaphone.fm/GLT8696999775.mp3",
-    "podcast_name": "The Joe Rogan Experience"
-  },
-  {
-    "guid": "f8324736-f9ba-11f1-906c-774e437b400e",
-    "episode_title": "#2598 - Dave Smith",
-    "release_date": "2026-12-17 18:00:00",
-    "mp3_url": "https://traffic.megaphone.fm/GLT7935167962.mp3",
-    "podcast_name": "The Joe Rogan Experience"
-  },
-  {
-    "guid": "402b3616-f8e8-11f1-ac54-f76e04a3f764",
-    "episode_title": "#2597 - Timothy Alberino",
-    "release_date": "2026-12-16 18:00:00",
-    "mp3_url": "https://traffic.megaphone.fm/GLT3401464324.mp3",
-    "podcast_name": "The Joe Rogan Experience"
-  },
-  {
-    "guid": "b7ca109a-9b2b-47ae-9a73-9b892641dd75",
-    "episode_title": "Beware: the skincare sales trap",
-    "release_date": "2026-12-19 01:30:47",
-    "mp3_url": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/41104c44-6d26-42df-abfd-20b167d9c215/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=41104c44-6d26-42df-abfd-20b167d9c215&feed=hvWWWzRv&t=podcast&e=nx-s1-6084341&p=510289&d=2149&size=34395599",
-    "podcast_name": "Planet Money"
-  },
-  {
-    "guid": "a167f2e9-a775-4190-b2c6-06fc39884eca",
-    "episode_title": "The rise of gift guides and the shop slop industrial complex",
-    "release_date": "2026-12-16 08:00:00",
-    "mp3_url": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/fefe5975-f78a-4bec-9973-d1a5a6e265f3/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=fefe5975-f78a-4bec-9973-d1a5a6e265f3&feed=hvWWWzRv&t=podcast&e=nx-s1-6080388&p=510289&d=1822&size=29165676",
-    "podcast_name": "Planet Money"
   },
   {
     "guid": "6c4403d4-7b74-40ce-acce-0ef98a09a12e",
@@ -105,18 +70,25 @@
     "podcast_name": "Hidden Brain"
   },
   {
-    "guid": "3885f80c-22bb-48e1-9ebe-fb29e2981d30",
-    "episode_title": "Mini-Stories: Volume 23",
-    "release_date": "2026-12-22 09:00:00",
-    "mp3_url": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/3bb687b0-04af-4257-90f1-39eef4e631b6/episodes/57638b26-515f-48f2-b71f-38f0c403a1fe/audio/128/default.mp3?aid=rss_feed&awCollectionId=3bb687b0-04af-4257-90f1-39eef4e631b6&awEpisodeId=57638b26-515f-48f2-b71f-38f0c403a1fe&feed=BqbsxVfO",
-    "podcast_name": "99% Invisible"
+    "guid": "06fed2ca-9c53-491e-9848-bd9b2e4f80a9",
+    "episode_title": "The Santa Suit (update)",
+    "release_date": "2026-12-23 08:00:00",
+    "mp3_url": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/664a28e8-dc81-483c-91c4-0106d718423f/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=664a28e8-dc81-483c-91c4-0106d718423f&feed=hvWWWzRv&t=podcast&e=nx-s1-6089160&p=510289&d=1151&size=18418712",
+    "podcast_name": "Planet Money"
   },
   {
-    "guid": "9dc70a57-d169-4e91-9f38-4d2feb2f8235",
-    "episode_title": "100 Objects #29: Chop-O-Matic",
-    "release_date": "2026-12-18 08:00:00",
-    "mp3_url": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/3bb687b0-04af-4257-90f1-39eef4e631b6/episodes/0745a605-c9f7-4b52-abe1-93f4c817a8c1/audio/128/default.mp3?aid=rss_feed&awCollectionId=3bb687b0-04af-4257-90f1-39eef4e631b6&awEpisodeId=0745a605-c9f7-4b52-abe1-93f4c817a8c1&feed=BqbsxVfO",
-    "podcast_name": "99% Invisible"
+    "guid": "b7ca109a-9b2b-47ae-9a73-9b892641dd75",
+    "episode_title": "Beware: the skincare sales trap",
+    "release_date": "2026-12-19 01:30:47",
+    "mp3_url": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/41104c44-6d26-42df-abfd-20b167d9c215/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=41104c44-6d26-42df-abfd-20b167d9c215&feed=hvWWWzRv&t=podcast&e=nx-s1-6084341&p=510289&d=2149&size=34395599",
+    "podcast_name": "Planet Money"
+  },
+  {
+    "guid": "d5d42189-f403-42f1-b3e6-b51301400b98",
+    "episode_title": "Short Stuff: Ode to Strawberry Shortcake",
+    "release_date": "2026-12-23 10:00:00",
+    "mp3_url": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/d5d42189-f403-42f1-b3e6-b51301400b98/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e",
+    "podcast_name": "Stuff You Should Know"
   },
   {
     "guid": "661a80f9-f1d8-47fb-b208-b52700e8c366",
@@ -147,25 +119,46 @@
     "podcast_name": "Stuff You Should Know"
   },
   {
-    "guid": "a4dce25a-3afb-41ab-a52d-b51a010abe62",
-    "episode_title": "SYSK Warm and Fuzzy Playlist: A Nostalgic Look at Crayons",
-    "release_date": "2026-12-18 10:35:00",
-    "mp3_url": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/a4dce25a-3afb-41ab-a52d-b51a010abe62/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e",
-    "podcast_name": "Stuff You Should Know"
+    "guid": "3885f80c-22bb-48e1-9ebe-fb29e2981d30",
+    "episode_title": "Mini-Stories: Volume 23",
+    "release_date": "2026-12-22 09:00:00",
+    "mp3_url": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/3bb687b0-04af-4257-90f1-39eef4e631b6/episodes/57638b26-515f-48f2-b71f-38f0c403a1fe/audio/128/default.mp3?aid=rss_feed&awCollectionId=3bb687b0-04af-4257-90f1-39eef4e631b6&awEpisodeId=57638b26-515f-48f2-b71f-38f0c403a1fe&feed=BqbsxVfO",
+    "podcast_name": "99% Invisible"
   },
   {
-    "guid": "7b6cccfd-7d5c-4bcd-8731-b522010c6d51",
-    "episode_title": "From Search Engine: My Dad thinks he\u2019s making a Bollywood movie. Is it a scam?",
-    "release_date": "2026-12-22 08:00:00",
-    "mp3_url": "https://pdrl.fm/ebe9fc/podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/tracking.swap.fm/track/SxlTEPDY7xDg35RXkASs/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/0e563f45-9d14-4ce8-8ef0-ae32006cd7e7/7b6cccfd-7d5c-4bcd-8731-b522010c6d51/audio.mp3?utm_source=Podcast&in_playlist=0d4cc74d-fff7-4b89-8818-ae32006cd7f0",
-    "podcast_name": "Revisionist History"
+    "guid": "9dc70a57-d169-4e91-9f38-4d2feb2f8235",
+    "episode_title": "100 Objects #29: Chop-O-Matic",
+    "release_date": "2026-12-18 08:00:00",
+    "mp3_url": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/3bb687b0-04af-4257-90f1-39eef4e631b6/episodes/0745a605-c9f7-4b52-abe1-93f4c817a8c1/audio/128/default.mp3?aid=rss_feed&awCollectionId=3bb687b0-04af-4257-90f1-39eef4e631b6&awEpisodeId=0745a605-c9f7-4b52-abe1-93f4c817a8c1&feed=BqbsxVfO",
+    "podcast_name": "99% Invisible"
   },
   {
-    "guid": "be902fc7-f8ad-4665-a859-b5230031f605",
-    "episode_title": "Twas the Night Before Christmas",
-    "release_date": "2026-12-17 08:00:00",
-    "mp3_url": "https://pdrl.fm/ebe9fc/podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/tracking.swap.fm/track/SxlTEPDY7xDg35RXkASs/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/0e563f45-9d14-4ce8-8ef0-ae32006cd7e7/be902fc7-f8ad-4665-a859-b5230031f605/audio.mp3?utm_source=Podcast&in_playlist=0d4cc74d-fff7-4b89-8818-ae32006cd7f0",
-    "podcast_name": "Revisionist History"
+    "guid": "516cc506-fe6b-11f1-b67e-ffb702629817",
+    "episode_title": "JRE MMA Show #191 - Protect Ya Neck",
+    "release_date": "2026-12-23 18:00:00",
+    "mp3_url": "https://traffic.megaphone.fm/GLT6683942575.mp3",
+    "podcast_name": "The Joe Rogan Experience"
+  },
+  {
+    "guid": "67424ec4-fdb1-11f1-a69b-7f8895deb00e",
+    "episode_title": "#2600 - Matt McCusker",
+    "release_date": "2026-12-22 18:00:00",
+    "mp3_url": "https://traffic.megaphone.fm/GLT7726486199.mp3",
+    "podcast_name": "The Joe Rogan Experience"
+  },
+  {
+    "guid": "e6e1350e-faa6-11f1-a831-bfbcf18fe36b",
+    "episode_title": "#2599 - Lucy Biggers",
+    "release_date": "2026-12-18 18:00:00",
+    "mp3_url": "https://traffic.megaphone.fm/GLT8696999775.mp3",
+    "podcast_name": "The Joe Rogan Experience"
+  },
+  {
+    "guid": "f8324736-f9ba-11f1-906c-774e437b400e",
+    "episode_title": "#2598 - Dave Smith",
+    "release_date": "2026-12-17 18:00:00",
+    "mp3_url": "https://traffic.megaphone.fm/GLT7935167962.mp3",
+    "podcast_name": "The Joe Rogan Experience"
   },
   {
     "guid": "4aa4e7e8-d220-11f1-b770-e71066b4a79a",
@@ -180,6 +173,27 @@
     "release_date": "2026-12-17 08:10:00",
     "mp3_url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP1643971718.mp3",
     "podcast_name": "How I Built This"
+  },
+  {
+    "guid": "gid://art19-episode-locator/V0/IKDF39Zlb0FbwfbUJz-MMN7-B7mHDqLtpyjgSEB2FyY",
+    "episode_title": "#894: The Brain Health Episode \u2014 Dr. Rhonda Patrick and Tim Compare Notes on Trying to Lower Alzheimer\u2019s and Parkinson\u2019s Risk with Food, Supplements, Fasting, Exercise, and Sleep ",
+    "release_date": "2026-12-17 21:30:00",
+    "mp3_url": "https://rss.art19.com/episodes/6f13c153-d0bf-4820-8cdb-47db7cdb8d4b.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca",
+    "podcast_name": "The Tim Ferriss Show"
+  },
+  {
+    "guid": "7b6cccfd-7d5c-4bcd-8731-b522010c6d51",
+    "episode_title": "From Search Engine: My Dad thinks he\u2019s making a Bollywood movie. Is it a scam?",
+    "release_date": "2026-12-22 08:00:00",
+    "mp3_url": "https://pdrl.fm/ebe9fc/podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/tracking.swap.fm/track/SxlTEPDY7xDg35RXkASs/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/0e563f45-9d14-4ce8-8ef0-ae32006cd7e7/7b6cccfd-7d5c-4bcd-8731-b522010c6d51/audio.mp3?utm_source=Podcast&in_playlist=0d4cc74d-fff7-4b89-8818-ae32006cd7f0",
+    "podcast_name": "Revisionist History"
+  },
+  {
+    "guid": "be902fc7-f8ad-4665-a859-b5230031f605",
+    "episode_title": "Twas the Night Before Christmas",
+    "release_date": "2026-12-17 08:00:00",
+    "mp3_url": "https://pdrl.fm/ebe9fc/podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/tracking.swap.fm/track/SxlTEPDY7xDg35RXkASs/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/0e563f45-9d14-4ce8-8ef0-ae32006cd7e7/be902fc7-f8ad-4665-a859-b5230031f605/audio.mp3?utm_source=Podcast&in_playlist=0d4cc74d-fff7-4b89-8818-ae32006cd7f0",
+    "podcast_name": "Revisionist History"
   },
   {
     "guid": "7394d9e3-b056-471e-b4eb-fcd523a01d81",
@@ -210,6 +224,27 @@
     "podcast_name": "SmartLess "
   },
   {
+    "guid": "78b8dd82-89d4-11f0-b13f-d79259fb2723",
+    "episode_title": "The Moth Holiday Special: Unexpected Gifts of December: The Moth Radio Hour",
+    "release_date": "2026-12-22 08:25:00",
+    "mp3_url": "https://pdst.fm/e/tracking.swap.fm/track/v9Uiw3bGr54f6BVZKSyc/pscrb.fm/rss/p/serve.castfire.com/audio/8208727/8208727_2026-04-13-031127.192.mp3?rssID=6066",
+    "podcast_name": "The Moth"
+  },
+  {
+    "guid": "7926b320-89d4-11f0-b13f-a3c88b6cd3d2",
+    "episode_title": "Holiday Enthusiast: The Moth Podcast",
+    "release_date": "2026-12-18 08:25:00",
+    "mp3_url": "https://pdst.fm/e/tracking.swap.fm/track/v9Uiw3bGr54f6BVZKSyc/pscrb.fm/rss/p/serve.castfire.com/audio/8208723/8208723_2026-04-13-030923.192.mp3?rssID=6066",
+    "podcast_name": "The Moth"
+  },
+  {
+    "guid": "gid://art19-episode-locator/V0/KwobV156n-1S61-WgLVPZqWNq8KKed3Jwh7N4qMDv2o",
+    "episode_title": "Best of Wednesday 2026",
+    "release_date": "2026-12-23 08:30:00",
+    "mp3_url": "https://rss.art19.com/episodes/6fa71d01-a23d-4b60-b425-4af7902f2de2.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca",
+    "podcast_name": "Armchair Expert"
+  },
+  {
     "guid": "gid://art19-episode-locator/V0/f9lNQy9YTEtUBuVWDbCmBAI78Rrc0_fE63cLY8aR6jg",
     "episode_title": "Mom's Car: Rick Glassman",
     "release_date": "2026-12-22 08:30:00",
@@ -229,33 +264,5 @@
     "release_date": "2026-12-18 08:30:00",
     "mp3_url": "https://rss.art19.com/episodes/cbdeeed5-e038-4af3-83d0-bc4610486740.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca",
     "podcast_name": "Armchair Expert"
-  },
-  {
-    "guid": "gid://art19-episode-locator/V0/eSRg3Sc_nweniyKiF3m635vMR6KCWdr-nmnuGr--BGI",
-    "episode_title": "Ina Garten",
-    "release_date": "2026-12-16 08:30:00",
-    "mp3_url": "https://rss.art19.com/episodes/10434ace-4f01-4695-b33e-b8426543abd6.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca",
-    "podcast_name": "Armchair Expert"
-  },
-  {
-    "guid": "78b8dd82-89d4-11f0-b13f-d79259fb2723",
-    "episode_title": "The Moth Holiday Special: Unexpected Gifts of December: The Moth Radio Hour",
-    "release_date": "2026-12-22 08:25:00",
-    "mp3_url": "https://pdst.fm/e/tracking.swap.fm/track/v9Uiw3bGr54f6BVZKSyc/pscrb.fm/rss/p/serve.castfire.com/audio/8208727/8208727_2026-04-13-031127.192.mp3?rssID=6066",
-    "podcast_name": "The Moth"
-  },
-  {
-    "guid": "7926b320-89d4-11f0-b13f-a3c88b6cd3d2",
-    "episode_title": "Holiday Enthusiast: The Moth Podcast",
-    "release_date": "2026-12-18 08:25:00",
-    "mp3_url": "https://pdst.fm/e/tracking.swap.fm/track/v9Uiw3bGr54f6BVZKSyc/pscrb.fm/rss/p/serve.castfire.com/audio/8208723/8208723_2026-04-13-030923.192.mp3?rssID=6066",
-    "podcast_name": "The Moth"
-  },
-  {
-    "guid": "gid://art19-episode-locator/V0/IKDF39Zlb0FbwfbUJz-MMN7-B7mHDqLtpyjgSEB2FyY",
-    "episode_title": "#894: The Brain Health Episode \u2014 Dr. Rhonda Patrick and Tim Compare Notes on Trying to Lower Alzheimer\u2019s and Parkinson\u2019s Risk with Food, Supplements, Fasting, Exercise, and Sleep ",
-    "release_date": "2026-12-17 21:30:00",
-    "mp3_url": "https://rss.art19.com/episodes/6f13c153-d0bf-4820-8cdb-47db7cdb8d4b.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca",
-    "podcast_name": "The Tim Ferriss Show"
   }
 ]
