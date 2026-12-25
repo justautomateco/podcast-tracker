@@ -1,6 +1,6 @@
 # Recent Podcast Episodes
 
-Last updated: 2026-12-24 18:05:50
+Last updated: 2026-12-25 03:57:31
 
 ## Serial
 
@@ -9,34 +9,6 @@ Last updated: 2026-12-24 18:05:50
 **Released:** 2026-12-21 09:00:00
 
 **Listen:** [Direct MP3 Link](https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/nyt.simplecastaudio.com/521189a6-a4f6-404d-85cf-455a989a10a4/episodes/627acb58-85fa-494c-bb4e-a89eb966b48c/audio/128/default.mp3?aid=rss_feed&awCollectionId=521189a6-a4f6-404d-85cf-455a989a10a4&awEpisodeId=627acb58-85fa-494c-bb4e-a89eb966b48c&feed=PpzWFGhg)
-
----
-
-## Freakonomics Radio
-
-### “The Greatest Piece of Participatory Art Ever Created” (Update)
-
-**Released:** 2026-12-18 11:00:00
-
-**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/pdst.fm/e/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/2be48404-a43c-4fa8-a32c-760a3216272e/episodes/8f5fafb8-d387-402b-8c0a-6a779588991b/audio/128/default.mp3?aid=rss_feed&awCollectionId=2be48404-a43c-4fa8-a32c-760a3216272e&awEpisodeId=8f5fafb8-d387-402b-8c0a-6a779588991b&feed=Y8lFbOT4)
-
----
-
-## This American Life
-
-### Lights, Camera, Christmas!
-
-**Released:** 2026-12-23 00:00:00
-
-**Listen:** [Direct MP3 Link](https://npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/f5e6a4af-5a9e-4125-a988-d85eac71c8fe/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=f5e6a4af-5a9e-4125-a988-d85eac71c8fe&nocache)
-
----
-
-### 904: There’s a Word for That
-
-**Released:** 2026-12-20 20:00:00
-
-**Listen:** [Direct MP3 Link](https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audio/s/npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/d082de6b-9a3b-4309-a6d4-08afe41a8a13/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=d082de6b-9a3b-4309-a6d4-08afe41a8a13&nocache)
 
 ---
 
@@ -97,6 +69,34 @@ Last updated: 2026-12-24 18:05:50
 **Released:** 2026-12-19 01:30:47
 
 **Listen:** [Direct MP3 Link](https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/41104c44-6d26-42df-abfd-20b167d9c215/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=41104c44-6d26-42df-abfd-20b167d9c215&feed=hvWWWzRv&t=podcast&e=nx-s1-6084341&p=510289&d=2149&size=34395599)
+
+---
+
+## Freakonomics Radio
+
+### “The Greatest Piece of Participatory Art Ever Created” (Update)
+
+**Released:** 2026-12-18 11:00:00
+
+**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/pdst.fm/e/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/2be48404-a43c-4fa8-a32c-760a3216272e/episodes/8f5fafb8-d387-402b-8c0a-6a779588991b/audio/128/default.mp3?aid=rss_feed&awCollectionId=2be48404-a43c-4fa8-a32c-760a3216272e&awEpisodeId=8f5fafb8-d387-402b-8c0a-6a779588991b&feed=Y8lFbOT4)
+
+---
+
+## This American Life
+
+### Lights, Camera, Christmas!
+
+**Released:** 2026-12-23 00:00:00
+
+**Listen:** [Direct MP3 Link](https://npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/f5e6a4af-5a9e-4125-a988-d85eac71c8fe/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=f5e6a4af-5a9e-4125-a988-d85eac71c8fe&nocache)
+
+---
+
+### 904: There’s a Word for That
+
+**Released:** 2026-12-20 20:00:00
+
+**Listen:** [Direct MP3 Link](https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audio/s/npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/d082de6b-9a3b-4309-a6d4-08afe41a8a13/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=d082de6b-9a3b-4309-a6d4-08afe41a8a13&nocache)
 
 ---
 
@@ -204,6 +204,16 @@ Last updated: 2026-12-24 18:05:50
 
 ---
 
+## Revisionist History
+
+### From Search Engine: My Dad thinks he’s making a Bollywood movie. Is it a scam?
+
+**Released:** 2026-12-22 08:00:00
+
+**Listen:** [Direct MP3 Link](https://pdrl.fm/ebe9fc/podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/tracking.swap.fm/track/SxlTEPDY7xDg35RXkASs/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/0e563f45-9d14-4ce8-8ef0-ae32006cd7e7/7b6cccfd-7d5c-4bcd-8731-b522010c6d51/audio.mp3?utm_source=Podcast&in_playlist=0d4cc74d-fff7-4b89-8818-ae32006cd7f0)
+
+---
+
 ## How I Built This
 
 ### Dyson: James Dyson. The Inventor Who Bet Everything on a Better Vacuum (2018)
@@ -219,54 +229,6 @@ Last updated: 2026-12-24 18:05:50
 **Released:** 2026-12-21 08:10:00
 
 **Listen:** [Direct MP3 Link](https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP4598258311.mp3)
-
----
-
-## Revisionist History
-
-### From Search Engine: My Dad thinks he’s making a Bollywood movie. Is it a scam?
-
-**Released:** 2026-12-22 08:00:00
-
-**Listen:** [Direct MP3 Link](https://pdrl.fm/ebe9fc/podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/tracking.swap.fm/track/SxlTEPDY7xDg35RXkASs/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/0e563f45-9d14-4ce8-8ef0-ae32006cd7e7/7b6cccfd-7d5c-4bcd-8731-b522010c6d51/audio.mp3?utm_source=Podcast&in_playlist=0d4cc74d-fff7-4b89-8818-ae32006cd7f0)
-
----
-
-## The Tim Ferriss Show
-
-### #894: The Brain Health Episode — Dr. Rhonda Patrick and Tim Compare Notes on Trying to Lower Alzheimer’s and Parkinson’s Risk with Food, Supplements, Fasting, Exercise, and Sleep 
-
-**Released:** 2026-12-17 21:30:00
-
-**Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/6f13c153-d0bf-4820-8cdb-47db7cdb8d4b.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
-
----
-
-## SmartLess 
-
-### "Nick Frost"
-
-**Released:** 2026-12-21 08:01:00
-
-**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/559b7461-a7b0-4341-b142-0ae492cb0a65/episodes/ad60154b-c536-4264-8671-84787d12c91c/audio/128/default.mp3?aid=rss_feed&awCollectionId=559b7461-a7b0-4341-b142-0ae492cb0a65&awEpisodeId=ad60154b-c536-4264-8671-84787d12c91c&feed=hNaFxXpO)
-
----
-
-## Conan O'Brien Needs A Friend
-
-### Fiddle Me This
-
-**Released:** 2026-12-24 05:05:00
-
-**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/pdrl.fm/f3efd0/dts.podtrac.com/redirect.mp3/arttrk.com/p/ST44R/claritaspod.com/measure/stitcher.simplecastaudio.com/c945bd13-c7f3-4f22-95b5-4bf98e12b21f/episodes/8f469ca2-bdb2-43cc-b578-5ac5b8ab968b/audio/128/default.mp3?aid=rss_feed&awCollectionId=c945bd13-c7f3-4f22-95b5-4bf98e12b21f&awEpisodeId=8f469ca2-bdb2-43cc-b578-5ac5b8ab968b&feed=dHoohVNH)
-
----
-
-### Jeff Garlin
-
-**Released:** 2026-12-21 05:05:00
-
-**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/pdrl.fm/f3efd0/dts.podtrac.com/redirect.mp3/arttrk.com/p/ST44R/claritaspod.com/measure/stitcher.simplecastaudio.com/c945bd13-c7f3-4f22-95b5-4bf98e12b21f/episodes/15c8e7f8-1fd1-4937-a20a-7844c9c92dd8/audio/128/default.mp3?aid=rss_feed&awCollectionId=c945bd13-c7f3-4f22-95b5-4bf98e12b21f&awEpisodeId=15c8e7f8-1fd1-4937-a20a-7844c9c92dd8&feed=dHoohVNH)
 
 ---
 
@@ -319,6 +281,34 @@ Last updated: 2026-12-24 18:05:50
 **Released:** 2026-12-18 08:25:00
 
 **Listen:** [Direct MP3 Link](https://pdst.fm/e/tracking.swap.fm/track/v9Uiw3bGr54f6BVZKSyc/pscrb.fm/rss/p/serve.castfire.com/audio/8208723/8208723_2026-04-13-030923.192.mp3?rssID=6066)
+
+---
+
+## Conan O'Brien Needs A Friend
+
+### Fiddle Me This
+
+**Released:** 2026-12-24 05:05:00
+
+**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/pdrl.fm/f3efd0/dts.podtrac.com/redirect.mp3/arttrk.com/p/ST44R/claritaspod.com/measure/stitcher.simplecastaudio.com/c945bd13-c7f3-4f22-95b5-4bf98e12b21f/episodes/8f469ca2-bdb2-43cc-b578-5ac5b8ab968b/audio/128/default.mp3?aid=rss_feed&awCollectionId=c945bd13-c7f3-4f22-95b5-4bf98e12b21f&awEpisodeId=8f469ca2-bdb2-43cc-b578-5ac5b8ab968b&feed=dHoohVNH)
+
+---
+
+### Jeff Garlin
+
+**Released:** 2026-12-21 05:05:00
+
+**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/pdrl.fm/f3efd0/dts.podtrac.com/redirect.mp3/arttrk.com/p/ST44R/claritaspod.com/measure/stitcher.simplecastaudio.com/c945bd13-c7f3-4f22-95b5-4bf98e12b21f/episodes/15c8e7f8-1fd1-4937-a20a-7844c9c92dd8/audio/128/default.mp3?aid=rss_feed&awCollectionId=c945bd13-c7f3-4f22-95b5-4bf98e12b21f&awEpisodeId=15c8e7f8-1fd1-4937-a20a-7844c9c92dd8&feed=dHoohVNH)
+
+---
+
+## SmartLess 
+
+### "Nick Frost"
+
+**Released:** 2026-12-21 08:01:00
+
+**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/559b7461-a7b0-4341-b142-0ae492cb0a65/episodes/ad60154b-c536-4264-8671-84787d12c91c/audio/128/default.mp3?aid=rss_feed&awCollectionId=559b7461-a7b0-4341-b142-0ae492cb0a65&awEpisodeId=ad60154b-c536-4264-8671-84787d12c91c&feed=hNaFxXpO)
 
 ---
 
