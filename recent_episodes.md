@@ -1,16 +1,6 @@
 # Recent Podcast Episodes
 
-Last updated: 2026-12-28 03:59:13
-
-## Serial
-
-### METRO - Mamdani's New York, One Year Later
-
-**Released:** 2026-12-21 09:00:00
-
-**Listen:** [Direct MP3 Link](https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/nyt.simplecastaudio.com/521189a6-a4f6-404d-85cf-455a989a10a4/episodes/627acb58-85fa-494c-bb4e-a89eb966b48c/audio/128/default.mp3?aid=rss_feed&awCollectionId=521189a6-a4f6-404d-85cf-455a989a10a4&awEpisodeId=627acb58-85fa-494c-bb4e-a89eb966b48c&feed=PpzWFGhg)
-
----
+Last updated: 2026-12-28 21:50:25
 
 ## Freakonomics Radio
 
@@ -22,25 +12,15 @@ Last updated: 2026-12-28 03:59:13
 
 ---
 
-## This American Life
-
-### 225: Home Movies
-
-**Released:** 2026-12-27 20:00:00
-
-**Listen:** [Direct MP3 Link](https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audio/s/npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/4faa0da8-0991-40ba-a1cb-e07c41faa8c4/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=4faa0da8-0991-40ba-a1cb-e07c41faa8c4&nocache)
-
----
-
-### Lights, Camera, Christmas!
-
-**Released:** 2026-12-23 00:00:00
-
-**Listen:** [Direct MP3 Link](https://npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/f5e6a4af-5a9e-4125-a988-d85eac71c8fe/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=f5e6a4af-5a9e-4125-a988-d85eac71c8fe&nocache)
-
----
-
 ## TED Talks Daily
+
+### Is AI turning us all into the same person? | Sandra Matz (re-release)
+
+**Released:** 2026-12-28 16:00:00
+
+**Listen:** [Direct MP3 Link](https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b2416b3da3f9ce27dbb720b/media.mp3)
+
+---
 
 ### Our last, best chance to cool the Earth | Bill McKibben (re-release)
 
@@ -74,11 +54,21 @@ Last updated: 2026-12-28 03:59:13
 
 ---
 
-### The wildlife sanctuary you can visit from anywhere | Maya Higa (re-release)
+## This American Life
 
-**Released:** 2026-12-23 05:00:00
+### 225: Home Movies
 
-**Listen:** [Direct MP3 Link](https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b2413e91ed3387c9fe53027/media.mp3)
+**Released:** 2026-12-27 20:00:00
+
+**Listen:** [Direct MP3 Link](https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audio/s/npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/4faa0da8-0991-40ba-a1cb-e07c41faa8c4/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=4faa0da8-0991-40ba-a1cb-e07c41faa8c4&nocache)
+
+---
+
+### Lights, Camera, Christmas!
+
+**Released:** 2026-12-23 00:00:00
+
+**Listen:** [Direct MP3 Link](https://npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/f5e6a4af-5a9e-4125-a988-d85eac71c8fe/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=f5e6a4af-5a9e-4125-a988-d85eac71c8fe&nocache)
 
 ---
 
@@ -97,16 +87,6 @@ Last updated: 2026-12-28 03:59:13
 **Released:** 2026-12-23 08:00:00
 
 **Listen:** [Direct MP3 Link](https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/664a28e8-dc81-483c-91c4-0106d718423f/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=664a28e8-dc81-483c-91c4-0106d718423f&feed=hvWWWzRv&t=podcast&e=nx-s1-6089160&p=510289&d=1151&size=18418712)
-
----
-
-## Hidden Brain
-
-### No Hard Feelings
-
-**Released:** 2026-12-21 15:00:00
-
-**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/df179a36-a022-41e3-bf7c-b7a4efc6f51e/episodes/da1ce961-3536-41e7-80b2-5d3a5e36c89a/audio/128/default.mp3?aid=rss_feed&awCollectionId=df179a36-a022-41e3-bf7c-b7a4efc6f51e&awEpisodeId=da1ce961-3536-41e7-80b2-5d3a5e36c89a&feed=kwWc0lhf)
 
 ---
 
@@ -133,16 +113,6 @@ Last updated: 2026-12-28 03:59:13
 **Released:** 2026-12-22 18:00:00
 
 **Listen:** [Direct MP3 Link](https://traffic.megaphone.fm/GLT7726486199.mp3)
-
----
-
-## 99% Invisible
-
-### Mini-Stories: Volume 23
-
-**Released:** 2026-12-22 09:00:00
-
-**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/3bb687b0-04af-4257-90f1-39eef4e631b6/episodes/57638b26-515f-48f2-b71f-38f0c403a1fe/audio/128/default.mp3?aid=rss_feed&awCollectionId=3bb687b0-04af-4257-90f1-39eef4e631b6&awEpisodeId=57638b26-515f-48f2-b71f-38f0c403a1fe&feed=BqbsxVfO)
 
 ---
 
@@ -188,6 +158,26 @@ Last updated: 2026-12-28 03:59:13
 
 ---
 
+## Hidden Brain
+
+### You 2.0: Beyond Grit
+
+**Released:** 2026-12-28 15:00:00
+
+**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/df179a36-a022-41e3-bf7c-b7a4efc6f51e/episodes/7fce1eb4-8d7a-4d3e-a29b-1de2530253e3/audio/128/default.mp3?aid=rss_feed&awCollectionId=df179a36-a022-41e3-bf7c-b7a4efc6f51e&awEpisodeId=7fce1eb4-8d7a-4d3e-a29b-1de2530253e3&feed=kwWc0lhf)
+
+---
+
+## 99% Invisible
+
+### Mini-Stories: Volume 23
+
+**Released:** 2026-12-22 09:00:00
+
+**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/3bb687b0-04af-4257-90f1-39eef4e631b6/episodes/57638b26-515f-48f2-b71f-38f0c403a1fe/audio/128/default.mp3?aid=rss_feed&awCollectionId=3bb687b0-04af-4257-90f1-39eef4e631b6&awEpisodeId=57638b26-515f-48f2-b71f-38f0c403a1fe&feed=BqbsxVfO)
+
+---
+
 ## Revisionist History
 
 ### From Search Engine: My Dad thinks he’s making a Bollywood movie. Is it a scam?
@@ -198,25 +188,15 @@ Last updated: 2026-12-28 03:59:13
 
 ---
 
-## How I Built This
-
-### Dyson: James Dyson. The Inventor Who Bet Everything on a Better Vacuum (2018)
-
-**Released:** 2026-12-24 05:00:00
-
-**Listen:** [Direct MP3 Link](https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP9151759401.mp3)
-
----
-
-### Purely Elizabeth: Elizabeth Stein. How Homemade Granola Became a $300M/Year Brand
-
-**Released:** 2026-12-21 08:10:00
-
-**Listen:** [Direct MP3 Link](https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP4598258311.mp3)
-
----
-
 ## Conan O'Brien Needs A Friend
+
+### Willem Dafoe
+
+**Released:** 2026-12-28 05:05:00
+
+**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/pdrl.fm/f3efd0/dts.podtrac.com/redirect.mp3/arttrk.com/p/ST44R/claritaspod.com/measure/stitcher.simplecastaudio.com/c945bd13-c7f3-4f22-95b5-4bf98e12b21f/episodes/1f246019-da8c-4938-b086-43b26c407dc8/audio/128/default.mp3?aid=rss_feed&awCollectionId=c945bd13-c7f3-4f22-95b5-4bf98e12b21f&awEpisodeId=1f246019-da8c-4938-b086-43b26c407dc8&feed=dHoohVNH)
+
+---
 
 ### Fiddle Me This
 
@@ -226,21 +206,21 @@ Last updated: 2026-12-28 03:59:13
 
 ---
 
-### Jeff Garlin
+## How I Built This
 
-**Released:** 2026-12-21 05:05:00
+### Ariat: Beth Cross. How the Riding Boot Reebok Passed On Launched the World's Biggest Equestrian Brand
 
-**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/pdrl.fm/f3efd0/dts.podtrac.com/redirect.mp3/arttrk.com/p/ST44R/claritaspod.com/measure/stitcher.simplecastaudio.com/c945bd13-c7f3-4f22-95b5-4bf98e12b21f/episodes/15c8e7f8-1fd1-4937-a20a-7844c9c92dd8/audio/128/default.mp3?aid=rss_feed&awCollectionId=c945bd13-c7f3-4f22-95b5-4bf98e12b21f&awEpisodeId=15c8e7f8-1fd1-4937-a20a-7844c9c92dd8&feed=dHoohVNH)
+**Released:** 2026-12-28 08:10:00
+
+**Listen:** [Direct MP3 Link](https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP2988351632.mp3)
 
 ---
 
-## SmartLess 
+### Dyson: James Dyson. The Inventor Who Bet Everything on a Better Vacuum (2018)
 
-### "Nick Frost"
+**Released:** 2026-12-24 05:00:00
 
-**Released:** 2026-12-21 08:01:00
-
-**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/559b7461-a7b0-4341-b142-0ae492cb0a65/episodes/ad60154b-c536-4264-8671-84787d12c91c/audio/128/default.mp3?aid=rss_feed&awCollectionId=559b7461-a7b0-4341-b142-0ae492cb0a65&awEpisodeId=ad60154b-c536-4264-8671-84787d12c91c&feed=hNaFxXpO)
+**Listen:** [Direct MP3 Link](https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP9151759401.mp3)
 
 ---
 
@@ -263,6 +243,14 @@ Last updated: 2026-12-28 03:59:13
 ---
 
 ## Armchair Expert
+
+### Rerelease: Marcello Hernández
+
+**Released:** 2026-12-28 08:30:00
+
+**Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/9fe9d63d-5023-4123-855b-b486f75c729c.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
+
+---
 
 ### Best of Friday 2026
 
@@ -288,11 +276,13 @@ Last updated: 2026-12-28 03:59:13
 
 ---
 
-### Best of Monday 2026
+## SmartLess 
 
-**Released:** 2026-12-21 08:30:00
+### "Martin McDonagh"
 
-**Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/c7c2a179-815e-44fc-86e1-f1498e3a4763.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
+**Released:** 2026-12-28 08:01:00
+
+**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/559b7461-a7b0-4341-b142-0ae492cb0a65/episodes/885cebf4-b906-453b-993a-22b6f0fc3367/audio/128/default.mp3?aid=rss_feed&awCollectionId=559b7461-a7b0-4341-b142-0ae492cb0a65&awEpisodeId=885cebf4-b906-453b-993a-22b6f0fc3367&feed=hNaFxXpO)
 
 ---
 

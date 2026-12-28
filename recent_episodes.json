@@ -1,12 +1,5 @@
 [
   {
-    "guid": "1b1b88ee-85a8-4ecd-b595-3910f8852646",
-    "episode_title": "METRO - Mamdani's New York, One Year Later",
-    "release_date": "2026-12-21 09:00:00",
-    "mp3_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/nyt.simplecastaudio.com/521189a6-a4f6-404d-85cf-455a989a10a4/episodes/627acb58-85fa-494c-bb4e-a89eb966b48c/audio/128/default.mp3?aid=rss_feed&awCollectionId=521189a6-a4f6-404d-85cf-455a989a10a4&awEpisodeId=627acb58-85fa-494c-bb4e-a89eb966b48c&feed=PpzWFGhg",
-    "podcast_name": "Serial"
-  },
-  {
     "guid": "1d858613-654f-4934-8824-79abd13e511b",
     "episode_title": "How Handel Got His Mojo Back (Update)",
     "release_date": "2026-12-25 11:00:00",
@@ -14,18 +7,11 @@
     "podcast_name": "Freakonomics Radio"
   },
   {
-    "guid": "37448 at https://www.thisamericanlife.org",
-    "episode_title": "225: Home Movies",
-    "release_date": "2026-12-27 20:00:00",
-    "mp3_url": "https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audio/s/npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/4faa0da8-0991-40ba-a1cb-e07c41faa8c4/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=4faa0da8-0991-40ba-a1cb-e07c41faa8c4&nocache",
-    "podcast_name": "This American Life"
-  },
-  {
-    "guid": "46286 at https://www.thisamericanlife.org",
-    "episode_title": "Lights, Camera, Christmas!",
-    "release_date": "2026-12-23 00:00:00",
-    "mp3_url": "https://npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/f5e6a4af-5a9e-4125-a988-d85eac71c8fe/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=f5e6a4af-5a9e-4125-a988-d85eac71c8fe&nocache",
-    "podcast_name": "This American Life"
+    "guid": "6b2416b3da3f9ce27dbb720b",
+    "episode_title": "Is AI turning us all into the same person? | Sandra Matz (re-release)",
+    "release_date": "2026-12-28 16:00:00",
+    "mp3_url": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b2416b3da3f9ce27dbb720b/media.mp3",
+    "podcast_name": "TED Talks Daily"
   },
   {
     "guid": "6b241660da3f9ce27dbb720a",
@@ -56,11 +42,18 @@
     "podcast_name": "TED Talks Daily"
   },
   {
-    "guid": "6b2413e91ed3387c9fe53027",
-    "episode_title": "The wildlife sanctuary you can visit from anywhere | Maya Higa (re-release)",
-    "release_date": "2026-12-23 05:00:00",
-    "mp3_url": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b2413e91ed3387c9fe53027/media.mp3",
-    "podcast_name": "TED Talks Daily"
+    "guid": "37448 at https://www.thisamericanlife.org",
+    "episode_title": "225: Home Movies",
+    "release_date": "2026-12-27 20:00:00",
+    "mp3_url": "https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audio/s/npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/4faa0da8-0991-40ba-a1cb-e07c41faa8c4/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=4faa0da8-0991-40ba-a1cb-e07c41faa8c4&nocache",
+    "podcast_name": "This American Life"
+  },
+  {
+    "guid": "46286 at https://www.thisamericanlife.org",
+    "episode_title": "Lights, Camera, Christmas!",
+    "release_date": "2026-12-23 00:00:00",
+    "mp3_url": "https://npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/f5e6a4af-5a9e-4125-a988-d85eac71c8fe/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=f5e6a4af-5a9e-4125-a988-d85eac71c8fe&nocache",
+    "podcast_name": "This American Life"
   },
   {
     "guid": "e3c07369-a98a-4c90-a9fe-5cbfb4be51de",
@@ -75,13 +68,6 @@
     "release_date": "2026-12-23 08:00:00",
     "mp3_url": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/664a28e8-dc81-483c-91c4-0106d718423f/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=664a28e8-dc81-483c-91c4-0106d718423f&feed=hvWWWzRv&t=podcast&e=nx-s1-6089160&p=510289&d=1151&size=18418712",
     "podcast_name": "Planet Money"
-  },
-  {
-    "guid": "6c4403d4-7b74-40ce-acce-0ef98a09a12e",
-    "episode_title": "No Hard Feelings",
-    "release_date": "2026-12-21 15:00:00",
-    "mp3_url": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/df179a36-a022-41e3-bf7c-b7a4efc6f51e/episodes/da1ce961-3536-41e7-80b2-5d3a5e36c89a/audio/128/default.mp3?aid=rss_feed&awCollectionId=df179a36-a022-41e3-bf7c-b7a4efc6f51e&awEpisodeId=da1ce961-3536-41e7-80b2-5d3a5e36c89a&feed=kwWc0lhf",
-    "podcast_name": "Hidden Brain"
   },
   {
     "guid": "bf079cc0-ff3e-11f1-a811-0f3b61a92ee0",
@@ -103,13 +89,6 @@
     "release_date": "2026-12-22 18:00:00",
     "mp3_url": "https://traffic.megaphone.fm/GLT7726486199.mp3",
     "podcast_name": "The Joe Rogan Experience"
-  },
-  {
-    "guid": "3885f80c-22bb-48e1-9ebe-fb29e2981d30",
-    "episode_title": "Mini-Stories: Volume 23",
-    "release_date": "2026-12-22 09:00:00",
-    "mp3_url": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/3bb687b0-04af-4257-90f1-39eef4e631b6/episodes/57638b26-515f-48f2-b71f-38f0c403a1fe/audio/128/default.mp3?aid=rss_feed&awCollectionId=3bb687b0-04af-4257-90f1-39eef4e631b6&awEpisodeId=57638b26-515f-48f2-b71f-38f0c403a1fe&feed=BqbsxVfO",
-    "podcast_name": "99% Invisible"
   },
   {
     "guid": "ee1666c5-85e6-4b44-8e77-b5140158aa74",
@@ -147,6 +126,20 @@
     "podcast_name": "Stuff You Should Know"
   },
   {
+    "guid": "338a7555-1ab4-4b41-93d4-59452104ae26",
+    "episode_title": "You 2.0: Beyond Grit",
+    "release_date": "2026-12-28 15:00:00",
+    "mp3_url": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/df179a36-a022-41e3-bf7c-b7a4efc6f51e/episodes/7fce1eb4-8d7a-4d3e-a29b-1de2530253e3/audio/128/default.mp3?aid=rss_feed&awCollectionId=df179a36-a022-41e3-bf7c-b7a4efc6f51e&awEpisodeId=7fce1eb4-8d7a-4d3e-a29b-1de2530253e3&feed=kwWc0lhf",
+    "podcast_name": "Hidden Brain"
+  },
+  {
+    "guid": "3885f80c-22bb-48e1-9ebe-fb29e2981d30",
+    "episode_title": "Mini-Stories: Volume 23",
+    "release_date": "2026-12-22 09:00:00",
+    "mp3_url": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/3bb687b0-04af-4257-90f1-39eef4e631b6/episodes/57638b26-515f-48f2-b71f-38f0c403a1fe/audio/128/default.mp3?aid=rss_feed&awCollectionId=3bb687b0-04af-4257-90f1-39eef4e631b6&awEpisodeId=57638b26-515f-48f2-b71f-38f0c403a1fe&feed=BqbsxVfO",
+    "podcast_name": "99% Invisible"
+  },
+  {
     "guid": "7b6cccfd-7d5c-4bcd-8731-b522010c6d51",
     "episode_title": "From Search Engine: My Dad thinks he\u2019s making a Bollywood movie. Is it a scam?",
     "release_date": "2026-12-22 08:00:00",
@@ -154,18 +147,11 @@
     "podcast_name": "Revisionist History"
   },
   {
-    "guid": "4ac2094a-d220-11f1-b770-8be3ebb26713",
-    "episode_title": "Dyson: James Dyson. The Inventor Who Bet Everything on a Better Vacuum (2018)",
-    "release_date": "2026-12-24 05:00:00",
-    "mp3_url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP9151759401.mp3",
-    "podcast_name": "How I Built This"
-  },
-  {
-    "guid": "4aa4e7e8-d220-11f1-b770-e71066b4a79a",
-    "episode_title": "Purely Elizabeth: Elizabeth Stein. How Homemade Granola Became a $300M/Year Brand",
-    "release_date": "2026-12-21 08:10:00",
-    "mp3_url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP4598258311.mp3",
-    "podcast_name": "How I Built This"
+    "guid": "0e78a2e5-3ba2-486d-8b80-3cfc471aea4e",
+    "episode_title": "Willem Dafoe",
+    "release_date": "2026-12-28 05:05:00",
+    "mp3_url": "https://mgln.ai/e/2/pdrl.fm/f3efd0/dts.podtrac.com/redirect.mp3/arttrk.com/p/ST44R/claritaspod.com/measure/stitcher.simplecastaudio.com/c945bd13-c7f3-4f22-95b5-4bf98e12b21f/episodes/1f246019-da8c-4938-b086-43b26c407dc8/audio/128/default.mp3?aid=rss_feed&awCollectionId=c945bd13-c7f3-4f22-95b5-4bf98e12b21f&awEpisodeId=1f246019-da8c-4938-b086-43b26c407dc8&feed=dHoohVNH",
+    "podcast_name": "Conan O'Brien Needs A Friend"
   },
   {
     "guid": "c84ca490-e166-4d8f-b2b5-39084b1cac6e",
@@ -175,18 +161,18 @@
     "podcast_name": "Conan O'Brien Needs A Friend"
   },
   {
-    "guid": "7394d9e3-b056-471e-b4eb-fcd523a01d81",
-    "episode_title": "Jeff Garlin",
-    "release_date": "2026-12-21 05:05:00",
-    "mp3_url": "https://mgln.ai/e/2/pdrl.fm/f3efd0/dts.podtrac.com/redirect.mp3/arttrk.com/p/ST44R/claritaspod.com/measure/stitcher.simplecastaudio.com/c945bd13-c7f3-4f22-95b5-4bf98e12b21f/episodes/15c8e7f8-1fd1-4937-a20a-7844c9c92dd8/audio/128/default.mp3?aid=rss_feed&awCollectionId=c945bd13-c7f3-4f22-95b5-4bf98e12b21f&awEpisodeId=15c8e7f8-1fd1-4937-a20a-7844c9c92dd8&feed=dHoohVNH",
-    "podcast_name": "Conan O'Brien Needs A Friend"
+    "guid": "4ae33778-d220-11f1-b770-277bce7911e9",
+    "episode_title": "Ariat: Beth Cross. How the Riding Boot Reebok Passed On Launched the World's Biggest Equestrian Brand",
+    "release_date": "2026-12-28 08:10:00",
+    "mp3_url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP2988351632.mp3",
+    "podcast_name": "How I Built This"
   },
   {
-    "guid": "b944b318-e7a4-442d-8f23-0ccf88f442ef",
-    "episode_title": "\"Nick Frost\"",
-    "release_date": "2026-12-21 08:01:00",
-    "mp3_url": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/559b7461-a7b0-4341-b142-0ae492cb0a65/episodes/ad60154b-c536-4264-8671-84787d12c91c/audio/128/default.mp3?aid=rss_feed&awCollectionId=559b7461-a7b0-4341-b142-0ae492cb0a65&awEpisodeId=ad60154b-c536-4264-8671-84787d12c91c&feed=hNaFxXpO",
-    "podcast_name": "SmartLess "
+    "guid": "4ac2094a-d220-11f1-b770-8be3ebb26713",
+    "episode_title": "Dyson: James Dyson. The Inventor Who Bet Everything on a Better Vacuum (2018)",
+    "release_date": "2026-12-24 05:00:00",
+    "mp3_url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP9151759401.mp3",
+    "podcast_name": "How I Built This"
   },
   {
     "guid": "7901d9e2-89d4-11f0-b13f-e734fea82f27",
@@ -201,6 +187,13 @@
     "release_date": "2026-12-22 08:25:00",
     "mp3_url": "https://pdst.fm/e/tracking.swap.fm/track/v9Uiw3bGr54f6BVZKSyc/pscrb.fm/rss/p/serve.castfire.com/audio/8208727/8208727_2026-04-13-031127.192.mp3?rssID=6066",
     "podcast_name": "The Moth"
+  },
+  {
+    "guid": "gid://art19-episode-locator/V0/M-xo4ddVg-lTB4ysCJFvOAxMAGwhtjTrRnqw3vm32vc",
+    "episode_title": "Rerelease: Marcello Herna\u0301ndez",
+    "release_date": "2026-12-28 08:30:00",
+    "mp3_url": "https://rss.art19.com/episodes/9fe9d63d-5023-4123-855b-b486f75c729c.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca",
+    "podcast_name": "Armchair Expert"
   },
   {
     "guid": "gid://art19-episode-locator/V0/YcczogyUxxFxzDxogt7Hw-XjDGXda4snXQm8Kspz81E",
@@ -224,10 +217,10 @@
     "podcast_name": "Armchair Expert"
   },
   {
-    "guid": "gid://art19-episode-locator/V0/9cMN3ZCD6knwzXOksD-Aj__PlUw1tnzN3-B5Qu11F24",
-    "episode_title": "Best of Monday 2026",
-    "release_date": "2026-12-21 08:30:00",
-    "mp3_url": "https://rss.art19.com/episodes/c7c2a179-815e-44fc-86e1-f1498e3a4763.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca",
-    "podcast_name": "Armchair Expert"
+    "guid": "96d2fbfe-7f98-4c0b-98d0-ebfb825189da",
+    "episode_title": "\"Martin McDonagh\"",
+    "release_date": "2026-12-28 08:01:00",
+    "mp3_url": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/559b7461-a7b0-4341-b142-0ae492cb0a65/episodes/885cebf4-b906-453b-993a-22b6f0fc3367/audio/128/default.mp3?aid=rss_feed&awCollectionId=559b7461-a7b0-4341-b142-0ae492cb0a65&awEpisodeId=885cebf4-b906-453b-993a-22b6f0fc3367&feed=hNaFxXpO",
+    "podcast_name": "SmartLess "
   }
 ]
