@@ -14,6 +14,13 @@
     "podcast_name": "Freakonomics Radio"
   },
   {
+    "guid": "6b241d524a4890356c910f50",
+    "episode_title": "Can you picture things in your mind? I can't | Alex Rosenthal (re-release)",
+    "release_date": "2026-12-30 16:00:00",
+    "mp3_url": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b241d524a4890356c910f50/media.mp3",
+    "podcast_name": "TED Talks Daily"
+  },
+  {
     "guid": "6b241bb0da3f9ce27dbb720c",
     "episode_title": "The rising cost of dissent in America | Miles Taylor (re-release)",
     "release_date": "2026-12-29 16:00:00",
@@ -42,11 +49,11 @@
     "podcast_name": "TED Talks Daily"
   },
   {
-    "guid": "6b2414e4da3f9ce27dbb7208",
-    "episode_title": "You know this song (but the orchestra doesn't) | Jacob Collier and VSO School of Music Orchestra",
-    "release_date": "2026-12-25 16:00:00",
-    "mp3_url": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b2414e4da3f9ce27dbb7208/media.mp3",
-    "podcast_name": "TED Talks Daily"
+    "guid": "0ea9cc4c-b99a-479d-9f54-31b161890625",
+    "episode_title": "The Rest of the Story, 2026",
+    "release_date": "2026-12-30 08:01:00",
+    "mp3_url": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/9b152b4e-99d9-46ef-8c84-dd8b86d30917/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=9b152b4e-99d9-46ef-8c84-dd8b86d30917&feed=hvWWWzRv&t=podcast&e=nx-s1-6095514&p=510289&d=2047&size=32757618",
+    "podcast_name": "Planet Money"
   },
   {
     "guid": "e3c07369-a98a-4c90-a9fe-5cbfb4be51de",
@@ -56,18 +63,11 @@
     "podcast_name": "Planet Money"
   },
   {
-    "guid": "06fed2ca-9c53-491e-9848-bd9b2e4f80a9",
-    "episode_title": "The Santa Suit (update)",
-    "release_date": "2026-12-23 08:00:00",
-    "mp3_url": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/664a28e8-dc81-483c-91c4-0106d718423f/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=664a28e8-dc81-483c-91c4-0106d718423f&feed=hvWWWzRv&t=podcast&e=nx-s1-6089160&p=510289&d=1151&size=18418712",
-    "podcast_name": "Planet Money"
-  },
-  {
-    "guid": "37448 at https://www.thisamericanlife.org",
-    "episode_title": "225: Home Movies",
-    "release_date": "2026-12-27 20:00:00",
-    "mp3_url": "https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audio/s/npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/4faa0da8-0991-40ba-a1cb-e07c41faa8c4/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=4faa0da8-0991-40ba-a1cb-e07c41faa8c4&nocache",
-    "podcast_name": "This American Life"
+    "guid": "13e59eb2-03ff-11f2-af3b-df76ef63a066",
+    "episode_title": "JRE MMA Show #192 - John Danaher & Gordon Ryan",
+    "release_date": "2026-12-30 18:00:00",
+    "mp3_url": "https://traffic.megaphone.fm/GLT1891185557.mp3",
+    "podcast_name": "The Joe Rogan Experience"
   },
   {
     "guid": "cb9c837a-0320-11f2-ad3c-075590be1dc5",
@@ -84,13 +84,6 @@
     "podcast_name": "The Joe Rogan Experience"
   },
   {
-    "guid": "516cc506-fe6b-11f1-b67e-ffb702629817",
-    "episode_title": "JRE MMA Show #191 - Protect Ya Neck",
-    "release_date": "2026-12-23 18:00:00",
-    "mp3_url": "https://traffic.megaphone.fm/GLT6683942575.mp3",
-    "podcast_name": "The Joe Rogan Experience"
-  },
-  {
     "guid": "338a7555-1ab4-4b41-93d4-59452104ae26",
     "episode_title": "You 2.0: Beyond Grit",
     "release_date": "2026-12-28 15:00:00",
@@ -103,41 +96,6 @@
     "release_date": "2026-12-29 09:00:00",
     "mp3_url": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/3bb687b0-04af-4257-90f1-39eef4e631b6/episodes/e884f63e-1b91-4175-b369-c9143e961f98/audio/128/default.mp3?aid=rss_feed&awCollectionId=3bb687b0-04af-4257-90f1-39eef4e631b6&awEpisodeId=e884f63e-1b91-4175-b369-c9143e961f98&feed=BqbsxVfO",
     "podcast_name": "99% Invisible"
-  },
-  {
-    "guid": "ce344d4e-5833-4ce4-8de3-b5210133792a",
-    "episode_title": "How Ideas Spread ",
-    "release_date": "2026-12-29 10:00:00",
-    "mp3_url": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/ce344d4e-5833-4ce4-8de3-b5210133792a/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e",
-    "podcast_name": "Stuff You Should Know"
-  },
-  {
-    "guid": "ee1666c5-85e6-4b44-8e77-b5140158aa74",
-    "episode_title": "Selects: How the Titanic Worked: Part Two",
-    "release_date": "2026-12-26 10:05:00",
-    "mp3_url": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/ee1666c5-85e6-4b44-8e77-b5140158aa74/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e",
-    "podcast_name": "Stuff You Should Know"
-  },
-  {
-    "guid": "1090bf52-0a9a-4290-b645-b514014ed862",
-    "episode_title": "Selects: How the Titanic Worked: Part One",
-    "release_date": "2026-12-26 10:00:00",
-    "mp3_url": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/1090bf52-0a9a-4290-b645-b514014ed862/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e",
-    "podcast_name": "Stuff You Should Know"
-  },
-  {
-    "guid": "26df8c48-ac0e-495e-9ff9-b52a00360a47",
-    "episode_title": "SYSK\u2019s 2026 Holiday and Christmas Cheerfest Extravaganza! ",
-    "release_date": "2026-12-24 10:00:00",
-    "mp3_url": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/26df8c48-ac0e-495e-9ff9-b52a00360a47/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e",
-    "podcast_name": "Stuff You Should Know"
-  },
-  {
-    "guid": "d5d42189-f403-42f1-b3e6-b51301400b98",
-    "episode_title": "Short Stuff: Ode to Strawberry Shortcake",
-    "release_date": "2026-12-23 10:00:00",
-    "mp3_url": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/d5d42189-f403-42f1-b3e6-b51301400b98/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e",
-    "podcast_name": "Stuff You Should Know"
   },
   {
     "guid": "4ae33778-d220-11f1-b770-277bce7911e9",
@@ -189,6 +147,13 @@
     "podcast_name": "SmartLess "
   },
   {
+    "guid": "gid://art19-episode-locator/V0/1Uk4m4p9iHK8ElOnvl7ov4Iixq5UqX3aAMcdCEwz20I",
+    "episode_title": "Rerelease: Elizabeth Smart ",
+    "release_date": "2026-12-30 08:30:00",
+    "mp3_url": "https://rss.art19.com/episodes/b915c046-6868-41ce-b19d-fb5ff72c8a32.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca",
+    "podcast_name": "Armchair Expert"
+  },
+  {
     "guid": "gid://art19-episode-locator/V0/M-xo4ddVg-lTB4ysCJFvOAxMAGwhtjTrRnqw3vm32vc",
     "episode_title": "Rerelease: Marcello Herna\u0301ndez",
     "release_date": "2026-12-28 08:30:00",
@@ -203,10 +168,38 @@
     "podcast_name": "Armchair Expert"
   },
   {
-    "guid": "gid://art19-episode-locator/V0/KwobV156n-1S61-WgLVPZqWNq8KKed3Jwh7N4qMDv2o",
-    "episode_title": "Best of Wednesday 2026",
-    "release_date": "2026-12-23 08:30:00",
-    "mp3_url": "https://rss.art19.com/episodes/6fa71d01-a23d-4b60-b425-4af7902f2de2.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca",
-    "podcast_name": "Armchair Expert"
+    "guid": "bce45a8e-75aa-49f2-8405-b51301428518",
+    "episode_title": "Short Stuff: Phantom Time Hypothesis",
+    "release_date": "2026-12-30 10:00:00",
+    "mp3_url": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/bce45a8e-75aa-49f2-8405-b51301428518/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e",
+    "podcast_name": "Stuff You Should Know"
+  },
+  {
+    "guid": "ce344d4e-5833-4ce4-8de3-b5210133792a",
+    "episode_title": "How Ideas Spread ",
+    "release_date": "2026-12-29 10:00:00",
+    "mp3_url": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/ce344d4e-5833-4ce4-8de3-b5210133792a/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e",
+    "podcast_name": "Stuff You Should Know"
+  },
+  {
+    "guid": "ee1666c5-85e6-4b44-8e77-b5140158aa74",
+    "episode_title": "Selects: How the Titanic Worked: Part Two",
+    "release_date": "2026-12-26 10:05:00",
+    "mp3_url": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/ee1666c5-85e6-4b44-8e77-b5140158aa74/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e",
+    "podcast_name": "Stuff You Should Know"
+  },
+  {
+    "guid": "1090bf52-0a9a-4290-b645-b514014ed862",
+    "episode_title": "Selects: How the Titanic Worked: Part One",
+    "release_date": "2026-12-26 10:00:00",
+    "mp3_url": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/1090bf52-0a9a-4290-b645-b514014ed862/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e",
+    "podcast_name": "Stuff You Should Know"
+  },
+  {
+    "guid": "26df8c48-ac0e-495e-9ff9-b52a00360a47",
+    "episode_title": "SYSK\u2019s 2026 Holiday and Christmas Cheerfest Extravaganza! ",
+    "release_date": "2026-12-24 10:00:00",
+    "mp3_url": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/26df8c48-ac0e-495e-9ff9-b52a00360a47/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e",
+    "podcast_name": "Stuff You Should Know"
   }
 ]

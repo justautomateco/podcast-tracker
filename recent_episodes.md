@@ -1,6 +1,6 @@
 # Recent Podcast Episodes
 
-Last updated: 2026-12-30 04:17:29
+Last updated: 2026-12-30 18:53:28
 
 ## Freakonomics Radio
 
@@ -21,6 +21,14 @@ Last updated: 2026-12-30 04:17:29
 ---
 
 ## TED Talks Daily
+
+### Can you picture things in your mind? I can't | Alex Rosenthal (re-release)
+
+**Released:** 2026-12-30 16:00:00
+
+**Listen:** [Direct MP3 Link](https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b241d524a4890356c910f50/media.mp3)
+
+---
 
 ### The rising cost of dissent in America | Miles Taylor (re-release)
 
@@ -54,15 +62,15 @@ Last updated: 2026-12-30 04:17:29
 
 ---
 
-### You know this song (but the orchestra doesn't) | Jacob Collier and VSO School of Music Orchestra
+## Planet Money
 
-**Released:** 2026-12-25 16:00:00
+### The Rest of the Story, 2026
 
-**Listen:** [Direct MP3 Link](https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b2414e4da3f9ce27dbb7208/media.mp3)
+**Released:** 2026-12-30 08:01:00
+
+**Listen:** [Direct MP3 Link](https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/9b152b4e-99d9-46ef-8c84-dd8b86d30917/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=9b152b4e-99d9-46ef-8c84-dd8b86d30917&feed=hvWWWzRv&t=podcast&e=nx-s1-6095514&p=510289&d=2047&size=32757618)
 
 ---
-
-## Planet Money
 
 ### The most economic holiday movie (Classic)
 
@@ -72,25 +80,15 @@ Last updated: 2026-12-30 04:17:29
 
 ---
 
-### The Santa Suit (update)
-
-**Released:** 2026-12-23 08:00:00
-
-**Listen:** [Direct MP3 Link](https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/664a28e8-dc81-483c-91c4-0106d718423f/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=664a28e8-dc81-483c-91c4-0106d718423f&feed=hvWWWzRv&t=podcast&e=nx-s1-6089160&p=510289&d=1151&size=18418712)
-
----
-
-## This American Life
-
-### 225: Home Movies
-
-**Released:** 2026-12-27 20:00:00
-
-**Listen:** [Direct MP3 Link](https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audio/s/npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/4faa0da8-0991-40ba-a1cb-e07c41faa8c4/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=4faa0da8-0991-40ba-a1cb-e07c41faa8c4&nocache)
-
----
-
 ## The Joe Rogan Experience
+
+### JRE MMA Show #192 - John Danaher & Gordon Ryan
+
+**Released:** 2026-12-30 18:00:00
+
+**Listen:** [Direct MP3 Link](https://traffic.megaphone.fm/GLT1891185557.mp3)
+
+---
 
 ### #2602 - Brian Cory Dobbs
 
@@ -105,14 +103,6 @@ Last updated: 2026-12-30 04:17:29
 **Released:** 2026-12-24 18:00:00
 
 **Listen:** [Direct MP3 Link](https://traffic.megaphone.fm/GLT8727673595.mp3)
-
----
-
-### JRE MMA Show #191 - Protect Ya Neck
-
-**Released:** 2026-12-23 18:00:00
-
-**Listen:** [Direct MP3 Link](https://traffic.megaphone.fm/GLT6683942575.mp3)
 
 ---
 
@@ -133,48 +123,6 @@ Last updated: 2026-12-30 04:17:29
 **Released:** 2026-12-29 09:00:00
 
 **Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/3bb687b0-04af-4257-90f1-39eef4e631b6/episodes/e884f63e-1b91-4175-b369-c9143e961f98/audio/128/default.mp3?aid=rss_feed&awCollectionId=3bb687b0-04af-4257-90f1-39eef4e631b6&awEpisodeId=e884f63e-1b91-4175-b369-c9143e961f98&feed=BqbsxVfO)
-
----
-
-## Stuff You Should Know
-
-### How Ideas Spread 
-
-**Released:** 2026-12-29 10:00:00
-
-**Listen:** [Direct MP3 Link](https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/ce344d4e-5833-4ce4-8de3-b5210133792a/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e)
-
----
-
-### Selects: How the Titanic Worked: Part Two
-
-**Released:** 2026-12-26 10:05:00
-
-**Listen:** [Direct MP3 Link](https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/ee1666c5-85e6-4b44-8e77-b5140158aa74/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e)
-
----
-
-### Selects: How the Titanic Worked: Part One
-
-**Released:** 2026-12-26 10:00:00
-
-**Listen:** [Direct MP3 Link](https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/1090bf52-0a9a-4290-b645-b514014ed862/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e)
-
----
-
-### SYSK’s 2026 Holiday and Christmas Cheerfest Extravaganza! 
-
-**Released:** 2026-12-24 10:00:00
-
-**Listen:** [Direct MP3 Link](https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/26df8c48-ac0e-495e-9ff9-b52a00360a47/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e)
-
----
-
-### Short Stuff: Ode to Strawberry Shortcake
-
-**Released:** 2026-12-23 10:00:00
-
-**Listen:** [Direct MP3 Link](https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/d5d42189-f403-42f1-b3e6-b51301400b98/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e)
 
 ---
 
@@ -244,6 +192,14 @@ Last updated: 2026-12-30 04:17:29
 
 ## Armchair Expert
 
+### Rerelease: Elizabeth Smart 
+
+**Released:** 2026-12-30 08:30:00
+
+**Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/b915c046-6868-41ce-b19d-fb5ff72c8a32.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
+
+---
+
 ### Rerelease: Marcello Hernández
 
 **Released:** 2026-12-28 08:30:00
@@ -260,11 +216,45 @@ Last updated: 2026-12-30 04:17:29
 
 ---
 
-### Best of Wednesday 2026
+## Stuff You Should Know
 
-**Released:** 2026-12-23 08:30:00
+### Short Stuff: Phantom Time Hypothesis
 
-**Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/6fa71d01-a23d-4b60-b425-4af7902f2de2.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
+**Released:** 2026-12-30 10:00:00
+
+**Listen:** [Direct MP3 Link](https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/bce45a8e-75aa-49f2-8405-b51301428518/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e)
+
+---
+
+### How Ideas Spread 
+
+**Released:** 2026-12-29 10:00:00
+
+**Listen:** [Direct MP3 Link](https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/ce344d4e-5833-4ce4-8de3-b5210133792a/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e)
+
+---
+
+### Selects: How the Titanic Worked: Part Two
+
+**Released:** 2026-12-26 10:05:00
+
+**Listen:** [Direct MP3 Link](https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/ee1666c5-85e6-4b44-8e77-b5140158aa74/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e)
+
+---
+
+### Selects: How the Titanic Worked: Part One
+
+**Released:** 2026-12-26 10:00:00
+
+**Listen:** [Direct MP3 Link](https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/1090bf52-0a9a-4290-b645-b514014ed862/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e)
+
+---
+
+### SYSK’s 2026 Holiday and Christmas Cheerfest Extravaganza! 
+
+**Released:** 2026-12-24 10:00:00
+
+**Listen:** [Direct MP3 Link](https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/26df8c48-ac0e-495e-9ff9-b52a00360a47/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e)
 
 ---
 
