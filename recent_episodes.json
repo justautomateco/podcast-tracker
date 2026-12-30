@@ -1,5 +1,12 @@
 [
   {
+    "guid": "a0675da4-248d-45e2-bf2d-34247c15c0d8",
+    "episode_title": "\u201cWe\u2019ve Got to Figure Out How to Live Together\u201d",
+    "release_date": "2026-12-30 01:00:00",
+    "mp3_url": "https://mgln.ai/e/2/pdst.fm/e/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/2be48404-a43c-4fa8-a32c-760a3216272e/episodes/349cf823-6efc-456a-bab5-63b567003ce0/audio/128/default.mp3?aid=rss_feed&awCollectionId=2be48404-a43c-4fa8-a32c-760a3216272e&awEpisodeId=349cf823-6efc-456a-bab5-63b567003ce0&feed=Y8lFbOT4",
+    "podcast_name": "Freakonomics Radio"
+  },
+  {
     "guid": "1d858613-654f-4934-8824-79abd13e511b",
     "episode_title": "How Handel Got His Mojo Back (Update)",
     "release_date": "2026-12-25 11:00:00",
@@ -42,6 +49,27 @@
     "podcast_name": "TED Talks Daily"
   },
   {
+    "guid": "e3c07369-a98a-4c90-a9fe-5cbfb4be51de",
+    "episode_title": "The most economic holiday movie (Classic)",
+    "release_date": "2026-12-25 21:00:00",
+    "mp3_url": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/80732c8e-ae26-4acd-98b5-0192a41ff5cd/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=80732c8e-ae26-4acd-98b5-0192a41ff5cd&feed=hvWWWzRv&t=podcast&e=nx-s1-6090506&p=510289&d=1446&size=23143720",
+    "podcast_name": "Planet Money"
+  },
+  {
+    "guid": "06fed2ca-9c53-491e-9848-bd9b2e4f80a9",
+    "episode_title": "The Santa Suit (update)",
+    "release_date": "2026-12-23 08:00:00",
+    "mp3_url": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/664a28e8-dc81-483c-91c4-0106d718423f/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=664a28e8-dc81-483c-91c4-0106d718423f&feed=hvWWWzRv&t=podcast&e=nx-s1-6089160&p=510289&d=1151&size=18418712",
+    "podcast_name": "Planet Money"
+  },
+  {
+    "guid": "37448 at https://www.thisamericanlife.org",
+    "episode_title": "225: Home Movies",
+    "release_date": "2026-12-27 20:00:00",
+    "mp3_url": "https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audio/s/npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/4faa0da8-0991-40ba-a1cb-e07c41faa8c4/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=4faa0da8-0991-40ba-a1cb-e07c41faa8c4&nocache",
+    "podcast_name": "This American Life"
+  },
+  {
     "guid": "cb9c837a-0320-11f2-ad3c-075590be1dc5",
     "episode_title": "#2602 - Brian Cory Dobbs",
     "release_date": "2026-12-29 18:00:00",
@@ -63,32 +91,11 @@
     "podcast_name": "The Joe Rogan Experience"
   },
   {
-    "guid": "37448 at https://www.thisamericanlife.org",
-    "episode_title": "225: Home Movies",
-    "release_date": "2026-12-27 20:00:00",
-    "mp3_url": "https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audio/s/npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/4faa0da8-0991-40ba-a1cb-e07c41faa8c4/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=4faa0da8-0991-40ba-a1cb-e07c41faa8c4&nocache",
-    "podcast_name": "This American Life"
-  },
-  {
-    "guid": "46286 at https://www.thisamericanlife.org",
-    "episode_title": "Lights, Camera, Christmas!",
-    "release_date": "2026-12-23 00:00:00",
-    "mp3_url": "https://npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/f5e6a4af-5a9e-4125-a988-d85eac71c8fe/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=f5e6a4af-5a9e-4125-a988-d85eac71c8fe&nocache",
-    "podcast_name": "This American Life"
-  },
-  {
-    "guid": "e3c07369-a98a-4c90-a9fe-5cbfb4be51de",
-    "episode_title": "The most economic holiday movie (Classic)",
-    "release_date": "2026-12-25 21:00:00",
-    "mp3_url": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/80732c8e-ae26-4acd-98b5-0192a41ff5cd/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=80732c8e-ae26-4acd-98b5-0192a41ff5cd&feed=hvWWWzRv&t=podcast&e=nx-s1-6090506&p=510289&d=1446&size=23143720",
-    "podcast_name": "Planet Money"
-  },
-  {
-    "guid": "06fed2ca-9c53-491e-9848-bd9b2e4f80a9",
-    "episode_title": "The Santa Suit (update)",
-    "release_date": "2026-12-23 08:00:00",
-    "mp3_url": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/664a28e8-dc81-483c-91c4-0106d718423f/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=664a28e8-dc81-483c-91c4-0106d718423f&feed=hvWWWzRv&t=podcast&e=nx-s1-6089160&p=510289&d=1151&size=18418712",
-    "podcast_name": "Planet Money"
+    "guid": "338a7555-1ab4-4b41-93d4-59452104ae26",
+    "episode_title": "You 2.0: Beyond Grit",
+    "release_date": "2026-12-28 15:00:00",
+    "mp3_url": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/df179a36-a022-41e3-bf7c-b7a4efc6f51e/episodes/7fce1eb4-8d7a-4d3e-a29b-1de2530253e3/audio/128/default.mp3?aid=rss_feed&awCollectionId=df179a36-a022-41e3-bf7c-b7a4efc6f51e&awEpisodeId=7fce1eb4-8d7a-4d3e-a29b-1de2530253e3&feed=kwWc0lhf",
+    "podcast_name": "Hidden Brain"
   },
   {
     "guid": "7fe41934-b546-4946-b89e-3bdfab3dc503",
@@ -133,13 +140,6 @@
     "podcast_name": "Stuff You Should Know"
   },
   {
-    "guid": "338a7555-1ab4-4b41-93d4-59452104ae26",
-    "episode_title": "You 2.0: Beyond Grit",
-    "release_date": "2026-12-28 15:00:00",
-    "mp3_url": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/df179a36-a022-41e3-bf7c-b7a4efc6f51e/episodes/7fce1eb4-8d7a-4d3e-a29b-1de2530253e3/audio/128/default.mp3?aid=rss_feed&awCollectionId=df179a36-a022-41e3-bf7c-b7a4efc6f51e&awEpisodeId=7fce1eb4-8d7a-4d3e-a29b-1de2530253e3&feed=kwWc0lhf",
-    "podcast_name": "Hidden Brain"
-  },
-  {
     "guid": "4ae33778-d220-11f1-b770-277bce7911e9",
     "episode_title": "Ariat: Beth Cross. The Consulting Assignment that Launched the World's Biggest Equestrian Brand",
     "release_date": "2026-12-28 08:10:00",
@@ -168,6 +168,20 @@
     "podcast_name": "Conan O'Brien Needs A Friend"
   },
   {
+    "guid": "78dd2610-89d4-11f0-b13f-9370f2a98bd3",
+    "episode_title": "Brushes with Fame: The Moth Radio Hour",
+    "release_date": "2026-12-29 08:25:00",
+    "mp3_url": "https://pdst.fm/e/tracking.swap.fm/track/v9Uiw3bGr54f6BVZKSyc/pscrb.fm/rss/p/serve.castfire.com/audio/8208726/8208726_2026-04-13-031026.192.mp3?rssID=6066",
+    "podcast_name": "The Moth"
+  },
+  {
+    "guid": "7901d9e2-89d4-11f0-b13f-e734fea82f27",
+    "episode_title": "Yarns About Yarn: The Moth Podcast",
+    "release_date": "2026-12-25 08:25:00",
+    "mp3_url": "https://pdst.fm/e/tracking.swap.fm/track/v9Uiw3bGr54f6BVZKSyc/pscrb.fm/rss/p/serve.castfire.com/audio/8208725/8208725_2026-04-13-030925.192.mp3?rssID=6066",
+    "podcast_name": "The Moth"
+  },
+  {
     "guid": "96d2fbfe-7f98-4c0b-98d0-ebfb825189da",
     "episode_title": "\"Martin McDonagh\"",
     "release_date": "2026-12-28 08:01:00",
@@ -194,19 +208,5 @@
     "release_date": "2026-12-23 08:30:00",
     "mp3_url": "https://rss.art19.com/episodes/6fa71d01-a23d-4b60-b425-4af7902f2de2.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca",
     "podcast_name": "Armchair Expert"
-  },
-  {
-    "guid": "78dd2610-89d4-11f0-b13f-9370f2a98bd3",
-    "episode_title": "Brushes with Fame: The Moth Radio Hour",
-    "release_date": "2026-12-29 08:25:00",
-    "mp3_url": "https://pdst.fm/e/tracking.swap.fm/track/v9Uiw3bGr54f6BVZKSyc/pscrb.fm/rss/p/serve.castfire.com/audio/8208726/8208726_2026-04-13-031026.192.mp3?rssID=6066",
-    "podcast_name": "The Moth"
-  },
-  {
-    "guid": "7901d9e2-89d4-11f0-b13f-e734fea82f27",
-    "episode_title": "Yarns About Yarn: The Moth Podcast",
-    "release_date": "2026-12-25 08:25:00",
-    "mp3_url": "https://pdst.fm/e/tracking.swap.fm/track/v9Uiw3bGr54f6BVZKSyc/pscrb.fm/rss/p/serve.castfire.com/audio/8208725/8208725_2026-04-13-030925.192.mp3?rssID=6066",
-    "podcast_name": "The Moth"
   }
 ]
