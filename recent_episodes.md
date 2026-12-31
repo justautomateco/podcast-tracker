@@ -1,6 +1,6 @@
 # Recent Podcast Episodes
 
-Last updated: 2026-12-31 04:28:25
+Last updated: 2026-12-31 19:16:21
 
 ## Freakonomics Radio
 
@@ -21,6 +21,14 @@ Last updated: 2026-12-31 04:28:25
 ---
 
 ## TED Talks Daily
+
+### How I set myself free | Keke Palmer (re-release)
+
+**Released:** 2026-12-31 16:00:00
+
+**Listen:** [Direct MP3 Link](https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b241f2e4a4890356c910f51/media.mp3)
+
+---
 
 ### Can you picture things in your mind? I can't | Alex Rosenthal (re-release)
 
@@ -54,24 +62,6 @@ Last updated: 2026-12-31 04:28:25
 
 ---
 
-### The award for best comedy wildlife photo goes to... | Tom Sullam (re-release)
-
-**Released:** 2026-12-26 16:00:00
-
-**Listen:** [Direct MP3 Link](https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b2415f3da3f9ce27dbb7209/media.mp3)
-
----
-
-## This American Life
-
-### 225: Home Movies
-
-**Released:** 2026-12-27 20:00:00
-
-**Listen:** [Direct MP3 Link](https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audio/s/npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/4faa0da8-0991-40ba-a1cb-e07c41faa8c4/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=4faa0da8-0991-40ba-a1cb-e07c41faa8c4&nocache)
-
----
-
 ## Planet Money
 
 ### The Rest of the Story, 2026
@@ -90,29 +80,13 @@ Last updated: 2026-12-31 04:28:25
 
 ---
 
-## The Joe Rogan Experience
+## This American Life
 
-### JRE MMA Show #192 - John Danaher & Gordon Ryan
+### 225: Home Movies
 
-**Released:** 2026-12-30 18:00:00
+**Released:** 2026-12-27 20:00:00
 
-**Listen:** [Direct MP3 Link](https://traffic.megaphone.fm/GLT1891185557.mp3)
-
----
-
-### #2602 - Brian Cory Dobbs
-
-**Released:** 2026-12-29 18:00:00
-
-**Listen:** [Direct MP3 Link](https://traffic.megaphone.fm/GLT8908141753.mp3)
-
----
-
-### #2601 - Brian Redban
-
-**Released:** 2026-12-24 18:00:00
-
-**Listen:** [Direct MP3 Link](https://traffic.megaphone.fm/GLT8727673595.mp3)
+**Listen:** [Direct MP3 Link](https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audio/s/npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/4faa0da8-0991-40ba-a1cb-e07c41faa8c4/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=4faa0da8-0991-40ba-a1cb-e07c41faa8c4&nocache)
 
 ---
 
@@ -127,6 +101,14 @@ Last updated: 2026-12-31 04:28:25
 ---
 
 ## Stuff You Should Know
+
+### What's the deal with New Year's resolutions?
+
+**Released:** 2026-12-31 10:00:00
+
+**Listen:** [Direct MP3 Link](https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/1fa78907-8fcc-4ddb-b3ae-b5220124f5c2/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e)
+
+---
 
 ### Short Stuff: Phantom Time Hypothesis
 
@@ -160,11 +142,29 @@ Last updated: 2026-12-31 04:28:25
 
 ---
 
-### SYSK’s 2026 Holiday and Christmas Cheerfest Extravaganza! 
+## The Joe Rogan Experience
 
-**Released:** 2026-12-24 10:00:00
+### #2603 - Brian Simpson
 
-**Listen:** [Direct MP3 Link](https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/26df8c48-ac0e-495e-9ff9-b52a00360a47/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e)
+**Released:** 2026-12-31 18:00:00
+
+**Listen:** [Direct MP3 Link](https://traffic.megaphone.fm/GLT2704339099.mp3)
+
+---
+
+### JRE MMA Show #192 - John Danaher & Gordon Ryan
+
+**Released:** 2026-12-30 18:00:00
+
+**Listen:** [Direct MP3 Link](https://traffic.megaphone.fm/GLT1891185557.mp3)
+
+---
+
+### #2602 - Brian Cory Dobbs
+
+**Released:** 2026-12-29 18:00:00
+
+**Listen:** [Direct MP3 Link](https://traffic.megaphone.fm/GLT8908141753.mp3)
 
 ---
 
@@ -180,6 +180,14 @@ Last updated: 2026-12-31 04:28:25
 
 ## How I Built This
 
+### Cotopaxi: Davis Smith. Two Llamas and a Brand Built to Give Back (2020)
+
+**Released:** 2026-12-31 08:10:00
+
+**Listen:** [Direct MP3 Link](https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6352047438.mp3)
+
+---
+
 ### Ariat: Beth Cross. The Consulting Assignment that Launched the World's Biggest Equestrian Brand
 
 **Released:** 2026-12-28 08:10:00
@@ -188,39 +196,21 @@ Last updated: 2026-12-31 04:28:25
 
 ---
 
-### Dyson: James Dyson. The Inventor Who Bet Everything on a Better Vacuum (2018)
+## Conan O'Brien Needs A Friend
 
-**Released:** 2026-12-24 05:00:00
+### Comedian Abby Howells from New Zealand
 
-**Listen:** [Direct MP3 Link](https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP9151759401.mp3)
+**Released:** 2026-12-31 05:05:00
+
+**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/pdrl.fm/f3efd0/dts.podtrac.com/redirect.mp3/arttrk.com/p/ST44R/claritaspod.com/measure/stitcher.simplecastaudio.com/c945bd13-c7f3-4f22-95b5-4bf98e12b21f/episodes/5cfb8140-b5f1-4739-bb1e-b2e9548ab2d8/audio/128/default.mp3?aid=rss_feed&awCollectionId=c945bd13-c7f3-4f22-95b5-4bf98e12b21f&awEpisodeId=5cfb8140-b5f1-4739-bb1e-b2e9548ab2d8&feed=dHoohVNH)
 
 ---
-
-## Conan O'Brien Needs A Friend
 
 ### Willem Dafoe
 
 **Released:** 2026-12-28 05:05:00
 
 **Listen:** [Direct MP3 Link](https://mgln.ai/e/2/pdrl.fm/f3efd0/dts.podtrac.com/redirect.mp3/arttrk.com/p/ST44R/claritaspod.com/measure/stitcher.simplecastaudio.com/c945bd13-c7f3-4f22-95b5-4bf98e12b21f/episodes/1f246019-da8c-4938-b086-43b26c407dc8/audio/128/default.mp3?aid=rss_feed&awCollectionId=c945bd13-c7f3-4f22-95b5-4bf98e12b21f&awEpisodeId=1f246019-da8c-4938-b086-43b26c407dc8&feed=dHoohVNH)
-
----
-
-### Fiddle Me This
-
-**Released:** 2026-12-24 05:05:00
-
-**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/pdrl.fm/f3efd0/dts.podtrac.com/redirect.mp3/arttrk.com/p/ST44R/claritaspod.com/measure/stitcher.simplecastaudio.com/c945bd13-c7f3-4f22-95b5-4bf98e12b21f/episodes/8f469ca2-bdb2-43cc-b578-5ac5b8ab968b/audio/128/default.mp3?aid=rss_feed&awCollectionId=c945bd13-c7f3-4f22-95b5-4bf98e12b21f&awEpisodeId=8f469ca2-bdb2-43cc-b578-5ac5b8ab968b&feed=dHoohVNH)
-
----
-
-## SmartLess 
-
-### "Martin McDonagh"
-
-**Released:** 2026-12-28 08:01:00
-
-**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/559b7461-a7b0-4341-b142-0ae492cb0a65/episodes/885cebf4-b906-453b-993a-22b6f0fc3367/audio/128/default.mp3?aid=rss_feed&awCollectionId=559b7461-a7b0-4341-b142-0ae492cb0a65&awEpisodeId=885cebf4-b906-453b-993a-22b6f0fc3367&feed=hNaFxXpO)
 
 ---
 
@@ -265,6 +255,16 @@ Last updated: 2026-12-31 04:28:25
 **Released:** 2026-12-25 08:30:00
 
 **Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/35f8d661-f8ef-48d7-8b14-c229e802eb1b.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
+
+---
+
+## SmartLess 
+
+### "Martin McDonagh"
+
+**Released:** 2026-12-28 08:01:00
+
+**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/559b7461-a7b0-4341-b142-0ae492cb0a65/episodes/885cebf4-b906-453b-993a-22b6f0fc3367/audio/128/default.mp3?aid=rss_feed&awCollectionId=559b7461-a7b0-4341-b142-0ae492cb0a65&awEpisodeId=885cebf4-b906-453b-993a-22b6f0fc3367&feed=hNaFxXpO)
 
 ---
 
