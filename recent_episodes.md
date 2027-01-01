@@ -1,50 +1,16 @@
 # Recent Podcast Episodes
 
-Last updated: 2027-01-01 04:45:20
-
-## TED Talks Daily
-
-### How I set myself free | Keke Palmer (re-release)
-
-**Released:** 2026-12-31 16:00:00
-
-**Listen:** [Direct MP3 Link](https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b241f2e4a4890356c910f51/media.mp3)
-
----
-
-### Can you picture things in your mind? I can't | Alex Rosenthal (re-release)
-
-**Released:** 2026-12-30 16:00:00
-
-**Listen:** [Direct MP3 Link](https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b241d524a4890356c910f50/media.mp3)
-
----
-
-### The rising cost of dissent in America | Miles Taylor (re-release)
-
-**Released:** 2026-12-29 16:00:00
-
-**Listen:** [Direct MP3 Link](https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b241bb0da3f9ce27dbb720c/media.mp3)
-
----
-
-### Is AI turning us all into the same person? | Sandra Matz (re-release)
-
-**Released:** 2026-12-28 16:00:00
-
-**Listen:** [Direct MP3 Link](https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b2416b3da3f9ce27dbb720b/media.mp3)
-
----
-
-### Our last, best chance to cool the Earth | Bill McKibben (re-release)
-
-**Released:** 2026-12-27 16:00:00
-
-**Listen:** [Direct MP3 Link](https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b241660da3f9ce27dbb720a/media.mp3)
-
----
+Last updated: 2027-01-01 19:15:34
 
 ## Freakonomics Radio
+
+### Whose "Messiah" Is It Anyway? (Update)
+
+**Released:** 2027-01-01 11:00:00
+
+**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/pdst.fm/e/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/2be48404-a43c-4fa8-a32c-760a3216272e/episodes/e87e1f1f-4e04-4f23-bd63-51dca097d703/audio/128/default.mp3?aid=rss_feed&awCollectionId=2be48404-a43c-4fa8-a32c-760a3216272e&awEpisodeId=e87e1f1f-4e04-4f23-bd63-51dca097d703&feed=Y8lFbOT4)
+
+---
 
 ### “We’ve Got to Figure Out How to Live Together”
 
@@ -54,11 +20,55 @@ Last updated: 2027-01-01 04:45:20
 
 ---
 
-### How Handel Got His Mojo Back (Update)
+## TED Talks Daily
 
-**Released:** 2026-12-25 11:00:00
+### Sitting all day is killing you — here's what to do about it | Manoush Zomorodi (re-release)
 
-**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/pdst.fm/e/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/2be48404-a43c-4fa8-a32c-760a3216272e/episodes/14c94109-64d7-460c-90ec-02521cbadc1d/audio/128/default.mp3?aid=rss_feed&awCollectionId=2be48404-a43c-4fa8-a32c-760a3216272e&awEpisodeId=14c94109-64d7-460c-90ec-02521cbadc1d&feed=Y8lFbOT4)
+**Released:** 2027-01-01 07:06:00
+
+**Listen:** [Direct MP3 Link](https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b258f527a69a9a3f69cd1ed/media.mp3)
+
+---
+
+### Stress resets, the ultimate mental health hack | Jenny Taitz (re-release)
+
+**Released:** 2027-01-01 07:05:00
+
+**Listen:** [Direct MP3 Link](https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b258f2c7a69a9a3f69cd1ec/media.mp3)
+
+---
+
+### I taught rats to drive. They taught me to enjoy the ride | Kelly Lambert (re-release)
+
+**Released:** 2027-01-01 07:04:00
+
+**Listen:** [Direct MP3 Link](https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b258f017a69a9a3f69cd1eb/media.mp3)
+
+---
+
+### Why I’m obsessed with health wearables (and you should be too) | Michael Snyder | Your Body on Tech (re-release)
+
+**Released:** 2027-01-01 07:03:00
+
+**Listen:** [Direct MP3 Link](https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b258ed27a69a9a3f69cd1ea/media.mp3)
+
+---
+
+### The simple habit for a happier social life | Nicholas Epley (re-release)
+
+**Released:** 2027-01-01 07:02:00
+
+**Listen:** [Direct MP3 Link](https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b258e867a69a9a3f69cd1e9/media.mp3)
+
+---
+
+## This American Life
+
+### 225: Home Movies
+
+**Released:** 2026-12-27 20:00:00
+
+**Listen:** [Direct MP3 Link](https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audio/s/npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/4faa0da8-0991-40ba-a1cb-e07c41faa8c4/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=4faa0da8-0991-40ba-a1cb-e07c41faa8c4&nocache)
 
 ---
 
@@ -77,16 +87,6 @@ Last updated: 2027-01-01 04:45:20
 **Released:** 2026-12-25 21:00:00
 
 **Listen:** [Direct MP3 Link](https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/80732c8e-ae26-4acd-98b5-0192a41ff5cd/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=80732c8e-ae26-4acd-98b5-0192a41ff5cd&feed=hvWWWzRv&t=podcast&e=nx-s1-6090506&p=510289&d=1446&size=23143720)
-
----
-
-## This American Life
-
-### 225: Home Movies
-
-**Released:** 2026-12-27 20:00:00
-
-**Listen:** [Direct MP3 Link](https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audio/s/npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/4faa0da8-0991-40ba-a1cb-e07c41faa8c4/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=4faa0da8-0991-40ba-a1cb-e07c41faa8c4&nocache)
 
 ---
 
@@ -111,6 +111,14 @@ Last updated: 2027-01-01 04:45:20
 ---
 
 ## The Joe Rogan Experience
+
+### #2604 - Joey Diaz
+
+**Released:** 2027-01-01 18:00:00
+
+**Listen:** [Direct MP3 Link](https://traffic.megaphone.fm/GLT9384942284.mp3)
+
+---
 
 ### #2603 - Brian Simpson
 
@@ -196,16 +204,6 @@ Last updated: 2027-01-01 04:45:20
 
 ---
 
-## SmartLess 
-
-### "Martin McDonagh"
-
-**Released:** 2026-12-28 08:01:00
-
-**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/559b7461-a7b0-4341-b142-0ae492cb0a65/episodes/885cebf4-b906-453b-993a-22b6f0fc3367/audio/128/default.mp3?aid=rss_feed&awCollectionId=559b7461-a7b0-4341-b142-0ae492cb0a65&awEpisodeId=885cebf4-b906-453b-993a-22b6f0fc3367&feed=hNaFxXpO)
-
----
-
 ## Conan O'Brien Needs A Friend
 
 ### Comedian Abby Howells from New Zealand
@@ -224,7 +222,25 @@ Last updated: 2027-01-01 04:45:20
 
 ---
 
+## SmartLess 
+
+### "Martin McDonagh"
+
+**Released:** 2026-12-28 08:01:00
+
+**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/559b7461-a7b0-4341-b142-0ae492cb0a65/episodes/885cebf4-b906-453b-993a-22b6f0fc3367/audio/128/default.mp3?aid=rss_feed&awCollectionId=559b7461-a7b0-4341-b142-0ae492cb0a65&awEpisodeId=885cebf4-b906-453b-993a-22b6f0fc3367&feed=hNaFxXpO)
+
+---
+
 ## Armchair Expert
+
+### Rerelease: Ike Barinholtz #4
+
+**Released:** 2027-01-01 08:30:00
+
+**Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/be5b2860-9c6e-4783-af6d-2a7f4f0bcbc0.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
+
+---
 
 ### Rerelease: Elizabeth Smart 
 
@@ -242,29 +258,21 @@ Last updated: 2027-01-01 04:45:20
 
 ---
 
-### Best of Friday 2026
+## The Moth
 
-**Released:** 2026-12-25 08:30:00
+### New Year, Same Me: The Moth Podcast
 
-**Listen:** [Direct MP3 Link](https://rss.art19.com/episodes/35f8d661-f8ef-48d7-8b14-c229e802eb1b.mp3?rss_browser=BAhJIhRweXRob24tcmVxdWVzdHMGOgZFVA%3D%3D--ac965bdf6559f894a935511702ea4ac963845aca)
+**Released:** 2027-01-01 08:25:00
+
+**Listen:** [Direct MP3 Link](https://pdst.fm/e/tracking.swap.fm/track/v9Uiw3bGr54f6BVZKSyc/pscrb.fm/rss/p/serve.castfire.com/audio/8660563/8660563_2026-09-15-160603.192.mp3?rssID=6066)
 
 ---
-
-## The Moth
 
 ### Brushes with Fame: The Moth Radio Hour
 
 **Released:** 2026-12-29 08:25:00
 
 **Listen:** [Direct MP3 Link](https://pdst.fm/e/tracking.swap.fm/track/v9Uiw3bGr54f6BVZKSyc/pscrb.fm/rss/p/serve.castfire.com/audio/8208726/8208726_2026-04-13-031026.192.mp3?rssID=6066)
-
----
-
-### Yarns About Yarn: The Moth Podcast
-
-**Released:** 2026-12-25 08:25:00
-
-**Listen:** [Direct MP3 Link](https://pdst.fm/e/tracking.swap.fm/track/v9Uiw3bGr54f6BVZKSyc/pscrb.fm/rss/p/serve.castfire.com/audio/8208725/8208725_2026-04-13-030925.192.mp3?rssID=6066)
 
 ---
 
