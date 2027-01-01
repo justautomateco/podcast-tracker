@@ -1,24 +1,6 @@
 # Recent Podcast Episodes
 
-Last updated: 2026-12-31 19:16:21
-
-## Freakonomics Radio
-
-### “We’ve Got to Figure Out How to Live Together”
-
-**Released:** 2026-12-30 01:00:00
-
-**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/pdst.fm/e/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/2be48404-a43c-4fa8-a32c-760a3216272e/episodes/349cf823-6efc-456a-bab5-63b567003ce0/audio/128/default.mp3?aid=rss_feed&awCollectionId=2be48404-a43c-4fa8-a32c-760a3216272e&awEpisodeId=349cf823-6efc-456a-bab5-63b567003ce0&feed=Y8lFbOT4)
-
----
-
-### How Handel Got His Mojo Back (Update)
-
-**Released:** 2026-12-25 11:00:00
-
-**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/pdst.fm/e/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/2be48404-a43c-4fa8-a32c-760a3216272e/episodes/14c94109-64d7-460c-90ec-02521cbadc1d/audio/128/default.mp3?aid=rss_feed&awCollectionId=2be48404-a43c-4fa8-a32c-760a3216272e&awEpisodeId=14c94109-64d7-460c-90ec-02521cbadc1d&feed=Y8lFbOT4)
-
----
+Last updated: 2027-01-01 04:45:20
 
 ## TED Talks Daily
 
@@ -62,6 +44,24 @@ Last updated: 2026-12-31 19:16:21
 
 ---
 
+## Freakonomics Radio
+
+### “We’ve Got to Figure Out How to Live Together”
+
+**Released:** 2026-12-30 01:00:00
+
+**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/pdst.fm/e/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/2be48404-a43c-4fa8-a32c-760a3216272e/episodes/349cf823-6efc-456a-bab5-63b567003ce0/audio/128/default.mp3?aid=rss_feed&awCollectionId=2be48404-a43c-4fa8-a32c-760a3216272e&awEpisodeId=349cf823-6efc-456a-bab5-63b567003ce0&feed=Y8lFbOT4)
+
+---
+
+### How Handel Got His Mojo Back (Update)
+
+**Released:** 2026-12-25 11:00:00
+
+**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/pdst.fm/e/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/2be48404-a43c-4fa8-a32c-760a3216272e/episodes/14c94109-64d7-460c-90ec-02521cbadc1d/audio/128/default.mp3?aid=rss_feed&awCollectionId=2be48404-a43c-4fa8-a32c-760a3216272e&awEpisodeId=14c94109-64d7-460c-90ec-02521cbadc1d&feed=Y8lFbOT4)
+
+---
+
 ## Planet Money
 
 ### The Rest of the Story, 2026
@@ -97,6 +97,42 @@ Last updated: 2026-12-31 19:16:21
 **Released:** 2026-12-28 15:00:00
 
 **Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/df179a36-a022-41e3-bf7c-b7a4efc6f51e/episodes/7fce1eb4-8d7a-4d3e-a29b-1de2530253e3/audio/128/default.mp3?aid=rss_feed&awCollectionId=df179a36-a022-41e3-bf7c-b7a4efc6f51e&awEpisodeId=7fce1eb4-8d7a-4d3e-a29b-1de2530253e3&feed=kwWc0lhf)
+
+---
+
+## 99% Invisible
+
+### Time Flies
+
+**Released:** 2026-12-29 09:00:00
+
+**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/3bb687b0-04af-4257-90f1-39eef4e631b6/episodes/e884f63e-1b91-4175-b369-c9143e961f98/audio/128/default.mp3?aid=rss_feed&awCollectionId=3bb687b0-04af-4257-90f1-39eef4e631b6&awEpisodeId=e884f63e-1b91-4175-b369-c9143e961f98&feed=BqbsxVfO)
+
+---
+
+## The Joe Rogan Experience
+
+### #2603 - Brian Simpson
+
+**Released:** 2026-12-31 18:00:00
+
+**Listen:** [Direct MP3 Link](https://traffic.megaphone.fm/GLT2704339099.mp3)
+
+---
+
+### JRE MMA Show #192 - John Danaher & Gordon Ryan
+
+**Released:** 2026-12-30 18:00:00
+
+**Listen:** [Direct MP3 Link](https://traffic.megaphone.fm/GLT1891185557.mp3)
+
+---
+
+### #2602 - Brian Cory Dobbs
+
+**Released:** 2026-12-29 18:00:00
+
+**Listen:** [Direct MP3 Link](https://traffic.megaphone.fm/GLT8908141753.mp3)
 
 ---
 
@@ -142,42 +178,6 @@ Last updated: 2026-12-31 19:16:21
 
 ---
 
-## The Joe Rogan Experience
-
-### #2603 - Brian Simpson
-
-**Released:** 2026-12-31 18:00:00
-
-**Listen:** [Direct MP3 Link](https://traffic.megaphone.fm/GLT2704339099.mp3)
-
----
-
-### JRE MMA Show #192 - John Danaher & Gordon Ryan
-
-**Released:** 2026-12-30 18:00:00
-
-**Listen:** [Direct MP3 Link](https://traffic.megaphone.fm/GLT1891185557.mp3)
-
----
-
-### #2602 - Brian Cory Dobbs
-
-**Released:** 2026-12-29 18:00:00
-
-**Listen:** [Direct MP3 Link](https://traffic.megaphone.fm/GLT8908141753.mp3)
-
----
-
-## 99% Invisible
-
-### Time Flies
-
-**Released:** 2026-12-29 09:00:00
-
-**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/3bb687b0-04af-4257-90f1-39eef4e631b6/episodes/e884f63e-1b91-4175-b369-c9143e961f98/audio/128/default.mp3?aid=rss_feed&awCollectionId=3bb687b0-04af-4257-90f1-39eef4e631b6&awEpisodeId=e884f63e-1b91-4175-b369-c9143e961f98&feed=BqbsxVfO)
-
----
-
 ## How I Built This
 
 ### Cotopaxi: Davis Smith. Two Llamas and a Brand Built to Give Back (2020)
@@ -196,6 +196,16 @@ Last updated: 2026-12-31 19:16:21
 
 ---
 
+## SmartLess 
+
+### "Martin McDonagh"
+
+**Released:** 2026-12-28 08:01:00
+
+**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/559b7461-a7b0-4341-b142-0ae492cb0a65/episodes/885cebf4-b906-453b-993a-22b6f0fc3367/audio/128/default.mp3?aid=rss_feed&awCollectionId=559b7461-a7b0-4341-b142-0ae492cb0a65&awEpisodeId=885cebf4-b906-453b-993a-22b6f0fc3367&feed=hNaFxXpO)
+
+---
+
 ## Conan O'Brien Needs A Friend
 
 ### Comedian Abby Howells from New Zealand
@@ -211,24 +221,6 @@ Last updated: 2026-12-31 19:16:21
 **Released:** 2026-12-28 05:05:00
 
 **Listen:** [Direct MP3 Link](https://mgln.ai/e/2/pdrl.fm/f3efd0/dts.podtrac.com/redirect.mp3/arttrk.com/p/ST44R/claritaspod.com/measure/stitcher.simplecastaudio.com/c945bd13-c7f3-4f22-95b5-4bf98e12b21f/episodes/1f246019-da8c-4938-b086-43b26c407dc8/audio/128/default.mp3?aid=rss_feed&awCollectionId=c945bd13-c7f3-4f22-95b5-4bf98e12b21f&awEpisodeId=1f246019-da8c-4938-b086-43b26c407dc8&feed=dHoohVNH)
-
----
-
-## The Moth
-
-### Brushes with Fame: The Moth Radio Hour
-
-**Released:** 2026-12-29 08:25:00
-
-**Listen:** [Direct MP3 Link](https://pdst.fm/e/tracking.swap.fm/track/v9Uiw3bGr54f6BVZKSyc/pscrb.fm/rss/p/serve.castfire.com/audio/8208726/8208726_2026-04-13-031026.192.mp3?rssID=6066)
-
----
-
-### Yarns About Yarn: The Moth Podcast
-
-**Released:** 2026-12-25 08:25:00
-
-**Listen:** [Direct MP3 Link](https://pdst.fm/e/tracking.swap.fm/track/v9Uiw3bGr54f6BVZKSyc/pscrb.fm/rss/p/serve.castfire.com/audio/8208725/8208725_2026-04-13-030925.192.mp3?rssID=6066)
 
 ---
 
@@ -258,13 +250,21 @@ Last updated: 2026-12-31 19:16:21
 
 ---
 
-## SmartLess 
+## The Moth
 
-### "Martin McDonagh"
+### Brushes with Fame: The Moth Radio Hour
 
-**Released:** 2026-12-28 08:01:00
+**Released:** 2026-12-29 08:25:00
 
-**Listen:** [Direct MP3 Link](https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/559b7461-a7b0-4341-b142-0ae492cb0a65/episodes/885cebf4-b906-453b-993a-22b6f0fc3367/audio/128/default.mp3?aid=rss_feed&awCollectionId=559b7461-a7b0-4341-b142-0ae492cb0a65&awEpisodeId=885cebf4-b906-453b-993a-22b6f0fc3367&feed=hNaFxXpO)
+**Listen:** [Direct MP3 Link](https://pdst.fm/e/tracking.swap.fm/track/v9Uiw3bGr54f6BVZKSyc/pscrb.fm/rss/p/serve.castfire.com/audio/8208726/8208726_2026-04-13-031026.192.mp3?rssID=6066)
+
+---
+
+### Yarns About Yarn: The Moth Podcast
+
+**Released:** 2026-12-25 08:25:00
+
+**Listen:** [Direct MP3 Link](https://pdst.fm/e/tracking.swap.fm/track/v9Uiw3bGr54f6BVZKSyc/pscrb.fm/rss/p/serve.castfire.com/audio/8208725/8208725_2026-04-13-030925.192.mp3?rssID=6066)
 
 ---
 
